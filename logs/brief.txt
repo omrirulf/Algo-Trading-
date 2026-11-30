@@ -1,7 +1,8 @@
-🔴 9 of 80 ticker(s) were judged without news
-Equity $98,601 · 19 positions · $66,511 gross · $3,448 at risk · unrealised +$508
-Traded: ASML, CAT, XLU, EWP, EWZ, UNG
+🟡 3 warnings: 3 of 80 ticker(s) were judged without news
+Equity $98,509 · 22 positions · $80,677 gross · $3,990 at risk · unrealised +$685
+Traded: NVO, ITA, EWJ, EWC
 Started by supabase-cron at 14:40 UTC (0 min after 14:40)
-Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-11-26
-Closed: NVO, MELI, XHB, GOOGL, KRE, EPOL
-Cycle 80 tickers, $0.17 · 2026-11-27
+Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-11-27
+Closed: EWY, MELI, XHB, GOOGL, KRE, EPOL
+Also: 23 of 80 ticker(s) were answered by the fallback host api.cerebras.ai; Drift: 1 value(s) outside their normal band 2 weeks running, to 2026-W48
+Cycle 80 tickers, $0.14 · 2026-11-30
