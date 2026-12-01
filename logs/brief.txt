@@ -1,5 +1,6 @@
-🔴 No cycle ran today
-Equity $98,509 · 22 positions · $80,677 gross · $3,990 at risk · unrealised +$685
-No directional call today
-Supabase: starter: unknown (the starter recorded no request today) · archive pushed 2026-12-01
-Cycle 0 tickers, $0.00 · 2026-12-01
+🟡 1 warning: 4 of 80 ticker(s) were judged without news
+Equity $98,758 · 23 positions · $86,607 gross · $3,860 at risk · unrealised +$825
+Traded: ARGT
+Started by supabase-cron at 14:40 UTC (0 min after 14:40)
+Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-01
+Cycle 80 tickers, $0.15 · 2026-12-01
