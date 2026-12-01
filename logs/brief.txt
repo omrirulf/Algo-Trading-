@@ -1,5 +1,5 @@
 🔴 No cycle ran today
 Equity $98,509 · 22 positions · $80,677 gross · $3,990 at risk · unrealised +$685
 No directional call today
-Supabase: starter: unknown (the starter recorded no request today) · archive pushed 2026-11-30
+Supabase: starter: unknown (the starter recorded no request today) · archive pushed 2026-12-01
 Cycle 0 tickers, $0.00 · 2026-12-01
