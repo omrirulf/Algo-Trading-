@@ -13,7 +13,7 @@ entries                   4472
 
 Does conviction predict the outcome?
 ------------------------------------
-rank correlation, conviction vs signed return: +0.07 (n=312)
+rank correlation, conviction vs signed return: +0.06 (n=312)
 
 conviction        n   hit rate      mean    median
 0.00-0.30         1       0.0%     -0.7%     -0.7%  (thin)
@@ -36,7 +36,7 @@ dimension         n     rank corr
 news            312         -0.11
 technical       312         -0.03
 fundamental     312         -0.24
-analyst         271         -0.03
+analyst         271         -0.02
 insider         269         -0.11
 
 Does the learned blend carry information?
