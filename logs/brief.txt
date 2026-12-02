@@ -1,5 +1,7 @@
-🔴 No cycle ran today
-Equity $98,758 · 23 positions · $86,607 gross · $3,860 at risk · unrealised +$825
-No directional call today
-Supabase: starter: unknown (the starter recorded no request today) · archive pushed 2026-12-01
-Cycle 0 tickers, $0.00 · 2026-12-02
+🟡 2 warnings: 2 of 80 ticker(s) were judged without news
+Equity $98,951 · 24 positions · $89,069 gross · $3,793 at risk · unrealised +$813
+Traded: MSFT
+Started by github-schedule at 14:35 UTC (5 min before 14:40)
+Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-02
+⚠️ The Supabase starter did not start today's run; github-schedule did
+Cycle 80 tickers, $0.16 · 2026-12-02
