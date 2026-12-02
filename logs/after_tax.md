@@ -1,14 +1,14 @@
 # After Israeli tax and in shekels
 
-Record through 2026-11-30, written 2026-12-01T11:19:32.774334+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
+Record through 2026-12-01, written 2026-12-02T17:57:30.584312+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
 
-Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-11-30; 55 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `4049b2faeb012df48b544cf65e83d6d1d31ba16200e6beab322f7471152d3a68`.
+Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-12-01; 56 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `bc09f0d410866fb2b69f5d55a763d16442ffd445fd4ab519dbac2c6cb986dcb9`.
 
 Returns since each book's start. "Tax paid so far" is the tax due on everything sold or received so far; "if sold today" adds every open position sold at the close. "From the $/₪ move" is the shekel return minus the dollar return, before tax and after tax (if sold today).
 
 | | Before tax ($) | After tax, if sold today ($) | After tax, tax paid so far ($) | Before tax (₪) | After tax, if sold today (₪) | After tax, tax paid so far (₪) | From the $/₪ move, before tax | From the $/₪ move, after tax | Tax paid so far (₪) | Tax if sold today (₪) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Paper account (real) | $98,644 (−1.36%) | $98,557 (−1.44%) | $98,644 (−1.36%) | ₪324,835 (+7.45%) | ₪324,547 (+7.36%) | ₪324,835 (+7.45%) | +8.81 points | +8.80 points | ₪0 | ₪288 |
+| Paper account (real) | $98,661 (−1.34%) | $98,631 (−1.37%) | $98,661 (−1.34%) | ₪321,340 (+6.30%) | ₪321,243 (+6.27%) | ₪321,340 (+6.30%) | +7.64 points | +7.63 points | ₪0 | ₪97 |
 
 The funds are shown after tax once calibration has passed, like every fund result.
 
