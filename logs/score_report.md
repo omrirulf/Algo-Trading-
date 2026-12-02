@@ -34,8 +34,8 @@ Each score against the ticker's raw forward return.
 
 dimension         n     rank corr
 news            317         -0.12
-technical       317         -0.04
-fundamental     317         -0.23
+technical       317         -0.05
+fundamental     317         -0.22
 analyst         275         -0.01
 insider         274         -0.12
 
