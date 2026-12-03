@@ -1,14 +1,16 @@
 # After Israeli tax and in shekels
 
-Record through 2026-12-01, written 2026-12-02T17:57:30.584312+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
+Record through 2026-12-03, written 2026-12-03T21:55:14.907350+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
 
-Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-12-01; 56 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `bc09f0d410866fb2b69f5d55a763d16442ffd445fd4ab519dbac2c6cb986dcb9`.
+Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-12-03; 58 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `e6c937807d2ca679e0174ca1bca494c010ab6a20d0457107561e04c29c50748c`.
 
 Returns since each book's start. "Tax paid so far" is the tax due on everything sold or received so far; "if sold today" adds every open position sold at the close. "From the $/₪ move" is the shekel return minus the dollar return, before tax and after tax (if sold today).
 
 | | Before tax ($) | After tax, if sold today ($) | After tax, tax paid so far ($) | Before tax (₪) | After tax, if sold today (₪) | After tax, tax paid so far (₪) | From the $/₪ move, before tax | From the $/₪ move, after tax | Tax paid so far (₪) | Tax if sold today (₪) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Paper account (real) | $98,661 (−1.34%) | $98,631 (−1.37%) | $98,661 (−1.34%) | ₪321,340 (+6.30%) | ₪321,243 (+6.27%) | ₪321,340 (+6.30%) | +7.64 points | +7.63 points | ₪0 | ₪97 |
+| Paper account (real) | $98,825 (−1.17%) | $98,794 (−1.21%) | $98,825 (−1.17%) | ₪321,973 (+6.51%) | ₪321,871 (+6.47%) | ₪321,973 (+6.51%) | +7.68 points | +7.68 points | ₪0 | ₪102 |
+
+Check: the lots rebuilt from the paper account's fills differ from its positions for IEF.
 
 The funds are shown after tax once calibration has passed, like every fund result.
 
