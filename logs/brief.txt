@@ -1,7 +1,7 @@
 🟢 Clean day
-Equity $98,784 · 24 positions · $93,789 gross · $3,571 at risk · unrealised +$873
-Traded: IEF
+Equity $98,852 · 25 positions · $94,011 gross · $3,316 at risk · unrealised +$1,194
+Traded: INDA
 Started by supabase-cron at 14:40 UTC (0 min after 14:40)
-Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-02
+Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-03
 Closed: JPM
-Cycle 80 tickers, $0.15 · 2026-12-03
+Cycle 80 tickers, $0.14 · 2026-12-04
