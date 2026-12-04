@@ -1,6 +1,6 @@
 # After Israeli tax and in shekels
 
-Record through 2026-12-03, written 2026-12-03T21:55:14.907350+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
+Record through 2026-12-03, written 2026-12-04T11:22:56.557893+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
 
 Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-12-03; 58 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `e6c937807d2ca679e0174ca1bca494c010ab6a20d0457107561e04c29c50748c`.
 
