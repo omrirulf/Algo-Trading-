@@ -1,7 +1,8 @@
-🟢 Clean day
-Equity $98,852 · 25 positions · $94,011 gross · $3,316 at risk · unrealised +$1,194
-Traded: INDA
+🔴 39 of 56 model calls failed today (39 setup, 0 model)
+Equity $98,938 · 25 positions · $93,560 gross · $3,017 at risk · unrealised +$881
+Traded: NVDA
 Started by supabase-cron at 14:40 UTC (0 min after 14:40)
-Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-03
+Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-04
 Closed: JPM
-Cycle 80 tickers, $0.14 · 2026-12-04
+Also: 39 of 80 ticker(s) produced no signal; 6 of 80 ticker(s) were judged without news; 12 of 80 ticker(s) took their news from Bing's feed
+Cycle 80 tickers, $0.04 · 2026-12-07
