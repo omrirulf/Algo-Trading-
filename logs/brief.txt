@@ -1,6 +1,8 @@
-🔴 No cycle ran today
-Equity $98,938 · 25 positions · $93,560 gross · $3,017 at risk · unrealised +$881
+🔴 56 of 56 model calls failed today (56 setup, 0 model)
+Equity $98,938 · 24 positions · $87,160 gross · $2,539 at risk · unrealised +$1,059
 No directional call today
-Supabase: starter: unknown (the starter recorded no request today) · archive pushed 2026-12-07
-Closed: JPM
-Cycle 0 tickers, $0.00 · 2026-12-08
+Started by supabase-cron at 14:40 UTC (0 min after 14:40)
+Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-08
+Closed: EWZ, JPM
+Also: 56 of 80 ticker(s) produced no signal
+Cycle 80 tickers, $0.00 · 2026-12-08

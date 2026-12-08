@@ -7,11 +7,27 @@
       ],
       [
         0.000191,
-        0.49234749868190764
+        0.4881210202839632
+      ],
+      [
+        0.196711,
+        0.4881210202839632
+      ],
+      [
+        0.196796,
+        0.4916262846247027
+      ],
+      [
+        0.21363,
+        0.4916262846247027
+      ],
+      [
+        0.213653,
+        0.49948833178591956
       ],
       [
         0.298521,
-        0.49234749868190764
+        0.49948833178591956
       ],
       [
         0.299367,
@@ -23,11 +39,11 @@
       ],
       [
         0.337227,
-        0.5953570560836889
+        0.6109493671858153
       ],
       [
         0.384245,
-        0.5953570560836889
+        0.6109493671858153
       ],
       [
         0.386852,
@@ -42,7 +58,7 @@
         1.0
       ]
     ],
-    "n": 2665
+    "n": 2717
   },
   "fitted_on": "2026-12-08",
   "half_life": 60.0,
@@ -50,112 +66,112 @@
   "levels": {
     "global": {
       "fitted": {
-        "analyst_score": 0.3089154503597424,
-        "fundamental_score": -0.3086794420899115,
-        "insider_score": 0.13590561809437562,
-        "news_score": -0.2513554705487756,
-        "technical_score": -0.32038602530640625
+        "analyst_score": 0.2864784677220206,
+        "fundamental_score": -0.2858762550535815,
+        "insider_score": 0.11969150658815496,
+        "news_score": -0.25588171990592395,
+        "technical_score": -0.3450215488388906
       },
-      "intercept": -0.1799724851650722,
+      "intercept": -0.1860677713200812,
       "key": "global",
-      "n_effective": 2062.286277064579,
-      "n_raw": 2834,
-      "own_share": 0.9903951727385947,
+      "n_effective": 2117.057863678043,
+      "n_raw": 2891,
+      "own_share": 0.9906413390390945,
       "parent": null,
       "weights": {
-        "analyst_score": 0.2354975257795864,
-        "fundamental_score": -0.23143236423786545,
-        "insider_score": 0.10469420642054404,
-        "news_score": -0.18809282880081016,
-        "technical_score": -0.24028307476119393
+        "analyst_score": 0.223882148088463,
+        "fundamental_score": -0.2196295173585923,
+        "insider_score": 0.0946406830253092,
+        "news_score": -0.19638706698946448,
+        "technical_score": -0.26546058453817106
       }
     },
     "kind:broad fund": {
       "fitted": {
-        "analyst_score": 0.0023409609780800436,
-        "fundamental_score": -0.031551136849703745,
-        "insider_score": -0.5034657198284395,
-        "news_score": 0.07545517473565985,
-        "technical_score": -0.9481759856063559
+        "analyst_score": -0.0644473156359129,
+        "fundamental_score": -0.04532736629727883,
+        "insider_score": -0.5540231336299906,
+        "news_score": -0.13541608833380345,
+        "technical_score": -1.1378367181038849
       },
-      "intercept": -0.18369710418609966,
+      "intercept": -0.1855568128565034,
       "key": "kind:broad fund",
-      "n_effective": 405.04477985359955,
-      "n_raw": 542,
-      "own_share": 0.9529461342711026,
+      "n_effective": 418.4974502498885,
+      "n_raw": 556,
+      "own_share": 0.9543897005818335,
       "parent": "global",
       "weights": {
-        "analyst_score": 0.012864635223365551,
-        "fundamental_score": -0.031005301009386796,
-        "insider_score": -0.3109964642732948,
-        "news_score": 0.038267473924661205,
-        "technical_score": -0.6068661255692916
+        "analyst_score": -0.022186674821338213,
+        "fundamental_score": -0.033318368421995724,
+        "insider_score": -0.27669150280003746,
+        "news_score": -0.07794178360111692,
+        "technical_score": -0.5898616703555117
       }
     },
     "kind:commodity fund": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.24284330215319314,
-        "insider_score": 0.8208237621459568,
-        "news_score": -0.2112481935830552,
-        "technical_score": -0.6093853485451983
+        "fundamental_score": -0.23776382977717744,
+        "insider_score": 0.8400261412935015,
+        "news_score": -0.20446940169422712,
+        "technical_score": -0.6583656566048955
       },
-      "intercept": -0.4054917664746261,
+      "intercept": -0.41344656975258776,
       "key": "kind:commodity fund",
-      "n_effective": 243.90846813826926,
-      "n_raw": 337,
-      "own_share": 0.9242161491024175,
+      "n_effective": 250.6348033364138,
+      "n_raw": 344,
+      "own_share": 0.926099674715011,
       "parent": "global",
       "weights": {
-        "analyst_score": 0.017846909380429783,
-        "fundamental_score": -0.1366491840937609,
-        "insider_score": 0.4105336803042909,
-        "news_score": -0.11786790478039781,
-        "technical_score": -0.3171023214411207
+        "analyst_score": 0.0165449635692395,
+        "fundamental_score": -0.1296956857969213,
+        "insider_score": 0.40786891416531795,
+        "news_score": -0.112089386860737,
+        "technical_score": -0.3338010496077843
       }
     },
     "kind:equity": {
       "fitted": {
-        "analyst_score": -0.16577290379203719,
-        "fundamental_score": -0.7445640656698597,
-        "insider_score": -0.05211714065242092,
-        "news_score": -0.1925079988575373,
-        "technical_score": -0.02046341896458242
+        "analyst_score": -0.18590680305231205,
+        "fundamental_score": -0.7354550238607053,
+        "insider_score": -0.044115480394388285,
+        "news_score": -0.18774133569497944,
+        "technical_score": -0.012909993216758491
       },
-      "intercept": 0.20203775630986215,
+      "intercept": 0.19917952944315417,
       "key": "kind:equity",
-      "n_effective": 231.28490843742705,
-      "n_raw": 324,
-      "own_share": 0.9204090682390493,
+      "n_effective": 234.1676235223461,
+      "n_raw": 327,
+      "own_share": 0.9213117716456848,
       "parent": "global",
       "weights": {
-        "analyst_score": -0.11742260217382354,
-        "fundamental_score": -0.6358802211441889,
-        "insider_score": -0.034336679681329786,
-        "news_score": -0.1752000760948664,
-        "technical_score": -0.0371604209057914
+        "analyst_score": -0.13608219569479246,
+        "fundamental_score": -0.6299122036229955,
+        "insider_score": -0.028853124910139843,
+        "news_score": -0.17242354580604682,
+        "technical_score": -0.032728929966025305
       }
     },
     "kind:focused fund": {
       "fitted": {
-        "analyst_score": 0.10108530047505908,
-        "fundamental_score": -0.5473353304013779,
-        "insider_score": 0.16940434247577146,
-        "news_score": -1.1369178048060449,
-        "technical_score": -0.4454492879203394
+        "analyst_score": 0.10720389729915689,
+        "fundamental_score": -0.48950834251420505,
+        "insider_score": 0.15552003038457002,
+        "news_score": -1.1155470869485322,
+        "technical_score": -0.4667451713666328
       },
-      "intercept": -0.027440164714425008,
+      "intercept": -0.05244651862908009,
       "key": "kind:focused fund",
-      "n_effective": 1182.0481206352774,
-      "n_raw": 1631,
-      "own_share": 0.9833617309850873,
+      "n_effective": 1213.7579865693872,
+      "n_raw": 1664,
+      "own_share": 0.983789365323087,
       "parent": "global",
       "weights": {
-        "analyst_score": 0.045333046885741,
-        "fundamental_score": -0.22809461238128248,
-        "insider_score": 0.0711471041514791,
-        "news_score": -0.4689262044115751,
-        "technical_score": -0.18649903216992236
+        "analyst_score": 0.04880594593371456,
+        "fundamental_score": -0.20984349591050283,
+        "insider_score": 0.0670717072554254,
+        "news_score": -0.47328500674619,
+        "technical_score": -0.20099384415416727
       }
     },
     "ticker:ARGT": {
@@ -173,11 +189,11 @@
       "own_share": 0.5470082733829689,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.016358455484539985,
-        "fundamental_score": -0.26272204485902195,
-        "insider_score": 0.33403960460730914,
-        "news_score": -0.2704491773936951,
-        "technical_score": -0.11643071765543382
+        "analyst_score": 0.017945355510757356,
+        "fundamental_score": -0.2543824136731179,
+        "insider_score": 0.3321774003359332,
+        "news_score": -0.2724408804186111,
+        "technical_score": -0.1230539500615804
       }
     },
     "ticker:ASML": {
@@ -195,33 +211,33 @@
       "own_share": 0.45060293957908565,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": 0.21555806136055652,
-        "fundamental_score": -0.5962622172053802,
-        "insider_score": -0.025462624724321783,
-        "news_score": -0.04211347402846616,
-        "technical_score": -0.1206036226812753
+        "analyst_score": 0.2074622771586359,
+        "fundamental_score": -0.6086814369310184,
+        "insider_score": -0.022005233164998722,
+        "news_score": -0.04119454832078329,
+        "technical_score": -0.12065650442456374
       }
     },
     "ticker:CANE": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.17439496595453483,
-        "insider_score": 0.7081619081392936,
+        "fundamental_score": -0.377130517105489,
+        "insider_score": 0.7932970948283871,
         "news_score": 0.0,
-        "technical_score": -0.5845503909756412
+        "technical_score": -0.5782538400563718
       },
-      "intercept": -0.22890157666429287,
+      "intercept": -0.32357235005136753,
       "key": "ticker:CANE",
-      "n_effective": 29.071383597456403,
-      "n_raw": 40,
-      "own_share": 0.592430485268879,
+      "n_effective": 30.03228862576276,
+      "n_raw": 41,
+      "own_share": 0.6002581423048966,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.007273856195632058,
-        "fundamental_score": -0.1261162232914123,
-        "insider_score": 0.45328285960441916,
-        "news_score": -0.04803936475372071,
-        "technical_score": -0.3652876961548158
+        "analyst_score": 0.006613714472665606,
+        "fundamental_score": -0.18129985512803518,
+        "insider_score": 0.4353520454103268,
+        "news_score": -0.04480681973161612,
+        "technical_score": -0.33192756525735634
       }
     },
     "ticker:CAT": {
@@ -239,165 +255,165 @@
       "own_share": 0.5478486063797933,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.0886325253510278,
-        "fundamental_score": -0.21780700023187793,
-        "insider_score": 0.2019358615754898,
-        "news_score": -0.399062473004041,
-        "technical_score": 0.09256213983756341
+        "analyst_score": -0.1004372788332554,
+        "fundamental_score": -0.2106222141012021,
+        "insider_score": 0.20296893322653822,
+        "news_score": -0.3915963442260452,
+        "technical_score": 0.09437522961295904
       }
     },
     "ticker:CORN": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.14830768939929098,
-        "insider_score": 0.6162884306555872,
-        "news_score": -0.023248952772114008,
-        "technical_score": -0.19315432411107816
+        "fundamental_score": -0.11245158773476842,
+        "insider_score": 0.4956610065118418,
+        "news_score": -0.02442586220966053,
+        "technical_score": -0.2373845381277059
       },
-      "intercept": -0.5089746675802419,
+      "intercept": -0.5483124938041515,
       "key": "ticker:CORN",
-      "n_effective": 22.689944275893254,
-      "n_raw": 32,
-      "own_share": 0.5315055960076791,
+      "n_effective": 23.65084930419961,
+      "n_raw": 33,
+      "own_share": 0.5418187659850224,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.008361177173289411,
-        "fundamental_score": -0.1443725027314403,
-        "insider_score": 0.5262378807146437,
-        "news_score": -0.06781673932085096,
-        "technical_score": -0.2532117000597756
+        "analyst_score": 0.007580591824887001,
+        "fundamental_score": -0.12946294990280854,
+        "insider_score": 0.4955930635995346,
+        "news_score": -0.06657054327719074,
+        "technical_score": -0.3007928513955791
       }
     },
     "ticker:CPER": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": 0.0660687799804178,
-        "insider_score": 0.43720771905684197,
-        "news_score": 0.2635928600291073,
-        "technical_score": 0.6363418988245605
+        "fundamental_score": 0.06234280409272444,
+        "insider_score": 0.44781991545282596,
+        "news_score": 0.26285796292784236,
+        "technical_score": 0.6303003651497953
       },
-      "intercept": -0.4882359684768376,
+      "intercept": -0.4924187385654133,
       "key": "ticker:CPER",
-      "n_effective": 32.35773202301767,
-      "n_raw": 45,
-      "own_share": 0.6180124839783446,
+      "n_effective": 33.318637051324025,
+      "n_raw": 46,
+      "own_share": 0.624896638285255,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.011185126067203639,
-        "fundamental_score": -0.037899784824125406,
-        "insider_score": 0.5732221028833532,
-        "news_score": 0.11660345444482119,
-        "technical_score": 0.2610895317804966
+        "analyst_score": 0.01017442649182358,
+        "fundamental_score": -0.0342446594021955,
+        "insider_score": 0.5777461716214207,
+        "news_score": 0.1229657395190129,
+        "technical_score": 0.2548690029655474
       }
     },
     "ticker:DBA": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": 0.121854195368045,
+        "fundamental_score": 0.14103961731653372,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -0.31088988900997766
+        "technical_score": -0.31910660264437635
       },
-      "intercept": -0.5301091589696838,
+      "intercept": -0.5441053434518935,
       "key": "ticker:DBA",
-      "n_effective": 32.55462455043117,
-      "n_raw": 45,
-      "own_share": 0.6194435756874622,
+      "n_effective": 33.51552957873753,
+      "n_raw": 46,
+      "own_share": 0.6262767058938667,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.005014043655218527,
-        "fundamental_score": 0.1665571899303778,
-        "insider_score": -0.12121213088519767,
-        "news_score": 0.014914902871454375,
-        "technical_score": -0.6923017326577516
+        "analyst_score": -0.008503444435498683,
+        "fundamental_score": 0.18409309348289526,
+        "insider_score": -0.10604702321466815,
+        "news_score": -0.0298725983678425,
+        "technical_score": -0.6714838404990954
       }
     },
     "ticker:DBC": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": 0.02814176794823136,
-        "insider_score": -0.1524556146306745,
+        "fundamental_score": -0.001502937100082103,
+        "insider_score": -0.11333065024636065,
         "news_score": 0.0,
-        "technical_score": 0.27182517766569486
+        "technical_score": 0.2660902261293913
       },
-      "intercept": -0.3450222394954338,
+      "intercept": -0.37585524488448974,
       "key": "ticker:DBC",
-      "n_effective": 31.214252541910106,
-      "n_raw": 43,
-      "own_share": 0.6094837080042627,
+      "n_effective": 32.17515757021646,
+      "n_raw": 44,
+      "own_share": 0.6166758102630676,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.010011624774595503,
-        "fundamental_score": 0.051421261111708375,
-        "insider_score": -0.6513144673508001,
-        "news_score": 0.02978083586151591,
-        "technical_score": 0.2574718109013801
+        "analyst_score": -0.01552563932814229,
+        "fundamental_score": -0.027757014157768763,
+        "insider_score": -0.528553728630626,
+        "news_score": -0.054541567428537656,
+        "technical_score": 0.37362205045492525
       }
     },
     "ticker:EIS": {
       "fitted": {
-        "analyst_score": 1.303831162861242,
-        "fundamental_score": 0.05881674988112206,
+        "analyst_score": 1.3124007058303666,
+        "fundamental_score": 0.08184758818122724,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -0.4137512317566795
+        "technical_score": -0.43899856926546266
       },
-      "intercept": -0.8636351080510767,
+      "intercept": -0.8834177172912797,
       "key": "ticker:EIS",
-      "n_effective": 30.628329108790197,
-      "n_raw": 42,
-      "own_share": 0.6049642492245008,
+      "n_effective": 31.589234137096554,
+      "n_raw": 43,
+      "own_share": 0.6123222153899259,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.4812141822922113,
-        "fundamental_score": -0.07299952389816018,
-        "insider_score": 0.02927857431404152,
-        "news_score": -0.19297328946002226,
-        "technical_score": -0.22353443003556475
+        "analyst_score": 0.483723489810412,
+        "fundamental_score": -0.05713782919704853,
+        "insider_score": 0.02750612984570717,
+        "news_score": -0.19409434144877918,
+        "technical_score": -0.23753820969805306
       }
     },
     "ticker:EMB": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.027521352609101435,
-        "insider_score": -1.1892841026132803,
-        "news_score": 0.18047192936358067,
-        "technical_score": -0.3321126506832644
+        "fundamental_score": -0.08683635888580135,
+        "insider_score": -1.1027940715755975,
+        "news_score": 0.19910243980730719,
+        "technical_score": -0.4004150158289047
       },
-      "intercept": -0.30372657082276044,
+      "intercept": -0.2517574007063068,
       "key": "ticker:EMB",
-      "n_effective": 27.533283795176214,
-      "n_raw": 36,
-      "own_share": 0.5792421982419476,
+      "n_effective": 28.494188823482574,
+      "n_raw": 37,
+      "own_share": 0.5875794505440762,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.0054128956370025,
-        "fundamental_score": -0.022263728909897616,
-        "insider_score": -0.5291932121807451,
-        "news_score": 0.07654863751730205,
-        "technical_score": -0.36658152575505265
+        "analyst_score": -0.00977892357270122,
+        "fundamental_score": -0.04516287259743886,
+        "insider_score": -0.5090091764058435,
+        "news_score": 0.035527059160989194,
+        "technical_score": -0.40052196826302716
       }
     },
     "ticker:EPOL": {
       "fitted": {
-        "analyst_score": 0.03980110634360877,
-        "fundamental_score": -0.07371071112450076,
-        "insider_score": 1.1075190335026237,
+        "analyst_score": 0.042447402628667974,
+        "fundamental_score": -0.07464868313555484,
+        "insider_score": 1.0720017561905453,
         "news_score": 0.0,
-        "technical_score": -0.781661829459844
+        "technical_score": -0.8172624868951118
       },
-      "intercept": -0.2918577549356227,
+      "intercept": -0.3102161524233471,
       "key": "ticker:EPOL",
-      "n_effective": 23.60873373806281,
-      "n_raw": 32,
-      "own_share": 0.5413762729243502,
+      "n_effective": 24.569638766369167,
+      "n_raw": 33,
+      "own_share": 0.5512640318931334,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.03155001268170512,
-        "fundamental_score": -0.12453538939787576,
-        "insider_score": 0.3320189336539327,
-        "news_score": -0.2150606835906746,
-        "technical_score": -0.2968349806758119
+        "analyst_score": 0.033563757018408184,
+        "fundamental_score": -0.11467466505269598,
+        "insider_score": 0.32463880283217056,
+        "news_score": -0.2123800056927164,
+        "technical_score": -0.31474276940400886
       }
     },
     "ticker:ESLT": {
@@ -415,33 +431,33 @@
       "own_share": 0.5141344054024749,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.061256716775166725,
-        "fundamental_score": -0.5688953792960694,
-        "insider_score": 0.01416190170379818,
-        "news_score": 0.014385789322516315,
-        "technical_score": -0.34130021290244933
+        "analyst_score": -0.07217156683631683,
+        "fundamental_score": -0.5593915216252101,
+        "insider_score": 0.017408717157243465,
+        "news_score": 0.015956053882000863,
+        "technical_score": -0.33507214049922884
       }
     },
     "ticker:EWA": {
       "fitted": {
-        "analyst_score": 0.30585964951986855,
-        "fundamental_score": 0.09802314465088226,
-        "insider_score": -0.22908190156028202,
-        "news_score": -0.3201561231504641,
-        "technical_score": -1.0772249874893431
+        "analyst_score": 0.2829766501292987,
+        "fundamental_score": 0.11416134996884233,
+        "insider_score": -0.22993539644477315,
+        "news_score": -0.3215930039651556,
+        "technical_score": -1.1086172552175007
       },
-      "intercept": 0.052136421640455975,
+      "intercept": 0.021452211093311867,
       "key": "ticker:EWA",
-      "n_effective": 33.44388756601218,
-      "n_raw": 46,
-      "own_share": 0.6257757264514742,
+      "n_effective": 34.404792594318536,
+      "n_raw": 47,
+      "own_share": 0.6323853277204003,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.1255002263651814,
-        "fundamental_score": -0.06221939551299167,
-        "insider_score": -0.0496213166645314,
-        "news_score": -0.3093209798817132,
-        "technical_score": -0.45333808157558236
+        "analyst_score": 0.1191654448746459,
+        "fundamental_score": -0.047756402438216376,
+        "insider_score": -0.05226892412446735,
+        "news_score": -0.3098688573197459,
+        "technical_score": -0.4709403712429245
       }
     },
     "ticker:EWC": {
@@ -459,77 +475,77 @@
       "own_share": 0.5726656431420039,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.1749573042464528,
-        "fundamental_score": -0.26544485683306224,
-        "insider_score": 0.16481894301537847,
-        "news_score": -0.16254267160182265,
-        "technical_score": -0.23223622430328386
+        "analyst_score": 0.17662885679129092,
+        "fundamental_score": -0.2566603515072681,
+        "insider_score": 0.16285740023549292,
+        "news_score": -0.1646406211921291,
+        "technical_score": -0.23921277027381885
       }
     },
     "ticker:EWD": {
       "fitted": {
-        "analyst_score": 0.6447415314750187,
-        "fundamental_score": 0.29436409590545093,
-        "insider_score": 0.34458998986601597,
+        "analyst_score": 0.6305060207730834,
+        "fundamental_score": 0.2774505092335068,
+        "insider_score": 0.32473777741354354,
         "news_score": 0.0,
-        "technical_score": -0.16512998431277498
+        "technical_score": -0.15072811930378785
       },
-      "intercept": -0.2507401133872622,
+      "intercept": -0.2242678566714256,
       "key": "ticker:EWD",
-      "n_effective": 28.80290304341182,
-      "n_raw": 40,
-      "own_share": 0.5901883135474681,
+      "n_effective": 29.76380807171818,
+      "n_raw": 41,
+      "own_share": 0.5981014963489818,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.3458805128643428,
-        "fundamental_score": 0.03251374619446489,
-        "insider_score": 0.20850893025325026,
-        "news_score": -0.23635918416000898,
-        "technical_score": -0.1767376265279331
+        "analyst_score": 0.3514912375704183,
+        "fundamental_score": 0.0428419020020567,
+        "insider_score": 0.20130602733766376,
+        "news_score": -0.22880552386537775,
+        "technical_score": -0.1755553092244835
       }
     },
     "ticker:EWG": {
       "fitted": {
-        "analyst_score": 0.05002649401569295,
-        "fundamental_score": -1.2988240880815547,
+        "analyst_score": 0.02229513292469537,
+        "fundamental_score": -1.2787330002004802,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -0.7746913347952422
+        "technical_score": -0.795515832623996
       },
-      "intercept": 0.10179432975501868,
+      "intercept": 0.11685696544779164,
       "key": "ticker:EWG",
-      "n_effective": 33.41252673819161,
-      "n_raw": 46,
-      "own_share": 0.6255560030321617,
+      "n_effective": 34.373431766497966,
+      "n_raw": 47,
+      "own_share": 0.6321732995281909,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.03171156314448063,
-        "fundamental_score": -0.4680181084919218,
-        "insider_score": 0.02664060605116691,
-        "news_score": -0.17558660226282774,
-        "technical_score": -0.29804312004960287
+        "analyst_score": 0.02467480698293722,
+        "fundamental_score": -0.46276386458192503,
+        "insider_score": 0.024670764774774222,
+        "news_score": -0.174086862414229,
+        "technical_score": -0.3138037012461345
       }
     },
     "ticker:EWI": {
       "fitted": {
-        "analyst_score": -0.08260489879929017,
-        "fundamental_score": -0.5613245361582662,
-        "insider_score": 1.0704424761671547,
+        "analyst_score": -0.03895990070857172,
+        "fundamental_score": -0.5667606817768491,
+        "insider_score": 1.040465108236347,
         "news_score": 0.0,
-        "technical_score": -0.2574817017863176
+        "technical_score": -0.32939379134299046
       },
-      "intercept": -0.18300820517110747,
+      "intercept": -0.19708817036783602,
       "key": "ticker:EWI",
-      "n_effective": 32.7778430855953,
-      "n_raw": 45,
-      "own_share": 0.6210531004921152,
+      "n_effective": 33.73874811390166,
+      "n_raw": 46,
+      "own_share": 0.627829067442935,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.00915281011613678,
-        "fundamental_score": -0.27259572171484125,
-        "insider_score": 0.37706143737927333,
-        "news_score": -0.18402064545169922,
-        "technical_score": -0.15716938533804936
+        "analyst_score": 0.005929732066565356,
+        "fundamental_score": -0.26476761091584844,
+        "insider_score": 0.36464619293907885,
+        "news_score": -0.1806154142020567,
+        "technical_score": -0.18404104987645065
       }
     },
     "ticker:EWJ": {
@@ -547,55 +563,55 @@
       "own_share": 0.6058627236414857,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.058465245125304294,
-        "fundamental_score": 0.06956235446356782,
-        "insider_score": -0.16851903754522288,
-        "news_score": -0.24187616731408523,
-        "technical_score": -0.4615771955518197
+        "analyst_score": 0.058899987353831396,
+        "fundamental_score": 0.0771983722819782,
+        "insider_score": -0.16677982025673838,
+        "news_score": -0.2386282892293785,
+        "technical_score": -0.4584935308780735
       }
     },
     "ticker:EWL": {
       "fitted": {
-        "analyst_score": 0.553748131927531,
-        "fundamental_score": 0.9639852520623897,
+        "analyst_score": 0.5890000145119483,
+        "fundamental_score": 0.9841169949682114,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": 0.6410044251855695
+        "technical_score": 0.6342169123093774
       },
-      "intercept": 0.03596332694943594,
+      "intercept": 0.008453572592473308,
       "key": "ticker:EWL",
-      "n_effective": 32.7778430855953,
-      "n_raw": 45,
-      "own_share": 0.6210531004921152,
+      "n_effective": 33.73874811390166,
+      "n_raw": 46,
+      "own_share": 0.627829067442935,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.2573530631090656,
-        "fundamental_score": 0.2783621569766289,
-        "insider_score": 0.03931420284075243,
-        "news_score": -0.25911750221526825,
-        "technical_score": 0.1658530748582848
+        "analyst_score": 0.2674928945802973,
+        "fundamental_score": 0.29071512995792465,
+        "insider_score": 0.03595831640021768,
+        "news_score": -0.2537363773259557,
+        "technical_score": 0.15209728173560463
       }
     },
     "ticker:EWN": {
       "fitted": {
-        "analyst_score": -0.1583145074998081,
-        "fundamental_score": 0.11962409916035177,
+        "analyst_score": -0.1534996259578609,
+        "fundamental_score": 0.13154638768450638,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -0.8526691041016897
+        "technical_score": -0.8577281395693483
       },
-      "intercept": -0.3975296710867366,
+      "intercept": -0.40159700207233184,
       "key": "ticker:EWN",
-      "n_effective": 31.017234804057274,
-      "n_raw": 43,
-      "own_share": 0.6079756169299585,
+      "n_effective": 31.97813983236363,
+      "n_raw": 44,
+      "own_share": 0.6152228597540689,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.08059407246061326,
-        "fundamental_score": -0.030021087222170294,
-        "insider_score": 0.03337078992846569,
-        "news_score": -0.2199448318522479,
-        "technical_score": -0.6360692185365029
+        "analyst_score": -0.07780006178582355,
+        "fundamental_score": -0.012090341425016497,
+        "insider_score": 0.03144197379167808,
+        "news_score": -0.22186724309010597,
+        "technical_score": -0.6568003799073759
       }
     },
     "ticker:EWP": {
@@ -613,99 +629,99 @@
       "own_share": 0.6048353504913735,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.09750274972104031,
-        "fundamental_score": -0.02418392291915265,
-        "insider_score": 0.03263874988606661,
-        "news_score": -0.2151200007835282,
-        "technical_score": -0.6305545766902122
+        "analyst_score": 0.09909594293330419,
+        "fundamental_score": -0.01581121917055091,
+        "insider_score": 0.030769160651717094,
+        "news_score": -0.2171196023259803,
+        "technical_score": -0.6372040749184475
       }
     },
     "ticker:EWT": {
       "fitted": {
-        "analyst_score": -0.674580070534817,
-        "fundamental_score": -1.627066459053737,
-        "insider_score": 0.9536109688211845,
+        "analyst_score": -0.7657403348176175,
+        "fundamental_score": -1.6017126959379275,
+        "insider_score": 1.005916004099647,
         "news_score": 0.0,
-        "technical_score": -1.4105316534828256
+        "technical_score": -1.4736283137365656
       },
-      "intercept": -0.3744019868958025,
+      "intercept": -0.3648801693831753,
       "key": "ticker:EWT",
-      "n_effective": 27.0304244003469,
-      "n_raw": 35,
-      "own_share": 0.5747433654914567,
+      "n_effective": 27.99132942865326,
+      "n_raw": 36,
+      "own_share": 0.5832580543588988,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.0663775263647614,
-        "fundamental_score": -0.30935228670183873,
-        "insider_score": 0.15364802731690225,
-        "news_score": -0.20741099195958848,
-        "technical_score": -0.26321116765690916
+        "analyst_score": -0.0748498442563649,
+        "fundamental_score": -0.2920721011289468,
+        "insider_score": 0.1553154539995131,
+        "news_score": -0.20560136631174472,
+        "technical_score": -0.2721612343034304
       }
     },
     "ticker:EWU": {
       "fitted": {
-        "analyst_score": -0.37006321743881115,
-        "fundamental_score": -1.022980855052995,
-        "insider_score": 1.0124776363878811,
+        "analyst_score": -0.34670689495606005,
+        "fundamental_score": -0.9919317388894141,
+        "insider_score": 1.0223539729159956,
         "news_score": 0.0,
-        "technical_score": -0.33839006914684455
+        "technical_score": -0.2894876717324516
       },
-      "intercept": 0.3059206833037448,
+      "intercept": 0.3104629554578675,
       "key": "ticker:EWU",
-      "n_effective": 23.718030062827303,
-      "n_raw": 31,
-      "own_share": 0.5425228453510383,
+      "n_effective": 24.67893509113366,
+      "n_raw": 32,
+      "own_share": 0.5523617570739972,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.054698369392382575,
-        "fundamental_score": -0.31987839392375805,
-        "insider_score": 0.24280498589468164,
-        "news_score": -0.22380597536417116,
-        "technical_score": -0.15881227542500656
+        "analyst_score": -0.052709666245768595,
+        "fundamental_score": -0.31439040279302577,
+        "insider_score": 0.25418985085982965,
+        "news_score": -0.2215406465587567,
+        "technical_score": -0.15716943354261925
       }
     },
     "ticker:EWW": {
       "fitted": {
-        "analyst_score": -0.13305656499839585,
-        "fundamental_score": -0.03202699367054476,
+        "analyst_score": -0.13077107753629033,
+        "fundamental_score": 0.06494675495641528,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -0.032700700934745815
+        "technical_score": 0.00570253325764899
       },
-      "intercept": 0.0373015605198463,
+      "intercept": -0.0030201095745818647,
       "key": "ticker:EWW",
-      "n_effective": 32.80920391341587,
-      "n_raw": 45,
-      "own_share": 0.6212781386973509,
+      "n_effective": 33.77010894172223,
+      "n_raw": 46,
+      "own_share": 0.628046132067974,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.41503875207484964,
-        "fundamental_score": -0.19363625376044588,
-        "insider_score": 0.027903078173442494,
-        "news_score": -0.18390747867142587,
-        "technical_score": -0.17951443731983616
+        "analyst_score": -0.5046483228767773,
+        "fundamental_score": 0.16120880734056195,
+        "insider_score": 0.03231440195932403,
+        "news_score": -0.2280234479655451,
+        "technical_score": -0.07380501985779159
       }
     },
     "ticker:EWY": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.7656564992713609,
-        "insider_score": -0.2997453596484448,
-        "news_score": -0.5069118485269233,
-        "technical_score": -0.32745930527598643
+        "fundamental_score": -0.7142703815697057,
+        "insider_score": -0.3038499019898264,
+        "news_score": -0.5104079855873995,
+        "technical_score": -0.35086534447911194
       },
-      "intercept": -0.567148650458068,
+      "intercept": -0.6038612917857366,
       "key": "ticker:EWY",
-      "n_effective": 21.736666804342562,
-      "n_raw": 32,
-      "own_share": 0.5208050491008768,
+      "n_effective": 22.69757183264892,
+      "n_raw": 33,
+      "own_share": 0.5315892885340403,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.023313003138751932,
-        "fundamental_score": -0.34255720723718414,
-        "insider_score": -0.05159730956673701,
-        "news_score": -0.39028441722896146,
-        "technical_score": -0.1922480628283654
+        "analyst_score": 0.024394006009296237,
+        "fundamental_score": -0.3204613192052418,
+        "insider_score": -0.058183186858150056,
+        "news_score": -0.3906047702551531,
+        "technical_score": -0.2063567176721588
       }
     },
     "ticker:EWZ": {
@@ -723,99 +739,99 @@
       "own_share": 0.32725873711181575,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.043911557968400884,
-        "fundamental_score": -0.3519321781262154,
-        "insider_score": 0.04786359269770321,
-        "news_score": -0.3559578997658731,
-        "technical_score": -0.20033477144180734
+        "analyst_score": 0.04624792045981779,
+        "fundamental_score": -0.3396538989825438,
+        "insider_score": 0.04512190504308147,
+        "news_score": -0.35889024595314195,
+        "technical_score": -0.2100860295614151
       }
     },
     "ticker:EZA": {
       "fitted": {
-        "analyst_score": 0.6662545419660262,
-        "fundamental_score": -0.8118822932967431,
+        "analyst_score": 0.6674698727400847,
+        "fundamental_score": -0.8182678526715395,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -0.44822434751273993
+        "technical_score": -0.46040734980888615
       },
-      "intercept": -0.17943914860010401,
+      "intercept": -0.17119412900174927,
       "key": "ticker:EZA",
-      "n_effective": 32.92945106851975,
-      "n_raw": 45,
-      "own_share": 0.6221385335338349,
+      "n_effective": 33.8903560968261,
+      "n_raw": 46,
+      "own_share": 0.6288760838012367,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.23230349869776076,
-        "fundamental_score": -0.3483940604182651,
-        "insider_score": 0.026883749109498877,
-        "news_score": -0.17718914326337049,
-        "technical_score": -0.2152295485111048
+        "analyst_score": 0.2337988446214022,
+        "fundamental_score": -0.34229249430191183,
+        "insider_score": 0.02489191466277047,
+        "news_score": -0.17564738518180412,
+        "technical_score": -0.2233693612321113
       }
     },
     "ticker:GDX": {
       "fitted": {
-        "analyst_score": 0.4818823585370998,
-        "fundamental_score": -0.08120415137194478,
-        "insider_score": 0.19752799001295981,
-        "news_score": -0.30002547084726083,
-        "technical_score": -1.3612520923471325
+        "analyst_score": 0.4808470301993674,
+        "fundamental_score": -0.030924313204659017,
+        "insider_score": 0.17286756610812812,
+        "news_score": -0.31757207200550447,
+        "technical_score": -1.327184328892323
       },
-      "intercept": -0.43544584830835886,
+      "intercept": -0.4230711060148564,
       "key": "ticker:GDX",
-      "n_effective": 27.428002252116897,
-      "n_raw": 37,
-      "own_share": 0.5783081924116397,
+      "n_effective": 28.388907280423254,
+      "n_raw": 38,
+      "own_share": 0.5866821318345533,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.13418219609714493,
-        "fundamental_score": -0.11557585190507355,
-        "insider_score": 0.07716860258722084,
-        "news_score": -0.26938351153350143,
-        "technical_score": -0.40368983787705925
+        "analyst_score": 0.1412786323855395,
+        "fundamental_score": -0.0945206722516421,
+        "insider_score": 0.07126040693259829,
+        "news_score": -0.27560093782521883,
+        "technical_score": -0.4173393506050014
       }
     },
     "ticker:GLD": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.3598144791314046,
-        "insider_score": 0.5952573145001953,
-        "news_score": -0.4996345989768149,
-        "technical_score": -0.4618054964673451
+        "fundamental_score": -0.3575460403112729,
+        "insider_score": 0.7169565052022331,
+        "news_score": -0.488272353308339,
+        "technical_score": -0.5153714491787355
       },
-      "intercept": -0.4298412459412517,
+      "intercept": -0.3907853270496706,
       "key": "ticker:GLD",
-      "n_effective": 14.451067572430162,
-      "n_raw": 17,
-      "own_share": 0.41946646622918543,
+      "n_effective": 15.41197260073652,
+      "n_raw": 18,
+      "own_share": 0.4352192625500894,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.0103607293695084,
-        "fundamental_score": -0.15808193660642447,
-        "insider_score": 0.3686123841027988,
-        "news_score": -0.17778116797220686,
-        "technical_score": -0.28516378194906145
+        "analyst_score": 0.00934427672571699,
+        "fundamental_score": -0.14812930047808004,
+        "insider_score": 0.3805063171694421,
+        "news_score": -0.16556317796043088,
+        "technical_score": -0.2964569276663301
       }
     },
     "ticker:GOOGL": {
       "fitted": {
-        "analyst_score": -0.7498125331034142,
-        "fundamental_score": -0.6428790030231176,
+        "analyst_score": -0.7693117386383672,
+        "fundamental_score": -0.6248565292120815,
         "insider_score": 0.0,
-        "news_score": 0.1353761000108278,
-        "technical_score": 0.286385184124886
+        "news_score": 0.1258088827571394,
+        "technical_score": 0.2799222069918299
       },
-      "intercept": 0.3817987556017658,
+      "intercept": 0.37263609079975374,
       "key": "ticker:GOOGL",
-      "n_effective": 20.08999039021287,
-      "n_raw": 28,
-      "own_share": 0.5011223548488907,
+      "n_effective": 21.050895418519225,
+      "n_raw": 29,
+      "own_share": 0.5127999085988894,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.299123842340046,
-        "fundamental_score": -0.5570923602912249,
-        "insider_score": -0.019287154192176467,
-        "news_score": -0.05631365213866276,
-        "technical_score": 0.06818299103788987
+        "analyst_score": -0.31846596429832097,
+        "fundamental_score": -0.5409483290139848,
+        "insider_score": -0.01568150699087537,
+        "news_score": -0.053726064533142374,
+        "technical_score": 0.07117813516367649
       }
     },
     "ticker:HDB": {
@@ -833,99 +849,99 @@
       "own_share": 0.3306942476439679,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.07253747436577745,
-        "fundamental_score": -0.7598417394375353,
-        "insider_score": -0.024774079174384997,
-        "news_score": -0.1275998368624366,
-        "technical_score": 0.015246870159865663
+        "analyst_score": -0.08545400925761344,
+        "fundamental_score": -0.7507350726277389,
+        "insider_score": -0.020685391549428563,
+        "news_score": -0.12479850990473136,
+        "technical_score": 0.018327016660487753
       }
     },
     "ticker:HYG": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": 0.21291800644626888,
-        "insider_score": 0.36741975181347963,
-        "news_score": 0.14897952832779154,
-        "technical_score": -0.03236912699278524
+        "fundamental_score": 0.21359792606967037,
+        "insider_score": 0.34517352663925827,
+        "news_score": 0.14749335184684076,
+        "technical_score": -0.014985577597693893
       },
-      "intercept": -0.6160341706995894,
+      "intercept": -0.5981893303572021,
       "key": "ticker:HYG",
-      "n_effective": 20.04363487617034,
-      "n_raw": 26,
-      "own_share": 0.5005448415997358,
+      "n_effective": 21.0045399044767,
+      "n_raw": 27,
+      "own_share": 0.5122491303013869,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.009759405135148077,
-        "fundamental_score": 0.18900294621441308,
-        "insider_score": 0.13081131299662754,
-        "news_score": 0.17773460867211258,
-        "technical_score": -0.4926917269816988
+        "analyst_score": -0.017410548883648045,
+        "fundamental_score": 0.21792407524607557,
+        "insider_score": 0.1772881742144544,
+        "news_score": 0.10737163147084947,
+        "technical_score": -0.4800055701849726
       }
     },
     "ticker:IEF": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": 0.6251536985768347,
-        "insider_score": -0.36709755737945277,
-        "news_score": -0.19745277133584857,
-        "technical_score": -0.36795106500051333
+        "fundamental_score": 0.5662922061633285,
+        "insider_score": -0.47289377716398623,
+        "news_score": -0.37648325993844345,
+        "technical_score": -0.6132190835082719
       },
-      "intercept": -0.10204084766198257,
+      "intercept": -0.07933609799141764,
       "key": "ticker:IEF",
-      "n_effective": 26.01841479009842,
-      "n_raw": 33,
-      "own_share": 0.5653913744916021,
+      "n_effective": 26.979319818404775,
+      "n_raw": 34,
+      "own_share": 0.5742807669989991,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.005949307634040229,
-        "fundamental_score": 0.22711595514430563,
-        "insider_score": -0.28560659527958837,
-        "news_score": -0.058565657012320506,
-        "technical_score": -0.4227624849297452
+        "analyst_score": -0.009721066661049339,
+        "fundamental_score": 0.15037165903747807,
+        "insider_score": -0.2589936653585135,
+        "news_score": -0.14382575844569048,
+        "technical_score": -0.43708785049726856
       }
     },
     "ticker:IGV": {
       "fitted": {
-        "analyst_score": -0.49709305648607366,
-        "fundamental_score": 0.09056076505309366,
+        "analyst_score": -0.49453208304297114,
+        "fundamental_score": 0.09155022067058301,
         "insider_score": 0.0,
-        "news_score": -0.21331692848233402,
-        "technical_score": -1.7261911782744195
+        "news_score": -0.21585141063472793,
+        "technical_score": -1.7243707615480504
       },
-      "intercept": 0.07401570364470722,
+      "intercept": 0.07802007720485953,
       "key": "ticker:IGV",
-      "n_effective": 33.23109972261343,
-      "n_raw": 46,
-      "own_share": 0.6242797893671229,
+      "n_effective": 34.192004750919786,
+      "n_raw": 47,
+      "own_share": 0.6309418687881159,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.11481132421356625,
-        "fundamental_score": -0.06874642125893445,
-        "insider_score": 0.02901825138816006,
-        "news_score": -0.24846080339184423,
-        "technical_score": -0.538963199747495
+        "analyst_score": -0.11488924271580828,
+        "fundamental_score": -0.05943925069212434,
+        "insider_score": 0.02695720782529669,
+        "news_score": -0.24892920070119173,
+        "technical_score": -0.549785098065579
       }
     },
     "ticker:INDA": {
       "fitted": {
-        "analyst_score": 0.010720145451223354,
-        "fundamental_score": -0.08590791590848312,
-        "insider_score": -1.3703539308390178,
-        "news_score": 0.013850045041986376,
-        "technical_score": 0.056694086135338814
+        "analyst_score": 0.0015098468416912905,
+        "fundamental_score": -0.0605976208011534,
+        "insider_score": -1.3734224479947206,
+        "news_score": 0.011255280706634794,
+        "technical_score": 0.061848993484276533
       },
-      "intercept": 0.0719668743714245,
+      "intercept": 0.08763047815978846,
       "key": "ticker:INDA",
-      "n_effective": 31.49677538545616,
-      "n_raw": 43,
-      "own_share": 0.6116261678464542,
+      "n_effective": 32.45768041376252,
+      "n_raw": 44,
+      "own_share": 0.6187402904160264,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.024612129289181748,
-        "fundamental_score": -0.13814810634349942,
-        "insider_score": -0.5823617524686533,
-        "news_score": -0.19874720845432398,
-        "technical_score": -0.05613080344434158
+        "analyst_score": 0.021630284580146333,
+        "fundamental_score": -0.11796482096466535,
+        "insider_score": -0.604926161038914,
+        "news_score": -0.1978062833324618,
+        "technical_score": -0.05767245008381252
       }
     },
     "ticker:ITA": {
@@ -943,121 +959,121 @@
       "own_share": 0.5469587492798722,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.06011035814689396,
-        "fundamental_score": 0.004874399470678242,
-        "insider_score": 0.12475718180662483,
-        "news_score": -0.35237750424251524,
-        "technical_score": -0.4578805563332877
+        "analyst_score": 0.060825688318625705,
+        "fundamental_score": 0.014984610257517588,
+        "insider_score": 0.11992991172430803,
+        "news_score": -0.3476204668564958,
+        "technical_score": -0.4566393228430529
       }
     },
     "ticker:IWM": {
       "fitted": {
-        "analyst_score": -0.42804263841832735,
-        "fundamental_score": -0.7242381747469503,
-        "insider_score": -0.9803690534047735,
+        "analyst_score": -0.34305013478583046,
+        "fundamental_score": -0.6725449580690152,
+        "insider_score": -0.9816467542281122,
         "news_score": 0.0,
-        "technical_score": -0.6201419251954209
+        "technical_score": -0.6459193518937838
       },
-      "intercept": -0.04603295967113187,
+      "intercept": -0.10301209516585048,
       "key": "ticker:IWM",
-      "n_effective": 31.947544220310963,
-      "n_raw": 44,
-      "own_share": 0.6149962370660017,
+      "n_effective": 32.90844924861732,
+      "n_raw": 45,
+      "own_share": 0.6219885427747125,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": -0.09158250296174551,
-        "fundamental_score": -0.17547614187178018,
-        "insider_score": -0.34214654448950116,
-        "news_score": 0.014880525954185198,
-        "technical_score": -0.37591428472278793
+        "analyst_score": -0.08911335545604235,
+        "fundamental_score": -0.1708579662206369,
+        "insider_score": -0.33559361646044555,
+        "news_score": -0.029462887197796224,
+        "technical_score": -0.37497217466507893
       }
     },
     "ticker:IYT": {
       "fitted": {
-        "analyst_score": -0.20336147891876652,
-        "fundamental_score": -0.6762865560045441,
-        "insider_score": -0.10298539487740359,
-        "news_score": 0.0012837613567465661,
-        "technical_score": -0.8798855124084405
+        "analyst_score": -0.2337445017407405,
+        "fundamental_score": -0.8416623144789938,
+        "insider_score": -0.08442172907101923,
+        "news_score": -0.022912865429276046,
+        "technical_score": -0.9076454219075379
       },
-      "intercept": 0.32541531176024907,
+      "intercept": 0.29440786194518825,
       "key": "ticker:IYT",
-      "n_effective": 33.44388756601218,
-      "n_raw": 46,
-      "own_share": 0.6257757264514742,
+      "n_effective": 34.404792594318536,
+      "n_raw": 47,
+      "own_share": 0.6323853277204003,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.05626826251969218,
-        "fundamental_score": -0.3425848600410143,
-        "insider_score": -0.008720343997097526,
-        "news_score": -0.19195230175968972,
-        "technical_score": -0.4004742316825063
+        "analyst_score": -0.05768537356266527,
+        "fundamental_score": -0.3626591845395358,
+        "insider_score": -0.0009649926422976257,
+        "news_score": -0.19776723530107748,
+        "technical_score": -0.3809232139544238
       }
     },
     "ticker:JPM": {
       "fitted": {
-        "analyst_score": -0.4013986645385195,
-        "fundamental_score": 0.015835720768284604,
-        "insider_score": -0.35883335900034724,
-        "news_score": -0.6090464791840023,
-        "technical_score": -0.46355682301237217
+        "analyst_score": -0.32731056134886555,
+        "fundamental_score": -0.03232889191854731,
+        "insider_score": -0.33219331214866715,
+        "news_score": -0.6210561334150749,
+        "technical_score": -0.2899709932667316
       },
-      "intercept": -0.2270161135233521,
+      "intercept": -0.24890580624967343,
       "key": "ticker:JPM",
-      "n_effective": 13.785660952111636,
-      "n_raw": 20,
-      "own_share": 0.4080328921684162,
+      "n_effective": 14.746565980417994,
+      "n_raw": 21,
+      "own_share": 0.42440355080639236,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.15921878258077252,
-        "fundamental_score": -0.37555021900932695,
-        "insider_score": -0.10022739353822793,
-        "news_score": -0.23981593104416687,
-        "technical_score": -0.12518767382750573
+        "analyst_score": -0.1649933736787753,
+        "fundamental_score": -0.3711352375961381,
+        "insider_score": -0.10456555088903155,
+        "news_score": -0.2636889683574042,
+        "technical_score": -0.0956168694786508
       }
     },
     "ticker:KRE": {
       "fitted": {
-        "analyst_score": 0.7327397160387421,
-        "fundamental_score": -0.12416864418621082,
-        "insider_score": -0.6686218614322074,
+        "analyst_score": 0.7355709170297039,
+        "fundamental_score": -0.13507372637793305,
+        "insider_score": -0.7210582106852066,
         "news_score": 0.0,
-        "technical_score": -0.04879269182023375
+        "technical_score": -0.03112065826030852
       },
-      "intercept": -0.2758819976845935,
+      "intercept": -0.3005687377651444,
       "key": "ticker:KRE",
-      "n_effective": 25.065765152004982,
-      "n_raw": 34,
-      "own_share": 0.5562041400486418,
+      "n_effective": 26.026670180311342,
+      "n_raw": 35,
+      "own_share": 0.565469326335162,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.2977995473581177,
-        "fundamental_score": -0.15487627126584128,
-        "insider_score": -0.21844207848260927,
-        "news_score": -0.22213525640570683,
-        "technical_score": -0.10674684648772485
+        "analyst_score": 0.2946932703888644,
+        "fundamental_score": -0.14680687062665823,
+        "insider_score": -0.23585426257164877,
+        "news_score": -0.21838647562402838,
+        "technical_score": -0.10425912078880026
       }
     },
     "ticker:KSA": {
       "fitted": {
-        "analyst_score": 0.07314729930576484,
-        "fundamental_score": -0.6243363062100439,
-        "insider_score": -0.3452165089779364,
-        "news_score": 0.19061480332174757,
-        "technical_score": -0.35540052503959363
+        "analyst_score": 0.08687834799301193,
+        "fundamental_score": -0.5408170364969096,
+        "insider_score": -0.2800259543666666,
+        "news_score": 0.18143374760805972,
+        "technical_score": -0.3626865492370856
       },
-      "intercept": -0.24103895697991007,
+      "intercept": -0.2592017224296691,
       "key": "ticker:KSA",
-      "n_effective": 30.681656089718867,
-      "n_raw": 42,
-      "own_share": 0.6053799038335461,
+      "n_effective": 31.642561118025228,
+      "n_raw": 43,
+      "own_share": 0.6127225380187576,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.05730432188720722,
-        "fundamental_score": -0.41062120962419785,
-        "insider_score": -0.1295657360780123,
-        "news_score": -0.1407672371208741,
-        "technical_score": -0.2617414952897086
+        "analyst_score": 0.06990347378553978,
+        "fundamental_score": -0.38936506025463913,
+        "insider_score": -0.11599374915832637,
+        "news_score": -0.13425695101138121,
+        "technical_score": -0.29048076579011345
       }
     },
     "ticker:LLY": {
@@ -1075,77 +1091,77 @@
       "own_share": 0.24522335056545533,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.10444293015939832,
-        "fundamental_score": -0.5155067265296434,
-        "insider_score": -0.032173206791053545,
-        "news_score": -0.32323174725271553,
-        "technical_score": 0.024645389267189226
+        "analyst_score": -0.12092261937114637,
+        "fundamental_score": -0.5057150059427654,
+        "insider_score": -0.026812492237752707,
+        "news_score": -0.31798940182918733,
+        "technical_score": 0.028560480619148215
       }
     },
     "ticker:LQD": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.2152854241025802,
-        "insider_score": -0.23270926517875812,
+        "fundamental_score": -0.24650283054345598,
+        "insider_score": -0.23509024536528692,
         "news_score": 0.0,
-        "technical_score": -0.8916257814700991
+        "technical_score": -0.845295840329078
       },
-      "intercept": -0.1478046885981322,
+      "intercept": -0.11403095034916753,
       "key": "ticker:LQD",
-      "n_effective": 34.336210588465164,
-      "n_raw": 47,
-      "own_share": 0.6319213323233526,
+      "n_effective": 35.29711561677152,
+      "n_raw": 48,
+      "own_share": 0.6383174822606111,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.004735197793162462,
-        "fundamental_score": -0.11296611722863313,
-        "insider_score": -0.2242440081776298,
-        "news_score": 0.014085440817540143,
-        "technical_score": -0.6439692359830345
+        "analyst_score": -0.00802453240964671,
+        "fundamental_score": -0.13063412191169457,
+        "insider_score": -0.21316775469166588,
+        "news_score": -0.02819018052995058,
+        "technical_score": -0.6199834104570423
       }
     },
     "ticker:MCHI": {
       "fitted": {
-        "analyst_score": 0.5251116301832438,
-        "fundamental_score": -0.7112688877899273,
-        "insider_score": 2.0366917105906643,
-        "news_score": -0.09015061182848688,
-        "technical_score": 0.8278445497593853
+        "analyst_score": 0.5808015434297035,
+        "fundamental_score": -0.6699084807836475,
+        "insider_score": 1.9626786423200782,
+        "news_score": -0.1020401949956627,
+        "technical_score": 0.8600860744757016
       },
-      "intercept": -0.04326372922314207,
+      "intercept": -0.05340918566159078,
       "key": "ticker:MCHI",
-      "n_effective": 32.01038823512139,
-      "n_raw": 44,
-      "own_share": 0.6154614360964437,
+      "n_effective": 32.97129326342775,
+      "n_raw": 45,
+      "own_share": 0.6224370075214243,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.1103769493588174,
-        "fundamental_score": -0.22433897088230342,
-        "insider_score": 0.3811122835006019,
-        "news_score": -0.22597029870172883,
-        "technical_score": 0.05820149755654847
+        "analyst_score": 0.12379559002333985,
+        "fundamental_score": -0.21113668450803022,
+        "insider_score": 0.3747794044357854,
+        "news_score": -0.22860210244832835,
+        "technical_score": 0.0616862185845162
       }
     },
     "ticker:MELI": {
       "fitted": {
-        "analyst_score": 0.3161021077882147,
-        "fundamental_score": -0.642481887076237,
-        "insider_score": -0.3936879920129524,
-        "news_score": 0.45849959576785415,
-        "technical_score": -0.5912222689232959
+        "analyst_score": 0.27816190368800414,
+        "fundamental_score": -0.6342436749289382,
+        "insider_score": -0.3649601329473932,
+        "news_score": 0.4714525220502896,
+        "technical_score": -0.5953788293977733
       },
-      "intercept": -0.7936487650097581,
+      "intercept": -0.7961454730442811,
       "key": "ticker:MELI",
-      "n_effective": 23.42956839194224,
-      "n_raw": 34,
-      "own_share": 0.5394842559911158,
+      "n_effective": 24.390473420248597,
+      "n_raw": 35,
+      "own_share": 0.5494528789846821,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": 0.023164199915220736,
-        "fundamental_score": -0.5984149611330366,
-        "insider_score": -0.14269187993302418,
-        "news_score": 0.030522086770282456,
-        "technical_score": -0.20520687224843606
+        "analyst_score": 0.005382931094919874,
+        "fundamental_score": -0.5989753761860912,
+        "insider_score": -0.13648361179926569,
+        "news_score": 0.04545401222877367,
+        "technical_score": -0.2137040686909496
       }
     },
     "ticker:MSFT": {
@@ -1163,11 +1179,11 @@
       "own_share": 0.3999666027021108,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.2287219605728517,
-        "fundamental_score": -0.5079636010163843,
-        "insider_score": -0.13454871964490353,
-        "news_score": 0.0869522828316191,
-        "technical_score": -0.04181343593424131
+        "analyst_score": -0.2418786026925495,
+        "fundamental_score": -0.5013141405509263,
+        "insider_score": -0.12983465020548915,
+        "news_score": 0.08868764824724916,
+        "technical_score": -0.03828495830378595
       }
     },
     "ticker:NVDA": {
@@ -1185,11 +1201,11 @@
       "own_share": 0.1326400833422441,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.09845697115007437,
-        "fundamental_score": -0.5827225796106559,
-        "insider_score": -0.030035886991148817,
-        "news_score": -0.2067797601847816,
-        "technical_score": -0.08200480206333931
+        "analyst_score": -0.1147793834362378,
+        "fundamental_score": -0.5775020777598253,
+        "insider_score": -0.025239167187550805,
+        "news_score": -0.20435100030594477,
+        "technical_score": -0.0781283713104413
       }
     },
     "ticker:NVO": {
@@ -1207,11 +1223,11 @@
       "own_share": 0.38923285854339157,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.1467540441120456,
-        "fundamental_score": -0.45933819217394173,
-        "insider_score": -0.020971715696077003,
-        "news_score": -0.14909589658093028,
-        "technical_score": -0.22384015143700542
+        "analyst_score": -0.15815071070759004,
+        "fundamental_score": -0.4556931231723595,
+        "insider_score": -0.017622540623456577,
+        "news_score": -0.14740008311326028,
+        "technical_score": -0.22113354238333363
       }
     },
     "ticker:PG": {
@@ -1229,33 +1245,33 @@
       "own_share": 0.4425023521407665,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": 0.08931460231243633,
-        "fundamental_score": -0.5619013251139792,
-        "insider_score": 0.00020240264755928917,
-        "news_score": -0.3094362758884164,
-        "technical_score": 0.03914539403760887
+        "analyst_score": 0.0770880940264687,
+        "fundamental_score": -0.5646609973201377,
+        "insider_score": 0.004126237408884758,
+        "news_score": -0.31132073553439576,
+        "technical_score": 0.042803935710113
       }
     },
     "ticker:RSP": {
       "fitted": {
-        "analyst_score": 0.8895600806092155,
-        "fundamental_score": 0.3685331487982637,
-        "insider_score": 0.8141122072099081,
+        "analyst_score": 0.8202188645774899,
+        "fundamental_score": 0.41631435598095423,
+        "insider_score": 0.8202664575874452,
         "news_score": 0.0,
-        "technical_score": -0.06800596991481438
+        "technical_score": -0.06623323261803536
       },
-      "intercept": 0.3445375197840009,
+      "intercept": 0.3095798846804271,
       "key": "ticker:RSP",
-      "n_effective": 28.012603841352846,
-      "n_raw": 37,
-      "own_share": 0.5834427129575054,
+      "n_effective": 28.973508869659206,
+      "n_raw": 38,
+      "own_share": 0.5916159478539897,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.34662416163106236,
-        "fundamental_score": 0.12243538845177801,
-        "insider_score": 0.1291995637026318,
-        "news_score": 0.02229225188147317,
-        "technical_score": -0.37944863433305465
+        "analyst_score": 0.30124095260268396,
+        "fundamental_score": 0.14053741329483707,
+        "insider_score": 0.15862207159843797,
+        "news_score": -0.04368242702178091,
+        "technical_score": -0.3559171354822601
       }
     },
     "ticker:RY": {
@@ -1273,99 +1289,99 @@
       "own_share": 0.41317271953401463,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": 0.018070146681796306,
-        "fundamental_score": -0.48232252191849434,
-        "insider_score": 0.2999467132998284,
-        "news_score": -0.1420366843302545,
-        "technical_score": -0.0576239337696265
+        "analyst_score": 0.00483823136152361,
+        "fundamental_score": -0.48722875268876753,
+        "insider_score": 0.30968888556337426,
+        "news_score": -0.14273994848412253,
+        "technical_score": -0.055504181902212
       }
     },
     "ticker:SHY": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": 0.34195694591872045,
-        "insider_score": 1.7141272898175612,
+        "fundamental_score": 0.2522374104895871,
+        "insider_score": 1.475553387938457,
         "news_score": 0.0,
-        "technical_score": -0.9085861637084963
+        "technical_score": -0.8266046013476714
       },
-      "intercept": 0.07299076785994099,
+      "intercept": 0.09710193252377919,
       "key": "ticker:SHY",
-      "n_effective": 33.4489700065229,
-      "n_raw": 46,
-      "own_share": 0.6258113112832819,
+      "n_effective": 34.409875034829255,
+      "n_raw": 47,
+      "own_share": 0.6324196667020932,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.006469696380339466,
-        "fundamental_score": 0.08142121264240258,
-        "insider_score": 0.32989990000805963,
-        "news_score": 0.01924492480637517,
-        "technical_score": -0.5629642661628231
+        "analyst_score": -0.010562699049420563,
+        "fundamental_score": 0.06502067437498947,
+        "insider_score": 0.3414259577755503,
+        "news_score": -0.03710675935818328,
+        "technical_score": -0.5458839094418564
       }
     },
     "ticker:SLV": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.1262449448298348,
-        "insider_score": 0.041395356495492266,
+        "fundamental_score": -0.1281909321169683,
+        "insider_score": 0.06715001384679209,
         "news_score": 0.0,
-        "technical_score": -0.6865539001078421
+        "technical_score": -0.6767571897735855
       },
-      "intercept": -0.5848770248033304,
+      "intercept": -0.5751763942812416,
       "key": "ticker:SLV",
-      "n_effective": 32.058105802562736,
-      "n_raw": 44,
-      "own_share": 0.6158139123261102,
+      "n_effective": 33.01901083086909,
+      "n_raw": 45,
+      "own_share": 0.622776817474017,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.006856534291937763,
-        "fundamental_score": -0.14351243719112572,
-        "insider_score": 0.18756446766920568,
-        "news_score": -0.045283209199899616,
-        "technical_score": -0.6167833516478313
+        "analyst_score": 0.00624114381236497,
+        "fundamental_score": -0.14046706007714538,
+        "insider_score": 0.20181032320572856,
+        "news_score": -0.04228271523899331,
+        "technical_score": -0.6091987576657678
       }
     },
     "ticker:SMH": {
       "fitted": {
-        "analyst_score": 0.027461090054792303,
-        "fundamental_score": 0.16278808478382417,
-        "insider_score": -0.27181861168334953,
-        "news_score": -0.22702529530463725,
-        "technical_score": -1.1161550002958114
+        "analyst_score": -0.04472210522796341,
+        "fundamental_score": 0.22065377003389222,
+        "insider_score": -0.2187824562648388,
+        "news_score": -0.23881107417164849,
+        "technical_score": -1.0667274842630454
       },
-      "intercept": -0.5558853835958587,
+      "intercept": -0.5558856521496851,
       "key": "ticker:SMH",
-      "n_effective": 33.333242376369014,
-      "n_raw": 46,
-      "own_share": 0.624999360457754,
+      "n_effective": 34.29414740467537,
+      "n_raw": 47,
+      "own_share": 0.6316361715576408,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.03178633346985652,
-        "fundamental_score": -0.03498696149643183,
-        "insider_score": -0.08085510874996696,
-        "news_score": -0.3051207398849874,
-        "technical_score": -0.5472508563987573
+        "analyst_score": 0.002870944153945816,
+        "fundamental_score": 0.000754021502624649,
+        "insider_score": -0.06868974197867221,
+        "news_score": -0.3383270636130999,
+        "technical_score": -0.5893582287516573
       }
     },
     "ticker:SOYB": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.8336166110396018,
-        "insider_score": -0.03318759349623775,
+        "fundamental_score": -0.8301170910015716,
+        "insider_score": -0.016659390737288067,
         "news_score": 0.0,
-        "technical_score": -0.1945602027743215
+        "technical_score": -0.18639427817902346
       },
-      "intercept": -0.25979769416481713,
+      "intercept": -0.25580277916004107,
       "key": "ticker:SOYB",
-      "n_effective": 31.1177466177182,
-      "n_raw": 43,
-      "own_share": 0.608746446717045,
+      "n_effective": 32.07865164602456,
+      "n_raw": 44,
+      "own_share": 0.6159654797528402,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.007259014067197295,
-        "fundamental_score": -0.5526241347577243,
-        "insider_score": 0.14719150246521118,
-        "news_score": -0.047941341586583135,
-        "technical_score": -0.2449840071232841
+        "analyst_score": 0.006482609683545536,
+        "fundamental_score": -0.5557543238722074,
+        "insider_score": 0.14967681616092157,
+        "news_score": -0.043918606507968014,
+        "technical_score": -0.2441676437753575
       }
     },
     "ticker:TEVA": {
@@ -1383,55 +1399,55 @@
       "own_share": 0.3176195288876797,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.03387873612633779,
-        "fundamental_score": -0.5274620982626367,
-        "insider_score": 0.10516956716771515,
-        "news_score": -0.29146676086517986,
-        "technical_score": -0.04202283757813042
+        "analyst_score": -0.05406116922099626,
+        "fundamental_score": -0.5144919215023142,
+        "insider_score": 0.10994826003948084,
+        "news_score": -0.2848749533491906,
+        "technical_score": -0.03662369588801806
       }
     },
     "ticker:TIP": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.15944674790093236,
-        "insider_score": -0.8632202555059039,
-        "news_score": 0.0,
-        "technical_score": -0.2865659138938829
+        "fundamental_score": -0.25087524003848516,
+        "insider_score": -1.0342845634030213,
+        "news_score": -0.11220215745265695,
+        "technical_score": -0.7062934419249581
       },
-      "intercept": -0.6130974331081012,
+      "intercept": -0.5787318549765695,
       "key": "ticker:TIP",
-      "n_effective": 23.439558276490835,
-      "n_raw": 30,
-      "own_share": 0.5395901617437981,
+      "n_effective": 24.400463304797192,
+      "n_raw": 31,
+      "own_share": 0.5495542498575882,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.005923004622414771,
-        "fundamental_score": -0.07998988236100468,
-        "insider_score": -0.49895534473588105,
-        "news_score": 0.01761872148012669,
-        "technical_score": -0.39751304680057287
+        "analyst_score": -0.009993893383063453,
+        "fundamental_score": -0.08054620613977787,
+        "insider_score": -0.39482870618413046,
+        "news_score": -0.06441998677453156,
+        "technical_score": -0.4502112075184967
       }
     },
     "ticker:TLT": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": 0.08916448104439005,
-        "insider_score": -0.9256682090771908,
-        "news_score": -0.14045174874425734,
-        "technical_score": -0.37100891524260793
+        "fundamental_score": 0.028857366092308306,
+        "insider_score": -0.9781955581401485,
+        "news_score": -0.13104793311578916,
+        "technical_score": -0.49388800591433657
       },
-      "intercept": -0.142555875865991,
+      "intercept": -0.11466963814214788,
       "key": "ticker:TLT",
-      "n_effective": 25.688981319562775,
-      "n_raw": 33,
-      "own_share": 0.5622576949108615,
+      "n_effective": 26.649886347869135,
+      "n_raw": 34,
+      "own_share": 0.5712744110272938,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.0059949737380018565,
-        "fundamental_score": 0.020518577011321947,
-        "insider_score": -0.5079402002953457,
-        "news_score": -0.03724743857146067,
-        "technical_score": -0.4282988103838698
+        "analyst_score": -0.009708127814381773,
+        "fundamental_score": -0.004269225147608968,
+        "insider_score": -0.470546526792836,
+        "news_score": -0.0809235952128633,
+        "technical_score": -0.43455252503230996
       }
     },
     "ticker:TM": {
@@ -1449,33 +1465,33 @@
       "own_share": 0.4949399997535629,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.025269782207720075,
-        "fundamental_score": -0.4466480169121323,
-        "insider_score": -0.01868144552625722,
-        "news_score": -0.3718948905659424,
-        "technical_score": -0.13750586478794802
+        "analyst_score": -0.0354218465057024,
+        "fundamental_score": -0.44340101704910984,
+        "insider_score": -0.0156980257343915,
+        "news_score": -0.3703842727710952,
+        "technical_score": -0.13509483793970106
       }
     },
     "ticker:TUR": {
       "fitted": {
-        "analyst_score": -0.458907184038392,
-        "fundamental_score": -0.11700709138317894,
+        "analyst_score": -0.48787062312290286,
+        "fundamental_score": -0.040822583609067736,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -0.026041320730461396
+        "technical_score": 0.013485104344426934
       },
-      "intercept": -0.29557865781502674,
+      "intercept": -0.29364817763649304,
       "key": "ticker:TUR",
-      "n_effective": 33.483656651959386,
-      "n_raw": 46,
-      "own_share": 0.6260539900974161,
+      "n_effective": 34.44456168026574,
+      "n_raw": 47,
+      "own_share": 0.6326538522349918,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.4764814708054666,
-        "fundamental_score": -0.2142503579766762,
-        "insider_score": 0.027538859370346596,
-        "news_score": -0.18150693485522987,
-        "technical_score": -0.10022237699228075
+        "analyst_score": -0.5911564327296362,
+        "fundamental_score": -0.13372336979549532,
+        "insider_score": 0.02641715238167546,
+        "news_score": -0.18641007743492397,
+        "technical_score": -0.06229296765826902
       }
     },
     "ticker:UNG": {
@@ -1493,11 +1509,11 @@
       "own_share": 0.5466637876128386,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.009234806297161603,
-        "fundamental_score": 0.11654060555586267,
-        "insider_score": 0.5105378874166361,
-        "news_score": -0.06099023904345333,
-        "technical_score": -0.3026964616868864
+        "analyst_score": 0.008499953405841799,
+        "fundamental_score": 0.11928030839772213,
+        "insider_score": 0.5055212265777532,
+        "news_score": -0.05758577597456955,
+        "technical_score": -0.3091127356441133
       }
     },
     "ticker:USO": {
@@ -1515,187 +1531,187 @@
       "own_share": 0.5751692071016768,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.009579806077167534,
-        "fundamental_score": 0.14475875260557436,
-        "insider_score": 0.16196145577607618,
-        "news_score": -0.24260243567840645,
-        "technical_score": -0.4410975498627755
+        "analyst_score": 0.008815147176609785,
+        "fundamental_score": 0.14739096231675775,
+        "insider_score": 0.15934159383273455,
+        "news_score": -0.23772604793777827,
+        "technical_score": -0.4467262487361196
       }
     },
     "ticker:UUP": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": -0.46314851485606,
-        "insider_score": 0.5253694450171165,
+        "fundamental_score": -0.44620386584791355,
+        "insider_score": 0.6483682837438456,
         "news_score": 0.0,
         "technical_score": 0.0
       },
-      "intercept": 0.801346589049677,
+      "intercept": 0.7516291119044033,
       "key": "ticker:UUP",
-      "n_effective": 24.48112081011419,
-      "n_raw": 31,
-      "own_share": 0.5503710420117749,
+      "n_effective": 25.442025838420548,
+      "n_raw": 32,
+      "own_share": 0.5598787767271964,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.008030042716378217,
-        "fundamental_score": -0.37733222756017865,
-        "insider_score": 0.2119484756746208,
-        "news_score": 0.023886371041815537,
-        "technical_score": -0.37880288300700676
+        "analyst_score": -0.012908848993996844,
+        "fundamental_score": -0.32110686290644563,
+        "insider_score": 0.27743692738804,
+        "news_score": -0.0453487835798601,
+        "technical_score": -0.3431985771316575
       }
     },
     "ticker:VGK": {
       "fitted": {
-        "analyst_score": -0.31205248872877733,
-        "fundamental_score": -0.3889616571743786,
-        "insider_score": 0.43587167072645033,
+        "analyst_score": -0.31334920937883964,
+        "fundamental_score": -0.38533393562336926,
+        "insider_score": 0.43246430351715853,
         "news_score": 0.0,
-        "technical_score": -0.5044963344515132
+        "technical_score": -0.5014911125992182
       },
-      "intercept": 0.09953021660450939,
+      "intercept": 0.10169542184830256,
       "key": "ticker:VGK",
-      "n_effective": 34.336210588465164,
-      "n_raw": 47,
-      "own_share": 0.6319213323233526,
+      "n_effective": 35.29711561677152,
+      "n_raw": 48,
+      "own_share": 0.6383174822606111,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": -0.1515295246515224,
-        "fundamental_score": -0.21161076960030714,
-        "insider_score": 0.07003342077432725,
-        "news_score": 0.01849484788148681,
-        "technical_score": -0.5483314370923564
+        "analyst_score": -0.16319987629529137,
+        "fundamental_score": -0.20342013814520263,
+        "insider_score": 0.08627526006720786,
+        "news_score": -0.03524428809335495,
+        "technical_score": -0.5118604373989433
       }
     },
     "ticker:VNQ": {
       "fitted": {
-        "analyst_score": 0.023672709508638694,
-        "fundamental_score": 0.1208195733326093,
-        "insider_score": 0.2233790714185732,
-        "news_score": -0.15099190420194142,
-        "technical_score": 0.6253742653600686
+        "analyst_score": 0.027845685187552822,
+        "fundamental_score": 0.1317687639598899,
+        "insider_score": 0.2248070271634564,
+        "news_score": -0.1499012567080134,
+        "technical_score": 0.6416773783374756
       },
-      "intercept": 0.34051494679525357,
+      "intercept": 0.3342795025342895,
       "key": "ticker:VNQ",
-      "n_effective": 31.320088520214373,
-      "n_raw": 43,
-      "own_share": 0.6102890587937658,
+      "n_effective": 32.28099354852073,
+      "n_raw": 44,
+      "own_share": 0.6174517995447336,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.041739561750195574,
-        "fundamental_score": -0.03368999812437139,
-        "insider_score": 0.2023648846935944,
-        "news_score": -0.36276339812420316,
-        "technical_score": 0.35944215730763546
+        "analyst_score": 0.04703081784256991,
+        "fundamental_score": -0.015668332405028455,
+        "insider_score": 0.20299700403210855,
+        "news_score": -0.36696831107676525,
+        "technical_score": 0.3673355346435278
       }
     },
     "ticker:VWO": {
       "fitted": {
-        "analyst_score": 0.5117612328963677,
-        "fundamental_score": 0.4735824130965183,
-        "insider_score": 0.08301256245021765,
+        "analyst_score": 0.5918576843178089,
+        "fundamental_score": 0.3924806331903981,
+        "insider_score": 0.034219360007776436,
         "news_score": 0.0,
-        "technical_score": -0.5467347054882322
+        "technical_score": -0.5856288269054677
       },
-      "intercept": -0.6640942804957457,
+      "intercept": -0.7053547414382955,
       "key": "ticker:VWO",
-      "n_effective": 31.989369648528974,
-      "n_raw": 44,
-      "own_share": 0.6153059724476598,
+      "n_effective": 32.950274676835335,
+      "n_raw": 45,
+      "own_share": 0.6222871340693991,
       "parent": "kind:broad fund",
       "weights": {
-        "analyst_score": 0.21899167277164208,
-        "fundamental_score": 0.18457189653347356,
-        "insider_score": -0.09641092937874188,
-        "news_score": 0.016125937695984856,
-        "technical_score": -0.4838995636201576
+        "analyst_score": 0.23747161262185063,
+        "fundamental_score": 0.14993116706023216,
+        "insider_score": -0.0979427068207029,
+        "news_score": -0.03160378837315605,
+        "technical_score": -0.48305072512405833
       }
     },
     "ticker:WEAT": {
       "fitted": {
         "analyst_score": 0.0,
-        "fundamental_score": 0.6668619580552907,
-        "insider_score": 0.4210582995617629,
+        "fundamental_score": 0.6714178998335264,
+        "insider_score": 0.49405905698441865,
         "news_score": 0.0,
-        "technical_score": -0.3180022255208946
+        "technical_score": -0.3269535768009298
       },
-      "intercept": -0.4199870986574369,
+      "intercept": -0.434579509813117,
       "key": "ticker:WEAT",
-      "n_effective": 30.967554647160444,
-      "n_raw": 43,
-      "own_share": 0.6075934947545251,
+      "n_effective": 31.928459675466804,
+      "n_raw": 44,
+      "own_share": 0.614854741985562,
       "parent": "kind:commodity fund",
       "weights": {
-        "analyst_score": 0.007844521673175479,
-        "fundamental_score": 0.2627524314709606,
-        "insider_score": 0.3842748397457518,
-        "news_score": -0.05180826068604983,
-        "technical_score": -0.29331994642406234
+        "analyst_score": 0.007079477865431951,
+        "fundamental_score": 0.251817973278683,
+        "insider_score": 0.4006595225905999,
+        "news_score": -0.04796228954566999,
+        "technical_score": -0.29248073671961516
       }
     },
     "ticker:XBI": {
       "fitted": {
-        "analyst_score": 0.8986280416708918,
-        "fundamental_score": -0.637850410766705,
-        "insider_score": 0.15088309110424636,
+        "analyst_score": 0.9030261117922415,
+        "fundamental_score": -0.5481335047534718,
+        "insider_score": 0.10879757667113947,
         "news_score": 0.0,
-        "technical_score": -0.28051757950661865
+        "technical_score": -0.32349484661227007
       },
-      "intercept": 0.12182753388055163,
+      "intercept": 0.054774721537071636,
       "key": "ticker:XBI",
-      "n_effective": 31.90060778737978,
-      "n_raw": 44,
-      "own_share": 0.6146480580355895,
+      "n_effective": 32.86151281568614,
+      "n_raw": 45,
+      "own_share": 0.6216529014268923,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.2981469765275997,
-        "fundamental_score": -0.2871231236709052,
-        "insider_score": 0.07454355254003592,
-        "news_score": -0.18070162350800056,
-        "technical_score": -0.15948472375345868
+        "analyst_score": 0.31651873225780025,
+        "fundamental_score": -0.2603108322876739,
+        "insider_score": 0.06128615565035863,
+        "news_score": -0.17906600910057469,
+        "technical_score": -0.18281827070359258
       }
     },
     "ticker:XHB": {
       "fitted": {
-        "analyst_score": -0.25526156563610536,
-        "fundamental_score": 0.5010931918632546,
-        "insider_score": 0.26597062538357474,
+        "analyst_score": -0.0006585212338043513,
+        "fundamental_score": 0.4910522477560335,
+        "insider_score": 0.34056706357633826,
         "news_score": 0.0,
-        "technical_score": 0.2755252371220296
+        "technical_score": 0.22067332462392072
       },
-      "intercept": 0.1963063968166376,
+      "intercept": 0.0647342881680086,
       "key": "ticker:XHB",
-      "n_effective": 27.59351267239,
-      "n_raw": 39,
-      "own_share": 0.5797746609360392,
+      "n_effective": 28.554417700696355,
+      "n_raw": 40,
+      "own_share": 0.5880910337904606,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.1548283577576342,
-        "fundamental_score": 0.20864922425412538,
-        "insider_score": 0.2424173639325177,
-        "news_score": -0.3212214392348587,
-        "technical_score": 0.07288361482086396
+        "analyst_score": 0.02986612511962326,
+        "fundamental_score": 0.2842341755030757,
+        "insider_score": 0.3296562611794674,
+        "news_score": -0.29501757182416877,
+        "technical_score": 0.06122586637366495
       }
     },
     "ticker:XLB": {
       "fitted": {
-        "analyst_score": 0.748541286194766,
-        "fundamental_score": -0.4279794234038336,
+        "analyst_score": 0.7835277446424698,
+        "fundamental_score": -0.4211942104146766,
         "insider_score": 0.0,
-        "news_score": 0.09445359454394202,
-        "technical_score": -0.6903533273364213
+        "news_score": 0.10574908174933965,
+        "technical_score": -0.8303962700073642
       },
-      "intercept": -0.1856748497782542,
+      "intercept": -0.2425501492979788,
       "key": "ticker:XLB",
-      "n_effective": 24.030352002292915,
-      "n_raw": 33,
-      "own_share": 0.5457678830512532,
+      "n_effective": 24.99125703059927,
+      "n_raw": 34,
+      "own_share": 0.5554691884603784,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.24158331305151606,
-        "fundamental_score": -0.23505534410719786,
-        "insider_score": 0.03411035010876472,
-        "news_score": -0.1970778880652731,
-        "technical_score": -0.29217310466724833
+        "analyst_score": 0.2380529933847843,
+        "fundamental_score": -0.21432610883604453,
+        "insider_score": 0.03154656748079768,
+        "news_score": -0.19357458476782874,
+        "technical_score": -0.3224997455305447
       }
     },
     "ticker:XLC": {
@@ -1713,121 +1729,121 @@
       "own_share": 0.44654413624906275,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.07721884146207901,
-        "fundamental_score": -0.42479839010907633,
-        "insider_score": 0.12401467495209884,
-        "news_score": -0.29162535546263446,
-        "technical_score": -0.0823427380141113
+        "analyst_score": -0.07538467563682852,
+        "fundamental_score": -0.4152416905113406,
+        "insider_score": 0.12200720592783039,
+        "news_score": -0.2956130242773613,
+        "technical_score": -0.09175340364663924
       }
     },
     "ticker:XLE": {
       "fitted": {
-        "analyst_score": 0.41435178146103396,
-        "fundamental_score": -0.2894408606553173,
+        "analyst_score": 0.38748917146282985,
+        "fundamental_score": -0.2580443233109867,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -0.5342320907225723
+        "technical_score": -0.5328622036323785
       },
-      "intercept": -0.1527783975584606,
+      "intercept": -0.14606755227630472,
       "key": "ticker:XLE",
-      "n_effective": 31.150918553765546,
-      "n_raw": 43,
-      "own_share": 0.6090001789708296,
+      "n_effective": 32.11182358207191,
+      "n_raw": 44,
+      "own_share": 0.6162099380670949,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.22155014690029054,
-        "fundamental_score": -0.23156460890915015,
-        "insider_score": 0.027818504989972074,
-        "news_score": -0.18335006200081405,
-        "technical_score": -0.3357166771997732
+        "analyst_score": 0.2213581463535976,
+        "fundamental_score": -0.21547309959115996,
+        "insider_score": 0.025741454681505394,
+        "news_score": -0.18164208205103566,
+        "technical_score": -0.3557852173227014
       }
     },
     "ticker:XLF": {
       "fitted": {
-        "analyst_score": 0.2227692876603835,
-        "fundamental_score": 0.023459361382370605,
+        "analyst_score": 0.23676719438154728,
+        "fundamental_score": -0.0327407797614293,
         "insider_score": 0.0,
-        "news_score": -0.3850775168203029,
-        "technical_score": -0.8172114068680698
+        "news_score": -0.382239448089471,
+        "technical_score": -0.8070730168124621
       },
-      "intercept": 0.18549351889774898,
+      "intercept": 0.17239609629701844,
       "key": "ticker:XLF",
-      "n_effective": 33.244591663959675,
-      "n_raw": 46,
-      "own_share": 0.6243749951877714,
+      "n_effective": 34.20549669226603,
+      "n_raw": 47,
+      "own_share": 0.6310337286725098,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.11538517384611705,
-        "fundamental_score": -0.07712581545934337,
-        "insider_score": 0.027276267667037474,
-        "news_score": -0.349187798544284,
-        "technical_score": -0.43102494448321815
+        "analyst_score": 0.12042479765069855,
+        "fundamental_score": -0.09158766667167607,
+        "insider_score": 0.02474719773760328,
+        "news_score": -0.33996936620866336,
+        "technical_score": -0.4232709717313587
       }
     },
     "ticker:XLI": {
       "fitted": {
-        "analyst_score": 0.08039479798948573,
-        "fundamental_score": -0.34718295762031987,
+        "analyst_score": 0.1469397103462012,
+        "fundamental_score": -0.37544219750877145,
         "insider_score": 0.0,
         "news_score": 0.0,
-        "technical_score": -1.090763907637244
+        "technical_score": -1.189053416618581
       },
-      "intercept": -0.10369695134382875,
+      "intercept": -0.1884188593548311,
       "key": "ticker:XLI",
-      "n_effective": 34.08365365911921,
-      "n_raw": 47,
-      "own_share": 0.6302024984100212,
+      "n_effective": 35.044558687425564,
+      "n_raw": 48,
+      "own_share": 0.636658000774038,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.050132691557424315,
-        "fundamental_score": -0.2284504864630466,
-        "insider_score": 0.02631002136057898,
-        "news_score": -0.17340773882147217,
-        "technical_score": -0.5216990617974779
+        "analyst_score": 0.07239517080626681,
+        "fundamental_score": -0.21591034347046348,
+        "insider_score": 0.024369968205684725,
+        "news_score": -0.1719643205548336,
+        "technical_score": -0.5153601969627514
       }
     },
     "ticker:XLK": {
       "fitted": {
-        "analyst_score": 0.8671115381866606,
-        "fundamental_score": -0.4462070403690058,
-        "insider_score": 0.00826436545613533,
-        "news_score": 0.23994091986991234,
-        "technical_score": -0.7318046659024195
+        "analyst_score": 0.8367992087648388,
+        "fundamental_score": -0.4617400091675741,
+        "insider_score": 0.05988931230866394,
+        "news_score": 0.2468937106703827,
+        "technical_score": -0.7770517980368701
       },
-      "intercept": -1.0365148171498437,
+      "intercept": -1.060078902896573,
       "key": "ticker:XLK",
-      "n_effective": 30.152836931883165,
-      "n_raw": 41,
-      "own_share": 0.6012189693842503,
+      "n_effective": 31.11374196018952,
+      "n_raw": 42,
+      "own_share": 0.6087157927983983,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.28071555485308486,
-        "fundamental_score": -0.2378618372456777,
-        "insider_score": 0.03493354446812276,
-        "news_score": -0.14195469342021272,
-        "technical_score": -0.304534370012902
+        "analyst_score": 0.266533604271567,
+        "fundamental_score": -0.22897586748287838,
+        "insider_score": 0.04754488187371771,
+        "news_score": -0.13973558695920008,
+        "technical_score": -0.3172100594126368
       }
     },
     "ticker:XLP": {
       "fitted": {
-        "analyst_score": 0.5481287111067219,
-        "fundamental_score": 0.8794291710751715,
+        "analyst_score": 0.5435675826752956,
+        "fundamental_score": 0.8952165508487552,
         "insider_score": 0.0,
-        "news_score": -0.05892295355352926,
-        "technical_score": -0.12339723138318656
+        "news_score": -0.05831899952845933,
+        "technical_score": -0.12462153618292768
       },
-      "intercept": 0.18867847709668878,
+      "intercept": 0.18333020487769697,
       "key": "ticker:XLP",
-      "n_effective": 31.91820582612914,
-      "n_raw": 44,
-      "own_share": 0.6147786757697529,
+      "n_effective": 32.879110854435496,
+      "n_raw": 45,
+      "own_share": 0.6217788144158555,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.2751321381158082,
-        "fundamental_score": 0.30083564745938796,
-        "insider_score": 0.033250644331130924,
-        "news_score": -0.24645171435075594,
-        "technical_score": -0.1443298557429169
+        "analyst_score": 0.26967285216720915,
+        "fundamental_score": 0.3136513498464755,
+        "insider_score": 0.03015450055626743,
+        "news_score": -0.23936113859809882,
+        "technical_score": -0.14716015883194913
       }
     },
     "ticker:XLU": {
@@ -1845,55 +1861,55 @@
       "own_share": 0.5730259389491354,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.12073976648463346,
-        "fundamental_score": -0.14082228333232416,
-        "insider_score": 0.030377967991565853,
-        "news_score": -0.3297037050981293,
-        "technical_score": -0.3783562770933473
+        "analyst_score": 0.1222226042947664,
+        "fundamental_score": -0.13302953001408305,
+        "insider_score": 0.028637879228463718,
+        "news_score": -0.3315648006322578,
+        "technical_score": -0.38454518583042907
       }
     },
     "ticker:XLV": {
       "fitted": {
-        "analyst_score": -0.29838131502621223,
-        "fundamental_score": -0.36716072008050077,
-        "insider_score": -0.3562375857157754,
-        "news_score": -0.15299741916772663,
-        "technical_score": -0.19780977422176688
+        "analyst_score": -0.26780670575728305,
+        "fundamental_score": -0.28855342723932265,
+        "insider_score": -0.3739339077054264,
+        "news_score": -0.15493483269079653,
+        "technical_score": -0.21782810574217096
       },
-      "intercept": 0.7155044643278041,
+      "intercept": 0.7057973347963139,
       "key": "ticker:XLV",
-      "n_effective": 24.82530136511083,
-      "n_raw": 35,
-      "own_share": 0.5538234124273678,
+      "n_effective": 25.78620639341719,
+      "n_raw": 36,
+      "own_share": 0.5631872221919776,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": -0.11178619288962413,
-        "fundamental_score": -0.27890555909518777,
-        "insider_score": -0.12498480504348405,
-        "news_score": -0.30238719798939734,
-        "technical_score": -0.18193624498230676
+        "analyst_score": -0.10506427253779435,
+        "fundamental_score": -0.24074827273768323,
+        "insider_score": -0.14722200162575846,
+        "news_score": -0.30452908585860106,
+        "technical_score": -0.2024363672401629
       }
     },
     "ticker:XLY": {
       "fitted": {
-        "analyst_score": 0.017772143503568892,
-        "fundamental_score": 0.12687755315204247,
-        "insider_score": 0.6957981387010765,
-        "news_score": -0.07235998843247402,
-        "technical_score": 0.05594685464680201
+        "analyst_score": 0.07788807739886455,
+        "fundamental_score": -0.1397584229654992,
+        "insider_score": 0.6066280190095268,
+        "news_score": -0.07517333037704485,
+        "technical_score": 0.07836876286678233
       },
-      "intercept": 0.46031010299397207,
+      "intercept": 0.3614760630918266,
       "key": "ticker:XLY",
-      "n_effective": 27.79923708415364,
-      "n_raw": 37,
-      "own_share": 0.5815832799843916,
+      "n_effective": 28.760142112459995,
+      "n_raw": 38,
+      "own_share": 0.5898289231013281,
       "parent": "kind:focused fund",
       "weights": {
-        "analyst_score": 0.03797307630365332,
-        "fundamental_score": -0.024688189546907033,
-        "insider_score": 0.5733419863984646,
-        "news_score": -0.30704874785564845,
-        "technical_score": -0.05694799989532664
+        "analyst_score": 0.07399784326210848,
+        "fundamental_score": -0.1881656851067578,
+        "insider_score": 0.43451673953814207,
+        "news_score": -0.2644784281179215,
+        "technical_score": -0.03884130397507014
       }
     },
     "ticker:XOM": {
@@ -1911,17 +1927,17 @@
       "own_share": 0.2805668239280972,
       "parent": "kind:equity",
       "weights": {
-        "analyst_score": -0.013538469240763046,
-        "fundamental_score": -0.6159190126273831,
-        "insider_score": 0.009837633996913243,
-        "news_score": -0.33896400599458637,
-        "technical_score": -0.02174087814035411
+        "analyst_score": -0.030367552818282892,
+        "fundamental_score": -0.6043522207326906,
+        "insider_score": 0.0147248329402783,
+        "news_score": -0.3330601031860438,
+        "technical_score": -0.017495290322704377
       }
     }
   },
   "model": "openai/gpt-oss-120b",
   "prior_strength": 20.0,
   "ridge": 1.0,
-  "trained_through": "2026-12-02",
+  "trained_through": "2026-12-03",
   "version": 1
 }

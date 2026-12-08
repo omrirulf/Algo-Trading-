@@ -4,26 +4,26 @@ horizon 3 session(s) | entry rule 'auto' | conviction floor 0.30
 
 Coverage
 --------
-journal lines read        4872
-entries                   4872
+journal lines read        4952
+entries                   4952
   produced a signal       3629
   directional             343  (NEUTRAL: 3286)
-  scored                  333
-  unscored, pending         10  (too recent — no outcome yet)
+  scored                  336
+  unscored, pending         7  (too recent — no outcome yet)
 
 Does conviction predict the outcome?
 ------------------------------------
-rank correlation, conviction vs signed return: +0.05 (n=333)
+rank correlation, conviction vs signed return: +0.05 (n=336)
 
 conviction        n   hit rate      mean    median
 0.00-0.30         1       0.0%     -0.7%     -0.7%  (thin)
-0.30-0.45        87      37.9%     -0.8%     -0.3%
-0.45-0.60       148      49.3%     -0.5%     -0.1%
+0.30-0.45        89      37.1%     -0.8%     -0.4%
+0.45-0.60       149      49.0%     -0.5%     -0.2%
 0.60-0.75        79      54.4%     +0.1%     +0.4%
 0.75-1.00        18      22.2%     -1.5%     -1.2%
 
 Floor at 0.30 — did it filter the right signals?
-  acted on (>= floor)  n=332   hit 46.1%  mean -0.5%
+  acted on (>= floor)  n=335   hit 45.7%  mean -0.5%
   filtered (< floor)   n=1     hit 0.0%  mean -0.7%
   edge +0.2% — the floor is keeping the better signals
   too few to conclude anything (n=1, want 20+)
@@ -33,11 +33,11 @@ Which dimension actually carried information?
 Each score against the ticker's raw forward return.
 
 dimension         n     rank corr
-news            333         -0.13
-technical       333         -0.03
-fundamental     333         -0.22
-analyst         290         -0.02
-insider         290         -0.11
+news            336         -0.13
+technical       336         -0.03
+fundamental     336         -0.22
+analyst         292         -0.02
+insider         293         -0.11
 
 Does the learned blend carry information?
 -----------------------------------------
@@ -48,12 +48,12 @@ was journalled, with whatever weights that cycle had -- the walk-forward
 record, never a refit that has seen the return it is judged on.
 
 policy                n  called     rank corr  hit rate
-model conviction   3499     332         -0.04     46.1%
-equal weights      3499    3226         -0.01     49.9%
-learned blend      3108    2935         +0.03     51.6%
-  learned composites from fitted weights: 2780; from the equal-weight fallback: 328
+model conviction   3556     335         -0.04     45.7%
+equal weights      3556    3275         -0.01     49.7%
+learned blend      3165    2987         +0.03     51.4%
+  learned composites from fitted weights: 2837; from the equal-weight fallback: 328
 
-  model and blend called opposite directions  n=147   model hit 43.5%  blend hit 56.5%
+  model and blend called opposite directions  n=149   model hit 43.0%  blend hit 57.0%
 
   READY TO LEAVE SHADOW: the learned blend carries more information than the model's conviction and than equal weights, and was right more often than not
 
@@ -84,7 +84,7 @@ A model that creeps toward always-confident makes the floor a no-op.
 
 Input health
 ------------
-  cycles with a context gap  405/4872 (8.3%)
+  cycles with a context gap  405/4952 (8.2%)
     news unavailable                         384
     fund equity_holdings unavailable         20
     fund bond_holdings unavailable           20
@@ -96,7 +96,7 @@ Input health
     BULLISH      260  7.2%
     BEARISH       83  2.3%
     NEUTRAL     3286  90.5%
-  cycles that produced no signal: 305
+  cycles that produced no signal: 361
 
 How to read this
 ----------------
