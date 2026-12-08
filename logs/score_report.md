@@ -13,7 +13,7 @@ entries                   4872
 
 Does conviction predict the outcome?
 ------------------------------------
-rank correlation, conviction vs signed return: +0.04 (n=333)
+rank correlation, conviction vs signed return: +0.05 (n=333)
 
 conviction        n   hit rate      mean    median
 0.00-0.30         1       0.0%     -0.7%     -0.7%  (thin)
