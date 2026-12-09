@@ -1,8 +1,8 @@
-🔴 56 of 56 model calls failed today (56 setup, 0 model)
-Equity $98,938 · 24 positions · $87,160 gross · $2,539 at risk · unrealised +$1,059
+🔴 58 of 58 model calls failed today (58 setup, 0 model)
+Equity $98,938 · 22 positions · $80,442 gross · $2,592 at risk · unrealised +$1,192
 No directional call today
 Started by supabase-cron at 14:40 UTC (0 min after 14:40)
 Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-08
-Closed: EWZ, JPM
-Also: 56 of 80 ticker(s) produced no signal
-Cycle 80 tickers, $0.00 · 2026-12-08
+Closed: XLU, TM, EWZ, JPM
+Also: 58 of 80 ticker(s) produced no signal; 2 of 80 ticker(s) were judged without news
+Cycle 80 tickers, $0.00 · 2026-12-09
