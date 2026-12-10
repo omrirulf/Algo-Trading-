@@ -13,7 +13,7 @@ entries                   5032
 
 Does conviction predict the outcome?
 ------------------------------------
-rank correlation, conviction vs signed return: +0.05 (n=340)
+rank correlation, conviction vs signed return: +0.04 (n=340)
 
 conviction        n   hit rate      mean    median
 0.00-0.30         1       0.0%     -0.7%     -0.7%  (thin)
@@ -34,7 +34,7 @@ Each score against the ticker's raw forward return.
 
 dimension         n     rank corr
 news            340         -0.13
-technical       340         -0.03
+technical       340         -0.02
 fundamental     340         -0.23
 analyst         295         -0.02
 insider         297         -0.11

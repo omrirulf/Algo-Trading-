@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T15:05:39+00:00",
-  "day": "2026-12-09",
+  "generated_at": "2026-12-10T05:15:41+00:00",
+  "day": "2026-12-10",
   "equity": 98938.3,
   "equity_at": "2026-12-07T15:12:47.403306+00:00",
   "positions": [
@@ -1193,112 +1193,36 @@
     ]
   },
   "cycle": {
-    "day": "2026-12-09",
-    "tickers": 80,
-    "lines": 80,
-    "failed": [
-      "CANE",
-      "CORN",
-      "CPER",
-      "DBA",
-      "DBC",
-      "EIS",
-      "EMB",
-      "EPOL",
-      "EWA",
-      "EWD",
-      "EWG",
-      "EWI",
-      "EWL",
-      "EWN",
-      "EWT",
-      "EWU",
-      "EWW",
-      "EWY",
-      "EWZ",
-      "EZA",
-      "GDX",
-      "GLD",
-      "GOOGL",
-      "HYG",
-      "IGV",
-      "IWM",
-      "IYT",
-      "JPM",
-      "KRE",
-      "KSA",
-      "LQD",
-      "MCHI",
-      "MELI",
-      "RSP",
-      "SHY",
-      "SLV",
-      "SMH",
-      "SOYB",
-      "TIP",
-      "TLT",
-      "TM",
-      "TUR",
-      "UUP",
-      "VGK",
-      "VNQ",
-      "VWO",
-      "WEAT",
-      "XBI",
-      "XHB",
-      "XLB",
-      "XLE",
-      "XLF",
-      "XLI",
-      "XLK",
-      "XLP",
-      "XLU",
-      "XLV",
-      "XLY"
-    ],
-    "held": 22,
+    "day": "2026-12-10",
+    "tickers": 0,
+    "lines": 0,
+    "failed": [],
+    "held": 0,
     "screened_out": 0,
     "judged": 0,
     "directional": [],
     "accepted": [],
-    "cost_usd": 0.0,
-    "started": "2026-12-09T14:41:19.594134+00:00",
-    "finished": "2026-12-09T15:05:33.967566+00:00"
+    "cost_usd": 0,
+    "started": null,
+    "finished": null
   },
-  "run": {
-    "source": "supabase-cron",
-    "trigger": "scheduler",
-    "scheduled_for": "2026-12-09T14:40:00+00:00",
-    "started_at": "2026-12-09T14:40:40+00:00",
-    "minutes_late": 0
-  },
+  "run": null,
   "starter": {
-    "day": "2026-12-09",
-    "requested_at": "2026-12-09T14:40:00+00:00",
-    "status_code": 204,
-    "error": null
+    "day": "2026-12-10",
+    "status": "unknown",
+    "why": "the starter recorded no request today"
   },
   "archive": {
-    "last_attempt": "2026-12-08T15:01:56+00:00",
-    "last_success": "2026-12-08T15:01:56+00:00",
+    "last_attempt": "2026-12-09T15:06:21+00:00",
+    "last_success": "2026-12-09T15:06:21+00:00",
     "ok": true,
     "error": null
   },
   "alarms": [
     {
       "severity": "critical",
-      "title": "58 of 58 model calls failed today (58 setup, 0 model)",
-      "detail": "Above the 20% alert line. Setup errors are our key or configuration and do not count toward trigger (c); model errors do. First error: https://api.deepinfra.com/v1/openai/chat/completions returned HTTP 402: {\"error\":{\"message\":\"You need positive balance to do inference. Please add balance manually or setup top-up\",\"type\":\"invalid_req"
-    },
-    {
-      "severity": "critical",
-      "title": "58 of 80 ticker(s) produced no signal",
-      "detail": "CANE, CORN, CPER, DBA, DBC, EIS, EMB, EPOL, EWA, EWD, EWG, EWI \u2026. First error: https://api.deepinfra.com/v1/openai/chat/completions returned HTTP 402: {\"error\":{\"message\":\"You need positive balance to do inference. Please add balance manually or setup top-up\",\"type\":\"invalid_req"
-    },
-    {
-      "severity": "warning",
-      "title": "2 of 80 ticker(s) were judged without news",
-      "detail": "CANE, WEAT. They still produced signals, on their other sections. First gap: news unavailable: Bright Data returned an empty body with its 200; nothing to parse (Bright Data said: x-brd-status-code 502; x-brd-error redirect location was rejected) (Bing's feed, direct: 1 headli"
+      "title": "No cycle ran today",
+      "detail": "The journal has no line dated today. No ticker was judged and the open book was not managed."
     }
   ],
   "ladder": [
