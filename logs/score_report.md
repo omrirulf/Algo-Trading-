@@ -24,7 +24,7 @@ conviction        n   hit rate      mean    median
 Floor at 0.30 — did it filter the right signals?
   acted on (>= floor)  n=342   hit 45.6%  mean -0.5%
   filtered (< floor)   n=1     hit 0.0%  mean -0.7%
-  edge +0.2% — the floor is keeping the better signals
+  edge +0.3% — the floor is keeping the better signals
   too few to conclude anything (n=1, want 20+)
 
 Which dimension actually carried information?
@@ -32,8 +32,8 @@ Which dimension actually carried information?
 Each score against the ticker's raw forward return.
 
 dimension         n     rank corr
-news            343         -0.13
-technical       343         -0.02
+news            343         -0.12
+technical       343         -0.01
 fundamental     343         -0.23
 analyst         298         -0.01
 insider         300         -0.11
