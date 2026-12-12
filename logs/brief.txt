@@ -1,8 +1,6 @@
-🔴 67 of 67 model calls failed today (67 setup, 0 model)
+🟢 Clean day
 Equity $98,938 · 13 positions · $32,507 gross · $1,408 at risk · unrealised +$1,365
 No directional call today
-Started by supabase-cron at 14:40 UTC (0 min after 14:40)
-Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-11
+Supabase: starter: unknown (the starter recorded no request today) · archive pushed 2026-12-11
 Closed: LLY, TEVA, CAT, XOM, EWC, EWP
-Also: 67 of 80 ticker(s) produced no signal; 1 of 80 ticker(s) were judged without news
-Cycle 80 tickers, $0.00 · 2026-12-11
+Cycle 0 tickers, $0.00 · 2026-12-12
