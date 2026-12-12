@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:14:57+00:00",
+  "generated_at": "2026-12-12T08:55:43+00:00",
   "day": "2026-12-12",
   "equity": 98938.3,
   "equity_at": "2026-12-07T15:12:47.403306+00:00",
@@ -972,8 +972,8 @@
     "why": "the starter recorded no request today"
   },
   "archive": {
-    "last_attempt": "2026-12-11T15:04:11+00:00",
-    "last_success": "2026-12-11T15:04:11+00:00",
+    "last_attempt": "2026-12-12T07:15:33+00:00",
+    "last_success": "2026-12-12T07:15:33+00:00",
     "ok": true,
     "error": null
   },
