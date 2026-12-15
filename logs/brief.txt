@@ -1,6 +1,8 @@
-🔴 No cycle ran today
-Equity $98,938 · 13 positions · $32,991 gross · $1,493 at risk · unrealised +$1,691
+🔴 68 of 68 model calls failed today (68 setup, 0 model)
+Equity $98,938 · 12 positions · $31,365 gross · $1,334 at risk · unrealised +$1,619
 No directional call today
-Supabase: starter: unknown (the starter recorded no request today) · archive pushed 2026-12-15
-Closed: LLY, TEVA, CAT, XOM, EWC, EWP
-Cycle 0 tickers, $0.00 · 2026-12-15
+Started by supabase-cron at 14:40 UTC (0 min after 14:40)
+Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-15
+Closed: NVO, LLY, TEVA, CAT, XOM, EWC
+Also: 68 of 80 ticker(s) produced no signal; 1 of 80 ticker(s) were judged without news
+Cycle 80 tickers, $0.00 · 2026-12-15
