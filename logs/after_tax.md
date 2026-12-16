@@ -1,8 +1,8 @@
 # After Israeli tax and in shekels
 
-Record through 2026-12-14, written 2026-12-15T16:20:40.724715+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
+Record through 2026-12-15, written 2026-12-16T10:02:03.851333+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
 
-Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-12-14; 65 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `d9a84ea8547b2553585878af04cda5f08c2c0fe73788670d1f5bc951a95a6cca`.
+Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-12-15; 66 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `474d218155aa6016323618d2d19fa4164facb855b01883d332e666eb5cc77985`.
 
 Returns since each book's start. "Tax paid so far" is the tax due on everything sold or received so far; "if sold today" adds every open position sold at the close. "From the $/₪ move" is the shekel return minus the dollar return, before tax and after tax (if sold today).
 
