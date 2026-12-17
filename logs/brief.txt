@@ -1,8 +1,8 @@
 🔴 70 of 70 model calls failed today (70 setup, 0 model)
-Equity $98,938 · 10 positions · $24,058 gross · $1,173 at risk · unrealised +$1,529
+Equity $98,938 · 10 positions · $24,424 gross · $1,027 at risk · unrealised +$1,492
 No directional call today
 Started by supabase-cron at 14:40 UTC (0 min after 14:40)
 Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-16
 Closed: PG, ITA, NVO, LLY, TEVA, CAT
-Also: 70 of 80 ticker(s) produced no signal; Price gaps: 9.1% of ticker-days missing in 2026-12
-Cycle 80 tickers, $0.00 · 2026-12-16
+Also: 70 of 80 ticker(s) produced no signal; 5 of 80 ticker(s) were judged without news; 75 of 80 ticker(s) took their news from Bing's feed
+Cycle 80 tickers, $0.00 · 2026-12-17
