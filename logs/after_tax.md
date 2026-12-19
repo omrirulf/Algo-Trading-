@@ -1,18 +1,18 @@
 # After Israeli tax and in shekels
 
-Record through 2026-12-17, written 2026-12-18T01:53:29.806166+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
+Record through 2026-12-18, written 2026-12-19T01:49:38.545327+00:00. Rules: pre-registration section 5c, every number in `config/israel_tax.py` (tax 25%; losses also against dividends: on; W-8BEN: yes; surtax: off).
 
-Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-12-17; 68 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `0a9d017dba16fbd88fbaa5e3f7022c99d5af17410d7574e239f21478ebf95db6`.
+Rates: the Bank of Israel's representative rate, 2026-09-10 to 2026-12-18; 69 day(s) from the Bank of Israel, 3 day(s) from another source: 2026-09-11 (ecb), 2026-09-21 (ecb), 2026-10-27 (ecb). Table SHA-256 `b0449459028d4c9644ed90be780fe596361a8c7eeeeb5e691a281ef86fd1c22f`.
 
 Returns since each book's start. "Tax paid so far" is the tax due on everything sold or received so far; "if sold today" adds every open position sold at the close. "From the $/₪ move" is the shekel return minus the dollar return, before tax and after tax (if sold today).
 
 | | Before tax ($) | After tax, if sold today ($) | After tax, tax paid so far ($) | Before tax (₪) | After tax, if sold today (₪) | After tax, tax paid so far (₪) | From the $/₪ move, before tax | From the $/₪ move, after tax | Tax paid so far (₪) | Tax if sold today (₪) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Paper account (real) | $97,914 (−2.09%) | $97,914 (−2.09%) | $97,914 (−2.09%) | ₪330,853 (+9.45%) | ₪330,853 (+9.45%) | ₪330,853 (+9.45%) | +11.53 points | +11.53 points | ₪0 | ₪0 |
-| Model fund | $91,749 (−8.25%) | $91,724 (−8.28%) | $91,724 (−8.28%) | ₪310,019 (+0.92%) | ₪309,935 (+0.89%) | ₪309,935 (+0.89%) | +9.17 points | +9.17 points | ₪84 | ₪84 |
-| Momentum fund | $95,994 (−4.01%) | $95,989 (−4.01%) | $95,989 (−4.01%) | ₪324,365 (+5.59%) | ₪324,345 (+5.58%) | ₪324,345 (+5.58%) | +9.59 points | +9.59 points | ₪19 | ₪19 |
-| Hybrid fund | $97,094 (−2.91%) | $96,864 (−3.14%) | $97,087 (−2.91%) | ₪328,082 (+6.80%) | ₪327,305 (+6.54%) | ₪328,057 (+6.79%) | +9.70 points | +9.68 points | ₪25 | ₪776 |
-| VT fund | $90,710 (−9.29%) | $90,710 (−9.29%) | $90,710 (−9.29%) | ₪306,511 (−0.22%) | ₪306,511 (−0.22%) | ₪306,511 (−0.22%) | +9.07 points | +9.07 points | ₪0 | ₪0 |
+| Paper account (real) | $98,195 (−1.81%) | $98,173 (−1.83%) | $98,195 (−1.81%) | ₪330,230 (+9.24%) | ₪330,155 (+9.21%) | ₪330,230 (+9.24%) | +11.04 points | +11.04 points | ₪0 | ₪74 |
+| Model fund | $91,288 (−8.71%) | $91,263 (−8.74%) | $91,263 (−8.74%) | ₪307,002 (−0.06%) | ₪306,919 (−0.09%) | ₪306,919 (−0.09%) | +8.65 points | +8.65 points | ₪83 | ₪83 |
+| Momentum fund | $94,669 (−5.33%) | $94,664 (−5.34%) | $94,664 (−5.34%) | ₪318,373 (+3.64%) | ₪318,354 (+3.63%) | ₪318,354 (+3.63%) | +8.97 points | +8.97 points | ₪19 | ₪19 |
+| Hybrid fund | $95,682 (−4.32%) | $95,672 (−4.33%) | $95,675 (−4.33%) | ₪321,779 (+4.75%) | ₪321,744 (+4.73%) | ₪321,754 (+4.74%) | +9.06 points | +9.06 points | ₪25 | ₪35 |
+| VT fund | $93,164 (−6.84%) | $93,164 (−6.84%) | $93,164 (−6.84%) | ₪313,309 (+1.99%) | ₪313,309 (+1.99%) | ₪313,309 (+1.99%) | +8.83 points | +8.83 points | ₪0 | ₪0 |
 
 ## The after-tax gate (section 5c)
 
