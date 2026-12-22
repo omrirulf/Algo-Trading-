@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T14:44:39+00:00",
-  "day": "2026-12-21",
+  "generated_at": "2026-12-22T14:44:48+00:00",
+  "day": "2026-12-22",
   "equity": 98938.3,
   "equity_at": "2026-12-07T15:12:47.403306+00:00",
   "positions": [
@@ -15,17 +15,17 @@
       "opened": "2026-12-01T16:16:48",
       "entry_price": 71.5,
       "entry_stop": 66.91,
-      "stop": 69.31,
+      "stop": 70.3,
       "r": 4.590000000000003,
       "rungs_taken": 0,
-      "mark": 73.0250015258789,
-      "marked_at": "2026-12-21T14:40:41",
-      "gain_r": 0.27,
-      "unrealised": 112.85,
-      "market_value": 5403.85,
-      "risk_to_stop": 274.91,
-      "stop_distance_pct": 5.09,
-      "last_seen": "2026-12-21",
+      "mark": 73.8550033569336,
+      "marked_at": "2026-12-22T14:40:42",
+      "gain_r": 0.45,
+      "unrealised": 174.27,
+      "market_value": 5465.27,
+      "risk_to_stop": 263.07,
+      "stop_distance_pct": 4.81,
+      "last_seen": "2026-12-22",
       "last_action": "stop_raised",
       "has_stop": true
     },
@@ -43,15 +43,15 @@
       "stop": 110.95,
       "r": 4.825001220703129,
       "rungs_taken": 1,
-      "mark": 115.76000213623047,
-      "marked_at": "2026-12-21T14:40:44",
-      "gain_r": 2.31,
-      "unrealised": 491.26,
-      "market_value": 5093.44,
-      "risk_to_stop": 211.64,
-      "stop_distance_pct": 4.16,
-      "last_seen": "2026-12-21",
-      "last_action": "stop_raised",
+      "mark": 115.45999908447266,
+      "marked_at": "2026-12-22T14:40:44",
+      "gain_r": 2.25,
+      "unrealised": 478.06,
+      "market_value": 5080.24,
+      "risk_to_stop": 198.44,
+      "stop_distance_pct": 3.91,
+      "last_seen": "2026-12-22",
+      "last_action": "held",
       "has_stop": true
     },
     {
@@ -68,15 +68,15 @@
       "stop": 814.88,
       "r": 59.33000000000004,
       "rungs_taken": 1,
-      "mark": 865.3200073242188,
-      "marked_at": "2026-12-21T14:40:42",
-      "gain_r": 2.74,
-      "unrealised": 829.1,
-      "market_value": 4326.6,
-      "risk_to_stop": 252.2,
-      "stop_distance_pct": 5.83,
-      "last_seen": "2026-12-21",
-      "last_action": "stop_raised",
+      "mark": 831.469970703125,
+      "marked_at": "2026-12-22T14:40:43",
+      "gain_r": 2.17,
+      "unrealised": 659.85,
+      "market_value": 4157.35,
+      "risk_to_stop": 82.95,
+      "stop_distance_pct": 2.0,
+      "last_seen": "2026-12-22",
+      "last_action": "held",
       "has_stop": true
     },
     {
@@ -93,15 +93,15 @@
       "stop": 1288.35,
       "r": 146.15996582031244,
       "rungs_taken": 0,
-      "mark": 1404.75,
-      "marked_at": "2026-12-21T14:40:42",
-      "gain_r": 0.67,
-      "unrealised": 196.82,
-      "market_value": 2809.5,
-      "risk_to_stop": 232.8,
-      "stop_distance_pct": 8.29,
-      "last_seen": "2026-12-21",
-      "last_action": "stop_raised",
+      "mark": 1335.81005859375,
+      "marked_at": "2026-12-22T14:40:42",
+      "gain_r": 0.19,
+      "unrealised": 58.94,
+      "market_value": 2671.62,
+      "risk_to_stop": 94.92,
+      "stop_distance_pct": 3.55,
+      "last_seen": "2026-12-22",
+      "last_action": "held",
       "has_stop": true
     },
     {
@@ -118,14 +118,14 @@
       "stop": 27.66,
       "r": 1.0599994659423828,
       "rungs_taken": 2,
-      "mark": 28.354999542236328,
-      "marked_at": "2026-12-21T14:40:42",
-      "gain_r": 4.74,
-      "unrealised": 257.3,
-      "market_value": 1446.1,
-      "risk_to_stop": 35.44,
-      "stop_distance_pct": 2.45,
-      "last_seen": "2026-12-21",
+      "mark": 28.21500015258789,
+      "marked_at": "2026-12-22T14:40:43",
+      "gain_r": 4.61,
+      "unrealised": 250.16,
+      "market_value": 1438.97,
+      "risk_to_stop": 28.31,
+      "stop_distance_pct": 1.97,
+      "last_seen": "2026-12-22",
       "last_action": "held",
       "has_stop": true
     },
@@ -143,14 +143,14 @@
       "stop": 184.05,
       "r": 7.830003051757814,
       "rungs_taken": 0,
-      "mark": 178.8300018310547,
-      "marked_at": "2026-12-21T14:40:43",
-      "gain_r": 1.29,
-      "unrealised": 10.12,
-      "market_value": 178.83,
-      "risk_to_stop": 5.22,
-      "stop_distance_pct": 2.92,
-      "last_seen": "2026-12-21",
+      "mark": 180.0050048828125,
+      "marked_at": "2026-12-22T14:40:44",
+      "gain_r": 1.14,
+      "unrealised": 8.94,
+      "market_value": 180.01,
+      "risk_to_stop": 4.04,
+      "stop_distance_pct": 2.25,
+      "last_seen": "2026-12-22",
       "last_action": "held",
       "has_stop": true
     },
@@ -165,17 +165,17 @@
       "opened": "2026-12-04T15:24:00",
       "entry_price": 52.7400016784668,
       "entry_stop": 53.93,
-      "stop": 53.47,
+      "stop": 53.19,
       "r": 1.1899983215332028,
       "rungs_taken": 0,
-      "mark": 52.435001373291016,
-      "marked_at": "2026-12-21T14:40:43",
-      "gain_r": 0.26,
-      "unrealised": 0.61,
-      "market_value": 104.87,
-      "risk_to_stop": 2.07,
-      "stop_distance_pct": 1.97,
-      "last_seen": "2026-12-21",
+      "mark": 52.119998931884766,
+      "marked_at": "2026-12-22T14:40:43",
+      "gain_r": 0.52,
+      "unrealised": 1.24,
+      "market_value": 104.24,
+      "risk_to_stop": 2.14,
+      "stop_distance_pct": 2.05,
+      "last_seen": "2026-12-22",
       "last_action": "stop_raised",
       "has_stop": true
     }
@@ -703,82 +703,82 @@
     }
   ],
   "exposure": {
-    "gross": 19363.19,
-    "at_risk": 1014.28,
-    "unrealised": 1898.06,
+    "gross": 19097.7,
+    "at_risk": 673.87,
+    "unrealised": 1631.46,
     "positions": 7,
     "max_positions": 40,
     "caps": [
       {
         "label": "Whole account",
-        "used": 19363.19,
+        "used": 19097.7,
         "cap_pct": 0.95,
         "cap": 93991.38,
-        "headroom": 74628.19,
-        "share": 20.6
+        "headroom": 74893.68,
+        "share": 20.3
       },
       {
         "label": "Funds",
-        "used": 10602.16,
+        "used": 10649.75,
         "cap_pct": 0.7,
         "cap": 69256.81,
-        "headroom": 58654.65,
-        "share": 15.3
+        "headroom": 58607.06,
+        "share": 15.4
       },
       {
         "label": "Single names",
-        "used": 8761.03,
+        "used": 8447.95,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 15973.55,
-        "share": 35.4
+        "headroom": 16286.62,
+        "share": 34.2
       },
       {
         "label": "Stock market (net long, by beta)",
-        "used": 17361.67,
+        "used": 17159.36,
         "cap_pct": 0.6,
         "cap": 59362.98,
-        "headroom": 42001.31,
-        "share": 29.2
+        "headroom": 42203.62,
+        "share": 28.9
       }
     ],
     "groups": [
       {
         "label": "Technology",
-        "used": 7902.94,
+        "used": 7751.86,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 16831.64,
-        "share": 32.0
+        "headroom": 16982.72,
+        "share": 31.3
       },
       {
         "label": "Emerging markets",
-        "used": 6954.82,
+        "used": 7008.48,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 17779.76,
-        "share": 28.1
+        "headroom": 17726.1,
+        "share": 28.3
       },
       {
         "label": "Industrials",
-        "used": 4326.6,
+        "used": 4157.35,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 20407.97,
-        "share": 17.5
+        "headroom": 20577.22,
+        "share": 16.8
       },
       {
         "label": "Financials",
-        "used": 178.83,
+        "used": 180.01,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 24555.74,
+        "headroom": 24554.57,
         "share": 0.7
       }
     ]
   },
   "cycle": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "tickers": 80,
     "lines": 80,
     "failed": [
@@ -862,25 +862,25 @@
     "directional": [],
     "accepted": [],
     "cost_usd": 0.0,
-    "started": "2026-12-21T14:40:47.442847+00:00",
-    "finished": "2026-12-21T14:44:32.014195+00:00"
+    "started": "2026-12-22T14:40:48.111302+00:00",
+    "finished": "2026-12-22T14:44:41.470549+00:00"
   },
   "run": {
     "source": "supabase-cron",
     "trigger": "scheduler",
-    "scheduled_for": "2026-12-21T14:40:00+00:00",
-    "started_at": "2026-12-21T14:40:38+00:00",
+    "scheduled_for": "2026-12-22T14:40:00+00:00",
+    "started_at": "2026-12-22T14:40:39+00:00",
     "minutes_late": 0
   },
   "starter": {
-    "day": "2026-12-21",
-    "requested_at": "2026-12-21T14:40:00+00:00",
+    "day": "2026-12-22",
+    "requested_at": "2026-12-22T14:40:00+00:00",
     "status_code": 204,
     "error": null
   },
   "archive": {
-    "last_attempt": "2026-12-18T14:45:33+00:00",
-    "last_success": "2026-12-18T14:45:33+00:00",
+    "last_attempt": "2026-12-21T14:45:28+00:00",
+    "last_success": "2026-12-21T14:45:28+00:00",
     "ok": true,
     "error": null
   },
@@ -897,23 +897,13 @@
     },
     {
       "severity": "critical",
-      "title": "31 of 80 ticker(s) were judged without news",
-      "detail": "ARGT, CANE, CORN, DBC, EIS, ESLT, EWA, EWD, EWN, EWP, EWT, EWU \u2026. They still produced signals, on their other sections. First gap: news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 0 headline(s), none naming ARGT)"
+      "title": "8 of 80 ticker(s) were judged without news",
+      "detail": "CANE, CPER, EIS, EWD, EWN, SOYB, TUR, USO. They still produced signals, on their other sections. First gap: news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 3 headline(s), none naming CANE)"
     },
     {
       "severity": "warning",
-      "title": "Price gaps: 7.1% of ticker-days missing in 2026-12",
-      "detail": "The price source had no bar on 80 of 1120 ticker-days (80 watchlist tickers x 14 sessions) in 2026-12, above the owner's 2%. On each such day every shadow fund leaves that position as it was and marks it at its last close. From the funds record through 2026-12-18."
-    },
-    {
-      "severity": "warning",
-      "title": "49 of 80 ticker(s) took their news from Bing's feed",
-      "detail": "ASML, CAT, CPER, DBA, EMB, EPOL, EWC, EWG, EWI, EWJ, EWL, EWY \u2026. Google's answer was unusable for each; they were judged on the feed's headlines that name them. First note: news from Bing's feed (direct) after Google: Bright Data HTTP 401: Invalid credentials; 1 of 5 headline(s) name ASML"
-    },
-    {
-      "severity": "warning",
-      "title": "Drift: 1 value(s) outside their normal band 2 weeks running, to 2026-W51",
-      "detail": "setup errors (% of calls): 100 is outside its band -48.2821 to 65.4239, 2 weeks in a row. Band: the mean plus or minus 2 standard deviations of every week before (analysis/drift.py). Nothing changes by itself; the owner decides."
+      "title": "72 of 80 ticker(s) took their news from Bing's feed",
+      "detail": "ARGT, ASML, CAT, CORN, DBA, DBC, EMB, EPOL, ESLT, EWA, EWC, EWG \u2026. Google's answer was unusable for each; they were judged on the feed's headlines that name them. First note: news from Bing's feed (direct) after Google: Bright Data HTTP 401: Invalid credentials; 1 of 1 headline(s) name ARGT"
     }
   ],
   "ladder": [

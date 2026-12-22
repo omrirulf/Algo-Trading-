@@ -1,8 +1,8 @@
 🔴 73 of 73 model calls failed today (73 setup, 0 model)
-Equity $98,938 · 7 positions · $19,363 gross · $1,014 at risk · unrealised +$1,898
+Equity $98,938 · 7 positions · $19,098 gross · $674 at risk · unrealised +$1,631
 No directional call today
 Started by supabase-cron at 14:40 UTC (0 min after 14:40)
-Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-18
+Supabase: starter HTTP 204 at 14:40 UTC · archive pushed 2026-12-21
 Closed: NVDA, MSFT, USO, PG, ITA, NVO
-Also: 73 of 80 ticker(s) produced no signal; 31 of 80 ticker(s) were judged without news; Price gaps: 7.1% of ticker-days missing in 2026-12
-Cycle 80 tickers, $0.00 · 2026-12-21
+Also: 73 of 80 ticker(s) produced no signal; 8 of 80 ticker(s) were judged without news; 72 of 80 ticker(s) took their news from Bing's feed
+Cycle 80 tickers, $0.00 · 2026-12-22
