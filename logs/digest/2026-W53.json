@@ -1,0 +1,1 @@
+{"cap_usd": 1.0, "cost_usd": 0.0, "dropped": 0, "earnings": [], "flags": [], "headlines_read": 0, "held": {"ARGT": "long", "ASML": "long", "ESLT": "long", "HDB": "long", "INDA": "short", "RY": "short", "XLC": "long"}, "kind": "risk-digest", "made_on": "2026-12-28", "model": "openai/gpt-oss-120b", "spent_before_usd": 0.0, "status": "no headlines this week", "week": "2026-W53"}
