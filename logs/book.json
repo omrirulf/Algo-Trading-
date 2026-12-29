@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T14:44:27+00:00",
-  "day": "2026-12-28",
+  "generated_at": "2026-12-29T14:44:54+00:00",
+  "day": "2026-12-29",
   "equity": 98938.3,
   "equity_at": "2026-12-07T15:12:47.403306+00:00",
   "positions": [
@@ -18,14 +18,14 @@
       "stop": 70.8,
       "r": 4.590000000000003,
       "rungs_taken": 0,
-      "mark": 73.29000091552734,
-      "marked_at": "2026-12-28T14:40:42",
+      "mark": 73.2699966430664,
+      "marked_at": "2026-12-29T14:40:40",
       "gain_r": 0.32,
-      "unrealised": 132.46,
-      "market_value": 5423.46,
-      "risk_to_stop": 184.26,
-      "stop_distance_pct": 3.4,
-      "last_seen": "2026-12-28",
+      "unrealised": 130.98,
+      "market_value": 5421.98,
+      "risk_to_stop": 182.78,
+      "stop_distance_pct": 3.37,
+      "last_seen": "2026-12-29",
       "last_action": "held",
       "has_stop": true
     },
@@ -43,14 +43,14 @@
       "stop": 113.48,
       "r": 4.825001220703129,
       "rungs_taken": 1,
-      "mark": 116.70500183105469,
-      "marked_at": "2026-12-28T14:40:44",
-      "gain_r": 2.5,
-      "unrealised": 532.84,
-      "market_value": 5135.02,
-      "risk_to_stop": 141.9,
-      "stop_distance_pct": 2.76,
-      "last_seen": "2026-12-28",
+      "mark": 116.47000122070312,
+      "marked_at": "2026-12-29T14:40:41",
+      "gain_r": 2.46,
+      "unrealised": 522.5,
+      "market_value": 5124.68,
+      "risk_to_stop": 131.56,
+      "stop_distance_pct": 2.57,
+      "last_seen": "2026-12-29",
       "last_action": "held",
       "has_stop": true
     },
@@ -68,14 +68,14 @@
       "stop": 814.88,
       "r": 59.33000000000004,
       "rungs_taken": 1,
-      "mark": 825.6099853515625,
-      "marked_at": "2026-12-28T14:40:42",
-      "gain_r": 2.07,
-      "unrealised": 630.55,
-      "market_value": 4128.05,
-      "risk_to_stop": 53.65,
-      "stop_distance_pct": 1.3,
-      "last_seen": "2026-12-28",
+      "mark": 838.8499755859375,
+      "marked_at": "2026-12-29T14:40:40",
+      "gain_r": 2.3,
+      "unrealised": 696.75,
+      "market_value": 4194.25,
+      "risk_to_stop": 119.85,
+      "stop_distance_pct": 2.86,
+      "last_seen": "2026-12-29",
       "last_action": "held",
       "has_stop": true
     },
@@ -93,17 +93,69 @@
       "stop": 1288.35,
       "r": 146.15996582031244,
       "rungs_taken": 0,
-      "mark": 1368.4200439453125,
-      "marked_at": "2026-12-28T14:40:42",
-      "gain_r": 0.42,
-      "unrealised": 124.16,
-      "market_value": 2736.84,
-      "risk_to_stop": 160.14,
-      "stop_distance_pct": 5.85,
-      "last_seen": "2026-12-28",
+      "mark": 1392.280029296875,
+      "marked_at": "2026-12-29T14:40:40",
+      "gain_r": 0.58,
+      "unrealised": 171.88,
+      "market_value": 2784.56,
+      "risk_to_stop": 207.86,
+      "stop_distance_pct": 7.46,
+      "last_seen": "2026-12-29",
       "last_action": "held",
       "has_stop": true
     },
+    {
+      "ticker": "RY",
+      "name": "Royal Bank of Canada",
+      "sleeve": "Company",
+      "kind": "equity",
+      "group": "Financials",
+      "side": "sell",
+      "quantity": 1,
+      "opened": "2026-11-23T15:40:20",
+      "entry_price": 188.9499969482422,
+      "entry_stop": 196.78,
+      "stop": 184.05,
+      "r": 7.830003051757814,
+      "rungs_taken": 0,
+      "mark": 183.0977325439453,
+      "marked_at": "2026-12-29T14:40:41",
+      "gain_r": 0.74,
+      "unrealised": 5.85,
+      "market_value": 183.1,
+      "risk_to_stop": 0.95,
+      "stop_distance_pct": 0.52,
+      "last_seen": "2026-12-29",
+      "last_action": "held",
+      "has_stop": true
+    },
+    {
+      "ticker": "INDA",
+      "name": "India",
+      "sleeve": "Sector or country",
+      "kind": "focused fund",
+      "group": "Emerging markets",
+      "side": "sell",
+      "quantity": 2,
+      "opened": "2026-12-04T15:24:00",
+      "entry_price": 52.7400016784668,
+      "entry_stop": 53.93,
+      "stop": 52.42,
+      "r": 1.1899983215332028,
+      "rungs_taken": 0,
+      "mark": 51.435001373291016,
+      "marked_at": "2026-12-29T14:40:40",
+      "gain_r": 1.1,
+      "unrealised": 2.61,
+      "market_value": 102.87,
+      "risk_to_stop": 1.97,
+      "stop_distance_pct": 1.92,
+      "last_seen": "2026-12-29",
+      "last_action": "stop_raised",
+      "has_stop": true
+    }
+  ],
+  "closed": [
     {
       "ticker": "HDB",
       "name": "HDFC Bank",
@@ -127,60 +179,9 @@
       "stop_distance_pct": 0.9,
       "last_seen": "2026-12-28",
       "last_action": "held",
-      "has_stop": true
+      "has_stop": true,
+      "closed_reason": "not seen by the manager since 2026-12-28"
     },
-    {
-      "ticker": "RY",
-      "name": "Royal Bank of Canada",
-      "sleeve": "Company",
-      "kind": "equity",
-      "group": "Financials",
-      "side": "sell",
-      "quantity": 1,
-      "opened": "2026-11-23T15:40:20",
-      "entry_price": 188.9499969482422,
-      "entry_stop": 196.78,
-      "stop": 184.05,
-      "r": 7.830003051757814,
-      "rungs_taken": 0,
-      "mark": 183.4199981689453,
-      "marked_at": "2026-12-28T14:40:43",
-      "gain_r": 0.7,
-      "unrealised": 5.53,
-      "market_value": 183.42,
-      "risk_to_stop": 0.63,
-      "stop_distance_pct": 0.34,
-      "last_seen": "2026-12-28",
-      "last_action": "held",
-      "has_stop": true
-    },
-    {
-      "ticker": "INDA",
-      "name": "India",
-      "sleeve": "Sector or country",
-      "kind": "focused fund",
-      "group": "Emerging markets",
-      "side": "sell",
-      "quantity": 2,
-      "opened": "2026-12-04T15:24:00",
-      "entry_price": 52.7400016784668,
-      "entry_stop": 53.93,
-      "stop": 52.67,
-      "r": 1.1899983215332028,
-      "rungs_taken": 0,
-      "mark": 51.665000915527344,
-      "marked_at": "2026-12-28T14:40:43",
-      "gain_r": 0.9,
-      "unrealised": 2.15,
-      "market_value": 103.33,
-      "risk_to_stop": 2.01,
-      "stop_distance_pct": 1.95,
-      "last_seen": "2026-12-28",
-      "last_action": "stop_raised",
-      "has_stop": true
-    }
-  ],
-  "closed": [
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -674,111 +675,85 @@
       "last_action": "held",
       "has_stop": true,
       "closed_reason": "not seen by the manager since 2026-12-02"
-    },
-    {
-      "ticker": "EWY",
-      "name": "South Korea",
-      "sleeve": "Sector or country",
-      "kind": "focused fund",
-      "group": "Emerging markets",
-      "side": "sell",
-      "quantity": 51,
-      "opened": "2026-11-06T16:06:18",
-      "entry_price": 137.2050018310547,
-      "entry_stop": 152.3,
-      "stop": 138.53,
-      "r": 15.094998168945324,
-      "rungs_taken": 0,
-      "mark": 132.91000366210938,
-      "marked_at": "2026-11-27T14:40:42",
-      "gain_r": 0.29,
-      "unrealised": 219.04,
-      "market_value": 6778.41,
-      "risk_to_stop": 286.62,
-      "stop_distance_pct": 4.23,
-      "last_seen": "2026-11-27",
-      "last_action": "held",
-      "has_stop": true,
-      "closed_reason": "not seen by the manager since 2026-11-27"
     }
   ],
   "exposure": {
-    "gross": 19133.53,
-    "at_risk": 555.34,
-    "unrealised": 1662.29,
-    "positions": 7,
+    "gross": 17811.44,
+    "at_risk": 644.97,
+    "unrealised": 1530.57,
+    "positions": 6,
     "max_positions": 40,
     "caps": [
       {
         "label": "Whole account",
-        "used": 19133.53,
+        "used": 17811.44,
         "cap_pct": 0.95,
         "cap": 93991.38,
-        "headroom": 74857.85,
-        "share": 20.4
+        "headroom": 76179.94,
+        "share": 19.0
       },
       {
         "label": "Funds",
-        "used": 10661.81,
+        "used": 10649.53,
         "cap_pct": 0.7,
         "cap": 69256.81,
-        "headroom": 58595.0,
+        "headroom": 58607.28,
         "share": 15.4
       },
       {
         "label": "Single names",
-        "used": 8471.72,
+        "used": 7161.91,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 16262.85,
-        "share": 34.3
+        "headroom": 17572.67,
+        "share": 29.0
       },
       {
         "label": "Stock market (net long, by beta)",
-        "used": 17212.41,
+        "used": 15768.47,
         "cap_pct": 0.6,
         "cap": 59362.98,
-        "headroom": 42150.57,
-        "share": 29.0
+        "headroom": 43594.51,
+        "share": 26.6
       }
     ],
     "groups": [
       {
         "label": "Technology",
-        "used": 7871.86,
+        "used": 7909.24,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 16862.72,
-        "share": 31.8
+        "headroom": 16825.33,
+        "share": 32.0
       },
       {
         "label": "Emerging markets",
-        "used": 6950.2,
+        "used": 5524.85,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 17784.38,
-        "share": 28.1
+        "headroom": 19209.73,
+        "share": 22.3
       },
       {
         "label": "Industrials",
-        "used": 4128.05,
+        "used": 4194.25,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 20606.53,
-        "share": 16.7
+        "headroom": 20540.33,
+        "share": 17.0
       },
       {
         "label": "Financials",
-        "used": 183.42,
+        "used": 183.1,
         "cap_pct": 0.25,
         "cap": 24734.58,
-        "headroom": 24551.16,
+        "headroom": 24551.48,
         "share": 0.7
       }
     ]
   },
   "cycle": {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "tickers": 80,
     "lines": 80,
     "failed": [
@@ -809,6 +784,7 @@
       "GDX",
       "GLD",
       "GOOGL",
+      "HDB",
       "HYG",
       "IEF",
       "IGV",
@@ -856,59 +832,54 @@
       "XLY",
       "XOM"
     ],
-    "held": 7,
+    "held": 6,
     "screened_out": 0,
     "judged": 0,
     "directional": [],
     "accepted": [],
     "cost_usd": 0.0,
-    "started": "2026-12-28T14:40:47.438719+00:00",
-    "finished": "2026-12-28T14:44:21.358517+00:00"
+    "started": "2026-12-29T14:40:44.867952+00:00",
+    "finished": "2026-12-29T14:44:47.951946+00:00"
   },
   "run": {
     "source": "supabase-cron",
     "trigger": "scheduler",
-    "scheduled_for": "2026-12-28T14:40:00+00:00",
-    "started_at": "2026-12-28T14:40:38+00:00",
+    "scheduled_for": "2026-12-29T14:40:00+00:00",
+    "started_at": "2026-12-29T14:40:37+00:00",
     "minutes_late": 0
   },
   "starter": {
-    "day": "2026-12-28",
-    "requested_at": "2026-12-28T14:40:00+00:00",
+    "day": "2026-12-29",
+    "requested_at": "2026-12-29T14:40:00+00:00",
     "status_code": 204,
     "error": null
   },
   "archive": {
-    "last_attempt": "2026-12-25T14:41:43+00:00",
-    "last_success": "2026-12-25T14:41:43+00:00",
+    "last_attempt": "2026-12-28T14:45:15+00:00",
+    "last_success": "2026-12-28T14:45:15+00:00",
     "ok": true,
     "error": null
   },
   "alarms": [
     {
       "severity": "critical",
-      "title": "73 of 73 model calls failed today (73 setup, 0 model)",
+      "title": "74 of 74 model calls failed today (74 setup, 0 model)",
       "detail": "Above the 20% alert line. Setup errors are our key or configuration and do not count toward trigger (c); model errors do. First error: https://api.deepinfra.com/v1/openai/chat/completions returned HTTP 402: {\"error\":{\"message\":\"You need positive balance to do inference. Please add balance manually or setup top-up\",\"type\":\"invalid_req"
     },
     {
       "severity": "critical",
-      "title": "73 of 80 ticker(s) produced no signal",
+      "title": "74 of 80 ticker(s) produced no signal",
       "detail": "CANE, CAT, CORN, CPER, DBA, DBC, EIS, EMB, EPOL, EWA, EWC, EWD \u2026. First error: https://api.deepinfra.com/v1/openai/chat/completions returned HTTP 402: {\"error\":{\"message\":\"You need positive balance to do inference. Please add balance manually or setup top-up\",\"type\":\"invalid_req"
     },
     {
       "severity": "critical",
-      "title": "25 of 80 ticker(s) were judged without news",
-      "detail": "ARGT, CANE, CAT, DBA, EMB, EPOL, ESLT, EWC, EWD, EWG, EWI, EWN \u2026. They still produced signals, on their other sections. First gap: news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 2 headline(s), none naming ARGT)"
+      "title": "12 of 80 ticker(s) were judged without news",
+      "detail": "ARGT, CANE, DBA, EIS, EMB, EWD, EWN, EZA, TUR, USO, XLB, XLE. They still produced signals, on their other sections. First gap: news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 1 headline(s), none naming ARGT)"
     },
     {
       "severity": "warning",
-      "title": "55 of 80 ticker(s) took their news from Bing's feed",
-      "detail": "ASML, CORN, CPER, DBC, EIS, EWA, EWJ, EWL, EWT, EWU, EWW, EWY \u2026. Google's answer was unusable for each; they were judged on the feed's headlines that name them. First note: news from Bing's feed (direct) after Google: Bright Data HTTP 401: Invalid credentials; 1 of 5 headline(s) name ASML"
-    },
-    {
-      "severity": "warning",
-      "title": "Drift: 1 value(s) outside their normal band 2 weeks running, to 2026-W52",
-      "detail": "setup errors (% of calls): 100 is outside its band -59.4727 to 91.8527, 2 weeks in a row. Band: the mean plus or minus 2 standard deviations of every week before (analysis/drift.py). Nothing changes by itself; the owner decides."
+      "title": "68 of 80 ticker(s) took their news from Bing's feed",
+      "detail": "ASML, CAT, CORN, CPER, DBC, EPOL, ESLT, EWA, EWC, EWG, EWI, EWJ \u2026. Google's answer was unusable for each; they were judged on the feed's headlines that name them. First note: news from Bing's feed (direct) after Google: Bright Data HTTP 401: Invalid credentials; 3 of 10 headline(s) name ASML"
     }
   ],
   "ladder": [
