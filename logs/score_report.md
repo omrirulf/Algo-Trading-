@@ -4,8 +4,8 @@ horizon 3 session(s) | entry rule 'auto' | conviction floor 0.30
 
 Coverage
 --------
-journal lines read        6072
-entries                   6072
+journal lines read        6152
+entries                   6152
   produced a signal       3629
   directional             343  (NEUTRAL: 3286)
   scored                  343
@@ -83,8 +83,8 @@ A model that creeps toward always-confident makes the floor a no-op.
 
 Input health
 ------------
-  cycles with a context gap  531/6072 (8.7%)
-    news unavailable                         510
+  cycles with a context gap  539/6152 (8.8%)
+    news unavailable                         518
     fund equity_holdings unavailable         20
     fund bond_holdings unavailable           20
     fund bond_ratings unavailable            20
@@ -95,7 +95,7 @@ Input health
     BULLISH      260  7.2%
     BEARISH       83  2.3%
     NEUTRAL     3286  90.5%
-  cycles that produced no signal: 1331
+  cycles that produced no signal: 1405
 
 How to read this
 ----------------
