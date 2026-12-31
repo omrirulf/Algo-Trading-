@@ -1,6 +1,6 @@
 # Daily report
 
-**30 Dec 2026, 16:48 Israel time (14:48 UTC)** · 80 names checked · 0 traded · 74 with a problem
+**31 Dec 2026, 16:44 Israel time (14:44 UTC)** · 80 names checked · 0 traded · 74 with a problem
 
 **Run:** started by the outside scheduler (via supabase-cron), on time (planned for 14:40 UTC).
 
@@ -17,12 +17,12 @@ Checked before any new trade. R is what the trade risked at entry; the ladder se
 
 | Position | What happened |
 | --- | --- |
-| India (INDA) · Sector or country | **Stop raised.** At +1.29R, following the price. Stop-loss raised 52.42 → 52.19. |
-| Argentina (ARGT) · Sector or country | **Holding.** -0.01R, holding 74 shares. Stop-loss 70.80. |
-| ASML (ASML) · Company | **Holding.** +0.49R, holding 2 shares. Stop-loss 1288.35. |
-| Elbit Systems (ESLT) · Company | **Holding.** +2.32R, holding 5 shares. Stop-loss 814.88. |
-| Royal Bank of Canada (RY) · Company | **Holding.** +0.66R, holding 1 shares. Stop-loss 184.05. |
-| US media and communication (XLC) · Sector or country | **Holding.** +2.27R, holding 44 shares. Stop-loss 113.48. |
+| Argentina (ARGT) · Sector or country | **Holding.** -0.02R, holding 74 shares. Stop-loss 70.80. |
+| ASML (ASML) · Company | **Holding.** +0.36R, holding 2 shares. Stop-loss 1288.35. |
+| Elbit Systems (ESLT) · Company | **Holding.** +2.43R, holding 5 shares. Stop-loss 814.88. |
+| India (INDA) · Sector or country | **Holding.** +1.19R, holding 2 shares. Stop-loss 52.19. |
+| Royal Bank of Canada (RY) · Company | **Holding.** +1.06R, holding 1 shares. Stop-loss 184.05. |
+| US media and communication (XLC) · Sector or country | **Holding.** +1.92R, holding 44 shares. Stop-loss 113.48. |
 
 ## How to read this
 
@@ -42,30 +42,27 @@ Under each name you will find the five scores. Click a grey line to open it and 
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [SK Hynix Stock Rises Premarket After $7B ASML Order](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ea84ea4acf9b458a2b3255f9f2&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsk-hynix-stock-rises-premarket-092427933.html&c=4185129000239987823&mkt=en-us)  
-  <sub>Yahoo Finance, 13h ago</sub>  
-  The South Korean memory chipmaker is buying deep ultraviolet (DUV) lithography equipment from the Dutch company.
-- [David Tepper and 11 Other Big Funds Bought ASML Last Quarter. It’s Down 24% Since. Time to Buy?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ea84ea4acf9b458a2b3255f9f2&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fdavid-tepper-11-other-big-102049640.html&c=1838561387539671710&mkt=en-us)  
-  <sub>Yahoo Finance, 12h ago</sub>  
-  Key TakeawaysDavid Tepper’s Appaloosa and 11 other big funds opened or added to ASML stakes in the third quarter, and the stock has fallen 24% since Sept. 30.
-- [SK Hynix’s ASML Deal Isn’t Micron’s Only Problem](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ea84ea4acf9b458a2b3255f9f2&url=https%3a%2f%2fwww.barrons.com%2farticles%2fmicron-stock-sk-hynix-asml-chips-7608b374&c=15988024146758606172&mkt=en-us)  
-  <sub>Barron's, 11h ago</sub>  
-  SK Hynic plans to spend $7 billion on chip-making equipment from ASML over the next two years.
-- [Why ASML Holding Stock Triumphed Today](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ea84ea4acf9b458a2b3255f9f2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftechnology%2fwhy-asml-holding-stock-triumphed-today%2far-AA2kvyLt&c=18410799143222364574&mkt=en-us)  
+- [Applied Materials vs. ASML: Which Chip Hardware Stock Is a Better Buy for 2027?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366967d5324d188b7ab2970a10ef24&url=https%3a%2f%2fwww.fool.com%2fcoverage%2fbetter-buy%2f2026%2f12%2f31%2fapplied-materials-vs-asml-which-chip-hardware-stock-is-a-better-buy-for-2027%2f&c=4387786042665184591&mkt=en-us)  
+  <sub>The Motley Fool, 9h ago</sub>  
+  Applied Materials logged $34.4 billion in revenue over the 12 months to Oct. 25, 2026, while ASML reported $41.8 billion for the 12 months to Sept. 30, 2026.
+- [ASML's last regular stock split was in 2000. Here's whether I expect another in 2027.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366967d5324d188b7ab2970a10ef24&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fasmls-last-regular-stock-split-was-in-2000-heres-whether-i-expect-another-in-2027%2far-AA2kDEEY&c=14029085294610647040&mkt=en-us)  
   <sub>The Motley Fool on MSN, 26h ago</sub>  
-  A pronouncement by the President was enough to juice the stock and numerous peers in the semiconductor space.
-- [SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ea84ea4acf9b458a2b3255f9f2&url=https%3a%2f%2finvezz.com%2fnews%2f2026%2f12%2f30%2fsk-hynix-stock-rises-as-6-94b-asml-duv-equipment-deal-boosts-ai-capacity%2f&c=11962650057867933523&mkt=en-us)  
-  <sub>Invezz, 16h ago</sub>  
-  SK Hynix stock rises after a $6.94 billion ASML DUV equipment deal as the chipmaker expands memory production to meet AI demand.
-- [Here's Why ASML (ASML) Fell More Than Broader Market](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ea84ea4acf9b458a2b3255f9f2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fhere-s-why-asml-asml-fell-more-than-broader-market%2far-AA2kzveO&c=362369585187620535&mkt=en-us)  
-  <sub>Zacks Investment Research on MSN, 25h ago</sub>  
-  In the latest trading session, ASML (ASML) closed at $1,375.28, marking a -1.91% move from the previous day. The stock's change was less than the S&P 500's daily loss of 0.35%. At the same time, the ...
-- [(37) ASML stock analysis: market drop, Trump tariffs, & NVIDIA impact (April 2025)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ea84ea4acf9b458a2b3255f9f2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2f37-asml-stock-analysis-market-drop-trump-tariffs-nvidia-impact-april-2025%2fvi-AA2kzUDJ&c=5419704875607579127&mkt=en-us)  
-  <sub>YouTube on MSN, 22h ago</sub>  
-  ASML stock dropped 5% after earnings. Analysis of revenue, net income, and the impact of Trump's tariffs and the AI boom. Is the stock a good buy?
-- [SK Hynix and ASML: DUV Spend Lights Up AI Memory](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ea84ea4acf9b458a2b3255f9f2&url=https%3a%2f%2fnai500.com%2fblog%2f2026%2f12%2fsk-hynix-and-asml-duv-spend-lights-up-ai-memory%2f&c=16907186834862087733&mkt=en-us)  
-  <sub>NAI500, 14h ago</sub>  
-  Memory chips are still the market’s favorite excuse to spend like a drunken sovereign wealth fund, and SK Hynix just handed ASML another fat order to prove it.
+  The semiconductor equipment company's chief financial officer weighed in on the subject earlier this year.
+- [ASML dips as US advances new export curbs — China relies heavily on foreign chip machines, report says](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366967d5324d188b7ab2970a10ef24&url=https%3a%2f%2fwww.msn.com%2fen-in%2ftechnology%2ftech-companies%2fasml-dips-as-us-advances-new-export-curbs-china-relies-heavily-on-foreign-chip-machines-report-says%2far-AA2kFSr8&c=7264021090202334523&mkt=en-us)  
+  <sub>Asianet Newsable on MSN, 12h ago</sub>  
+  China likely produced just five immersion deep ultraviolet (DUV) lithography machines in 2026 amid component shortages, according to SemiAnalysis.
+- [SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366967d5324d188b7ab2970a10ef24&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fsk-hynix-s-7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies%2far-AA2kD00m&c=6508601040765069196&mkt=en-us)  
+  <sub>The Motley Fool on MSN, 26h ago</sub>  
+  The bigger question is which of these companies will turn this spending into sustained earnings growth.
+- [Trump Refused to Sign the Chip Bill—Why That Quiet Move Has Me Buying ASML Now](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366967d5324d188b7ab2970a10ef24&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ftrump-refused-sign-chip-bill-152721215.html&c=15670512309417269075&mkt=en-us)  
+  <sub>Yahoo Finance, 31h ago</sub>  
+  Congress voted 331-0 for tougher chip export rules, yet the president withheld his signature. One investor sees that silence as a signal and keeps adding to a single semiconductor stock while rivals ...
+- [SK Hynix to Buy $7 Billion of ASML Lithography Machines to Boost AI Chip Output](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366967d5324d188b7ab2970a10ef24&url=https%3a%2f%2feurasiabusinessnews.com%2f2026%2f12%2f30%2fsk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output%2f&c=6562715857061728889&mkt=en-us)  
+  <sub>Eurasia Business News, 30h ago</sub>  
+  SK Hynix will spend $7 billion on ASML DUV lithography equipment to expand AI memory-chip production and compete with Samsung through 2028.
+- [SK hynix Inks 9.3135 Trillion Won Deal for ASML Equipment](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366967d5324d188b7ab2970a10ef24&url=https%3a%2f%2fnews.jkn.co.kr%2feditions%2fenglish%2fpost%2f1216110&c=3246051262341231780&mkt=en-us)  
+  <sub>JKN News, 15h ago</sub>  
+  SK hynix has decided to purchase deep ultraviolet (DUV) lithography equipment necessary for semiconductor production from the Dutch firm ASML ...
 
 </details>
 
@@ -78,13 +75,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 1,377.76 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 1,343.12 (+2.6%), 50d 1,422.84 (-3.2%), 200d 1,591.84 (-13.4%); 50d below 200d
-Momentum: RSI(14) 50.3 | MACD -8.021 vs signal -21.108 (histogram 13.087)
-Returns: 1d +0.2% | 5d +2.1% | 1m +4.7% | 3m -24.0%
-52-week range: 1,069.86 - 1,989.44 (now 33.5% of the way up)
-Volatility: ATR(14) 52.10 (3.8% of price) | annualised 20d 50.7%
-Volume: 0.04x the 20-day average
+Last close 1,359.31 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 1,345.01 (+1.1%), 50d 1,417.21 (-4.1%), 200d 1,591.64 (-14.6%); 50d below 200d
+Momentum: RSI(14) 48.5 | MACD -8.491 vs signal -18.713 (histogram 10.222)
+Returns: 1d -0.6% | 5d -0.4% | 1m +2.0% | 3m -24.8%
+52-week range: 1,069.86 - 1,989.44 (now 31.5% of the way up)
+Volatility: ATR(14) 50.17 (3.7% of price) | annualised 20d 50.5%
+Volume: 0.03x the 20-day average
 ```
 
 </details>
@@ -92,8 +89,8 @@ Volume: 0.04x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Technology / Semiconductor Equipment & Materials | market cap 530.84B
-Valuation: trailing P/E 33.89 | forward P/E 21.50 | P/B 1,182.63 | PEG n/a
+Sector: Technology / Semiconductor Equipment & Materials | market cap 523.90B
+Valuation: trailing P/E 33.45 | forward P/E 21.22 | P/B 1,167.17 | PEG n/a
 Profitability: profit margin 34.1% | operating margin 38.6% | ROE 65.6%
 Growth (YoY): revenue +55.2% | earnings +135.9%
 Balance sheet: debt/equity 8.9% | free cash flow 10.37B
@@ -141,7 +138,7 @@ _Not available today._
 ```text
 Consensus: strong_buy (mean 1.37 on a 1=strong buy to 5=strong sell scale, 17 analysts)
 Ratings: 7 strong buy, 31 buy, 2 hold, 1 sell, 0 strong sell
-Price target: mean 1,952.52 (+41.7% vs last close), range 821.88 - 2,792.48
+Price target: mean 1,944.26 (+43.0% vs last close), range 818.41 - 2,780.67
 Recent rating changes:
   - 2026-10-15 JP Morgan: main, Overweight -> Overweight
   - 2026-07-16 JP Morgan: main, Overweight -> Overweight
@@ -189,11 +186,17 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f703eb49c8839530c14308ddc5&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fcaterpillar-down-45-june-high-163656713.html&c=11691513743327267665&mkt=en-us)  
-  <sub>Yahoo Finance, 30h ago</sub>  
-  Key TakeawaysCaterpillar is down 45% from its June 30 high. GE Vernova and Vertiv fell too as investors pulled back from AI-power stocks.
-- [Catapult Sports (ASX:CAT) Expands Integrated Sports Analytics as Contracted Revenue Grows](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f703eb49c8839530c14308ddc5&url=https%3a%2f%2fkalkine.com.au%2fstock-analysis%2ftechnology%2fcatapult-sports-asxcat-expands-integrated-sports-analytics-as-contracted-revenue-grows&c=15904703285792271236&mkt=en-us)  
+- [Get Paid To Wait For Caterpillar At A Discount](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366970178f479db8d034407063699d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2foptions%2farticles%2fpaid-wait-caterpillar-discount-130031106.html&c=8716702002285812368&mkt=en-us)  
+  <sub>Yahoo Finance, 10h ago</sub>  
+  When a stock has lost more than 40% of its value since early July, as Caterpillar has, it's natural to wonder whether something broke in the business. Caterpillar's latest results don't point that way ...
+- [Caterpillar (CAT) Dips More Than Broader Market: What You Should Know](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366970178f479db8d034407063699d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fcaterpillar-cat-dips-more-than-broader-market-what-you-should-know%2far-AA2kDNgl&c=1590013002127760247&mkt=en-us)  
+  <sub>Zacks.com on MSN, 25h ago</sub>  
+  In the latest trading session, Caterpillar (CAT) closed at $574.12, marking a -1.69% move from the previous day. The stock fell short of the S&P 500, which registered a loss of 0.84% for the day. At ...
+- [Catapult Sports (ASX:CAT): Integrated Scouting Platform Expands Commercial prospects Across Professional Teams](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366970178f479db8d034407063699d&url=https%3a%2f%2fkalkine.com.au%2fstock-analysis%2ftechnology%2fcatapult-sports-asxcat-integrated-scouting-platform-expands-commercial-prospects-across-professional-teams&c=17888585599569152981&mkt=en-us)  
   <sub>kalkine, 16h ago</sub>  
+  The company introduced Impect Video Scouting, integrating video coverage from more than 150 competitions with football player performance information. More than 50 teams adopted a combined scouting ...
+- [Catapult Sports (ASX:CAT) Expands Integrated Sports Analytics as Contracted Revenue Grows](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366970178f479db8d034407063699d&url=https%3a%2f%2fkalkine.com.au%2fstock-analysis%2ftechnology%2fcatapult-sports-asxcat-expands-integrated-sports-analytics-as-contracted-revenue-grows&c=15904703285792271236&mkt=en-us)  
+  <sub>kalkine, 26h ago</sub>  
   Catapult Sports Limited develops sports performance monitoring, video analysis and athlete management technology for professional sporting organisations. On 30 December 2026, Catapult Sports (ASX:CAT) ...
 
 </details>
@@ -207,13 +210,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 581.66 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 567.99 (+2.4%), 50d 592.81 (-1.9%), 200d 781.85 (-25.6%); 50d below 200d
-Momentum: RSI(14) 51.2 | MACD -2.293 vs signal -8.964 (histogram 6.671)
-Returns: 1d -0.4% | 5d +1.3% | 1m +1.6% | 3m -28.3%
-52-week range: 510.45 - 1,064.90 (now 12.8% of the way up)
-Volatility: ATR(14) 17.39 (3.0% of price) | annualised 20d 41.0%
-Volume: 0.02x the 20-day average
+Last close 571.13 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 566.86 (+0.8%), 50d 589.57 (-3.1%), 200d 781.15 (-26.9%); 50d below 200d
+Momentum: RSI(14) 47.6 | MACD -2.913 vs signal -7.850 (histogram 4.937)
+Returns: 1d -0.5% | 5d -2.6% | 1m -3.2% | 3m -30.9%
+52-week range: 510.45 - 1,064.90 (now 10.9% of the way up)
+Volatility: ATR(14) 17.22 (3.0% of price) | annualised 20d 41.3%
+Volume: 0.03x the 20-day average
 ```
 
 </details>
@@ -221,8 +224,8 @@ Volume: 0.02x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Industrials / Farm & Heavy Construction Machinery | market cap 266.16B
-Valuation: trailing P/E 22.83 | forward P/E 18.07 | P/B 12.39 | PEG n/a
+Sector: Industrials / Farm & Heavy Construction Machinery | market cap 261.35B
+Valuation: trailing P/E 22.41 | forward P/E 17.74 | P/B 12.17 | PEG n/a
 Profitability: profit margin 15.2% | operating margin 18.8% | ROE 56.1%
 Growth (YoY): revenue +17.3% | earnings +46.1%
 Balance sheet: debt/equity 210.4% | free cash flow 3.97B
@@ -270,7 +273,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 1.93 on a 1=strong buy to 5=strong sell scale, 26 analysts)
 Ratings: 3 strong buy, 15 buy, 10 hold, 1 sell, 0 strong sell
-Price target: mean 774.76 (+33.2% vs last close), range 575.00 - 1,013.00
+Price target: mean 774.76 (+35.7% vs last close), range 575.00 - 1,013.00
 Recent rating changes:
   - 2026-11-10 Evercore ISI Group: main, Outperform -> Outperform
   - 2026-11-02 Freedom Broker: main, Buy -> Buy
@@ -278,7 +281,7 @@ Recent rating changes:
   - 2026-10-30 JP Morgan: main, Overweight -> Overweight
   - 2026-10-30 Citigroup: main, Buy -> Buy
   - 2026-10-30 Wells Fargo: main, Overweight -> Overweight
-Institutional ownership: 74.5%
+Institutional ownership: 74.6%
 Largest holders: Blackrock Inc. (8.2%), State Street Corporation (7.5%), Vanguard Capital Management LLC (6.6%), State Farm Mutual Automobile Insurance Co (3.1%), Vanguard Portfolio Management LLC (2.6%)
 ```
 
@@ -321,18 +324,18 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [ESLT Gains 18.2% in the Past Month. Can Its Earnings Rise Further?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f9652d43e0b8e658c4efc3c3dd&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2feslt-gains-18-2-past-130400403.html&c=2573344180739607209&mkt=en-us)  
-  <sub>Yahoo Finance, 10h ago</sub>  
-  Elbit Systems' rally puts earnings growth and a swelling backlog in focus, while delivery risks test its momentum.
-- [Is ESLT Worth Buying as Earnings Growth Tests Its Rich Valuation?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f9652d43e0b8e658c4efc3c3dd&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2feslt-worth-buying-earnings-growth-130700747.html&c=10935488027968438022&mkt=en-us)  
-  <sub>Yahoo Finance, 10h ago</sub>  
-  Elbit Systems' rising earnings outlook and defense backlog meet a rich valuation, putting cash generation and contract execution in focus.
-- [Elbit Systems CEO sells shares for NIS 323m gain](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f9652d43e0b8e658c4efc3c3dd&url=https%3a%2f%2fen.globes.co.il%2fen%2farticle-elbit-systems-ceo-sells-shares-for-nis-323m-gain-1001569472&c=1236653237409024249&mkt=en-us)  
+- [ESLT Gains 18.2% in the Past Month. Can Its Earnings Rise Further?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366971dc4c42f09b2d741814ed9193&url=https%3a%2f%2fwww.theglobeandmail.com%2finvesting%2fmarkets%2fstocks%2fESLT%2fpressreleases%2f9480474%2feslt-gains-182-in-the-past-month-can-its-earnings-rise-further%2f&c=1310479154961050909&mkt=en-us)  
+  <sub>The Globe and Mail, 31h ago</sub>  
+  Detailed price information for Elbit Systems Ltd (ESLT-Q) from The Globe and Mail including charting and trades.
+- [Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366971dc4c42f09b2d741814ed9193&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fbuy-5-aerospace-giant-stocks-120900259.html&c=6706747740762289146&mkt=en-us)  
+  <sub>Yahoo Finance, 11h ago</sub>  
+  LHX, ESLT, GD, ATI and TDY are poised for 2027 growth, backed by rising defense spending, record order backlogs and favorable earnings estimates.
+- [Is ESLT Worth Buying as Earnings Growth Tests Its Rich Valuation?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366971dc4c42f09b2d741814ed9193&url=https%3a%2f%2fwww.theglobeandmail.com%2finvesting%2fmarkets%2fstocks%2fESLT%2fpressreleases%2f9480470%2fis-eslt-worth-buying-as-earnings-growth-tests-its-rich-valuation%2f&c=15962207406468681656&mkt=en-us)  
+  <sub>The Globe and Mail, 31h ago</sub>  
+  Detailed price information for Elbit Systems Ltd (ESLT-Q) from The Globe and Mail including charting and trades.
+- [Wed: Palo Alto Networks again stands out](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366971dc4c42f09b2d741814ed9193&url=https%3a%2f%2fen.globes.co.il%2fen%2farticle-wed-palo-alto-networks-again-stands-out-1001569730&c=10859743361044947509&mkt=en-us)  
   <sub>Globes, 29h ago</sub>  
-  Seven other executives sold shares for a combined gain of NIS 260 million. Israeli defense giant Elbit Systems (TASE: ELST; Nasdaq: ELST) CEO Bezalel Machlis has reaped the rewards on the surge in the ...
-- [埃尔比特系统收涨0.62%，成交额8136.26万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f9652d43e0b8e658c4efc3c3dd&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqs5277172.shtml&c=4505258694798471476&mkt=en-us)  
-  <sub>新浪财经, 23h ago</sub>  
-  12月30日，埃尔比特系统（ESLT）收涨0.62%，报840.85美元，成交额8136.26万美元，市值393.93亿美元。 公司最新财报显示，季度营收22.52亿美元，同比增长17.2%；净利润1.78亿美元，同比增长33.39%。 公司简介 该公司开发并提供一系列用于国防、国土安全和商业航空应用的空中、陆地和海军系统及产品。该公司的系统和产品安装在新平台上，同时也执行平台现代化项目。此外，该 ...
+  Palo Alto Networks (Nasdaq: PANW; TASE: CYBR) rose 6.43% for the biggest rise on the Tel Aviv 35 Index today. Elbit Systems Ltd. (Nasdaq: ESLT; TASE: ESLT) rose 1.90%, Nice (Nasdaq: NICE; TASE: NICE) ...
 
 </details>
 
@@ -345,13 +348,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 840.06 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 799.04 (+5.1%), 50d 751.23 (+11.8%), 200d 783.87 (+7.2%); 50d below 200d
-Momentum: RSI(14) 67.2 | MACD 32.803 vs signal 31.254 (histogram 1.549)
-Returns: 1d -0.1% | 5d -0.9% | 1m +20.0% | 3m +23.2%
-52-week range: 577.71 - 1,014.33 (now 60.1% of the way up)
-Volatility: ATR(14) 21.55 (2.6% of price) | annualised 20d 23.2%
-Volume: 0.08x the 20-day average
+Last close 846.51 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 806.12 (+5.0%), 50d 753.52 (+12.3%), 200d 783.09 (+8.1%); 50d below 200d
+Momentum: RSI(14) 67.3 | MACD 32.825 vs signal 31.723 (histogram 1.103)
+Returns: 1d -0.7% | 5d +0.3% | 1m +19.0% | 3m +21.7%
+52-week range: 577.71 - 1,014.33 (now 61.6% of the way up)
+Volatility: ATR(14) 21.71 (2.6% of price) | annualised 20d 23.7%
+Volume: 0.03x the 20-day average
 ```
 
 </details>
@@ -359,8 +362,8 @@ Volume: 0.08x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Industrials / Aerospace & Defense | market cap 39.39B
-Valuation: trailing P/E 57.66 | forward P/E 41.24 | P/B 8.61 | PEG n/a
+Sector: Industrials / Aerospace & Defense | market cap 39.69B
+Valuation: trailing P/E 58.10 | forward P/E 41.56 | P/B 8.68 | PEG n/a
 Profitability: profit margin 7.7% | operating margin 9.7% | ROE 15.8%
 Growth (YoY): revenue +17.2% | earnings +32.1%
 Balance sheet: debt/equity 22.6% | free cash flow 362.77M
@@ -408,7 +411,7 @@ _Not available today._
 ```text
 Consensus: hold (mean 2.60 on a 1=strong buy to 5=strong sell scale, 5 analysts)
 Ratings: 0 strong buy, 1 buy, 4 hold, 0 sell, 0 strong sell
-Price target: mean 863.80 (+2.8% vs last close), range 739.00 - 945.00
+Price target: mean 863.80 (+2.0% vs last close), range 739.00 - 945.00
 Recent rating changes:
   - 2026-10-05 Jefferies: main, Hold -> Hold
   - 2026-08-19 JP Morgan: main, Neutral -> Neutral
@@ -456,24 +459,27 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [GOOGL stock alert: What to know after a hacker stole code from Gemini AI models](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ec4ed74436a8bd86d45b78942a&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fgoogl-stock-alert-what-to-know-after-a-hacker-stole-code-from-gemini-ai-models%2far-AA2kzxB7&c=12788533516182810725&mkt=en-us)  
-  <sub>Barchart on MSN, 26h ago</sub>  
-  Alphabet (GOOGL)(GOOG) shares came under pressure Tuesday after the tech giant confirmed a hacker stole proprietary code from two of its widely available artificial intelligence (AI) models. The ...
-- [Alphabet Stock Price Prediction: What Could GOOGL Be Worth by 2030?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ec4ed74436a8bd86d45b78942a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2falphabet-stock-price-prediction-could-154506318.html&c=15316020280049422922&mkt=en-us)  
-  <sub>Yahoo Finance, 31h ago</sub>  
-  Quick Read Alphabet stock could reach $450 to $550 by 2030 in a base-case scenario, representing roughly 54% to 88% upside from its Dec. 24, 2026, closing price of $292.91. The forecast depends on ...
-- [Google’s New Gemini Helium AI Model Cuts Coding Costs Up to 30% and Impresses Elon Musk. Here’s What That Means for GOOGL Stock.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ec4ed74436a8bd86d45b78942a&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2fai%2farticles%2fgoogle-gemini-helium-ai-model-203851174.html&c=18086101941996809271&mkt=en-us)  
-  <sub>Yahoo Finance, 26h ago</sub>  
-  Helium is now available in the Gemini app, the AI Mode in Search for paying subscribers, and Google's tools for developers. It's not the most powerful model, but its purpose is to help with everyday ...
-- [Google Finds ‘No Signs Of Model Tampering’ After Hacker Copies Code From 2 Gemini Models, Calls For ‘Collective Defense’](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ec4ed74436a8bd86d45b78942a&url=https%3a%2f%2fstocktwits.com%2fnews-articles%2fmarkets%2fequity%2fgoogle-finds-no-signs-of-model-tampering-after-hacker-copies-code-from-2-gemini-models-calls-for-collective-defense%2fcNdwzReRafb&c=8722881727193066435&mkt=en-us)  
-  <sub>Stocktwits, 30h ago</sub>  
-  Alphabet’s Google (GOOG, GOOGL) said in a blog post on Tuesday that it found no signs of tampering with two of its Gemini AI models after a hacker accessed a standalone cloud testing environment and ...
-- [Sundar Pichai's GSU Vesting on Dec 25, 2026: 3,674 Shares Converted and Tax Withholding Details](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ec4ed74436a8bd86d45b78942a&url=https%3a%2f%2fkalkinemedia.com%2fus%2fnews%2fannouncements%2fsundar-pichais-gsu-vesting-on-dec-25-2026-3674-shares-converted-and-tax-withholding-details&c=1187168503243245367&mkt=en-us)  
-  <sub>Kalkine Media, 20h ago</sub>  
-  Alphabet Inc. CEO Sundar Pichai disclosed a GSU vesting event on December 25, 2026, involving the conversion of 3,674 units to Class C Capital Stock and the withholding of 3,708 units at $289.20 per ...
-- [Alphabet Reveals December 2026 Cyberattack Resulting in Gemini AI Model Code Theft](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ec4ed74436a8bd86d45b78942a&url=https%3a%2f%2fkalkinemedia.com%2fus%2fnews%2fannouncements%2falphabet-reveals-december-2026-cyberattack-resulting-in-gemini-ai-model-code-theft&c=17727719083162370550&mkt=en-us)  
-  <sub>Kalkine Media, 30h ago</sub>  
-  Alphabet Reports Breach in Google Cloud Testing Environment Affecting Gemini 4 AI Model Code Alphabet Inc. NASDAQ:GOOGL GOOGL (NASDAQ:GOOGL) filed a Form 8-K under Item 1.05 (Material Cybersecurity ...
+- [If I had $5,000 to invest for 2027, here's the magnificent seven stock I'd buy instead of SpaceX](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366968c646435bad4f41158816eb91&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fif-i-had-5000-to-invest-for-2027-heres-the-magnificent-seven-stock-id-buy-instead-of-spacex%2far-AA2kGqFu&c=10095425004546731424&mkt=en-us)  
+  <sub>The Motley Fool on MSN, 8h ago</sub>  
+  Alphabet (Google) might have a better chance of delivering positive returns for investors next year than SpaceX.
+- [GOOGL takes a hit as four uncertainties weigh on its rebound](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366968c646435bad4f41158816eb91&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgoogl-takes-a-hit-as-four-uncertainties-weigh-on-its-rebound%2far-AA2kDwTg&c=13224250397251111389&mkt=en-us)  
+  <sub>FinanceBuzz on MSN, 27h ago</sub>  
+  Alphabet shares fall as Gemini code theft pressures GOOGL, while analysts weigh TPU sales, Google Cloud growth, AI spending, and policy scrutiny ahead.
+- [BNS Launches Auto-Callable Notes Linked to AMZN, GOOGL, MSFT with January 2027 Pricing](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366968c646435bad4f41158816eb91&url=https%3a%2f%2fkalkinemedia.com%2fus%2fnews%2fannouncements%2fbns-launches-auto-callable-notes-linked-to-amzn-googl-msft-with-january-2027-pricing&c=16800812852298801910&mkt=en-us)  
+  <sub>Kalkine Media, 31h ago</sub>  
+  On December 30, 2026, The Bank of Nova Scotia filed a free writing prospectus outlining the terms of Contingent Income Auto-Callable Securities with Memory Coupon, maturing around January 11, 2029, ...
+- [Okta Stock Is Having the Best Year in Its History, Up 180%](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366968c646435bad4f41158816eb91&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f30%2fokta-stock-is-having-the-best-year-in-its-history-up-180%2f&c=16418922717634292642&mkt=en-us)  
+  <sub>24/7 Wall St., 30h ago</sub>  
+  A Google breach and a state-level cyberattack sent Okta soaring to a four-year high, yet the company itself said nothing and its growth is slowing. Is the market pricing in a boom that the guidance ...
+- [US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366968c646435bad4f41158816eb91&url=https%3a%2f%2fstocktwits.com%2fnews-articles%2fmarkets%2fequity%2fus-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build%2fcNdzd70RaQA&c=8828556103946185008&mkt=en-us)  
+  <sub>Stocktwits, 31h ago</sub>  
+  Cybersecurity stocks were among the top gainers on Wednesday after Alphabet disclosed a breach involving its Gemini AI models a day ago.
+- [Tracking Francois Rochon's Giverny Capital 13F Portfolio - Q3 2026 Update](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366968c646435bad4f41158816eb91&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981198-tracking-francois-rochons-giverny-capital-13f-portfolio-q3-2026-update&c=17796802971392194825&mkt=en-us)  
+  <sub>Seeking Alpha, 20h ago</sub>  
+  Giverny Capital’s 13F portfolio slipped from ~$2.97B to ~$2.92B; Alphabet, Meta Platforms, and Charles Schwab accounted for ~24%.
+- [Cloud Computing: Find Top Cloud Stocks And Track Industry Trends](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366968c646435bad4f41158816eb91&url=https%3a%2f%2fwww.investors.com%2fnews%2ftechnology%2fcloud-computing-cloud-stocks%2f&c=4572389087515928626&mkt=en-us)  
+  <sub>Investor's Business Daily, 29h ago</sub>  
+  Leading cloud computing stocks like Amazon, Microsoft and Alphabet offer investors a wide range of opportunities across several industries.
 
 </details>
 
@@ -486,13 +492,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 284.05 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 282.21 (+0.7%), 50d 289.14 (-1.8%), 200d 333.64 (-14.9%); 50d below 200d
-Momentum: RSI(14) 48.8 | MACD -0.578 vs signal -2.507 (histogram 1.929)
-Returns: 1d -0.5% | 5d -2.0% | 1m -3.8% | 3m -17.4%
-52-week range: 262.57 - 402.62 (now 15.3% of the way up)
-Volatility: ATR(14) 8.15 (2.9% of price) | annualised 20d 31.4%
-Volume: 0.06x the 20-day average
+Last close 281.14 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 281.58 (-0.2%), 50d 287.92 (-2.4%), 200d 333.48 (-15.7%); 50d below 200d
+Momentum: RSI(14) 46.6 | MACD -0.939 vs signal -2.219 (histogram 1.280)
+Returns: 1d -0.3% | 5d -2.9% | 1m -6.3% | 3m -16.9%
+52-week range: 262.57 - 402.62 (now 13.3% of the way up)
+Volatility: ATR(14) 7.89 (2.8% of price) | annualised 20d 30.2%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -500,8 +506,8 @@ Volume: 0.06x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Communication Services / Internet Content & Information | market cap 3.49T
-Valuation: trailing P/E 14.83 | forward P/E 18.37 | P/B 5.29 | PEG n/a
+Sector: Communication Services / Internet Content & Information | market cap 3.46T
+Valuation: trailing P/E 14.68 | forward P/E 18.18 | P/B 5.24 | PEG n/a
 Profitability: profit margin 50.0% | operating margin 33.3% | ROE 44.3%
 Growth (YoY): revenue +24.7% | earnings -26.2%
 Balance sheet: debt/equity 22.2% | free cash flow -1.16B
@@ -549,7 +555,7 @@ _Not available today._
 ```text
 Consensus: strong_buy (mean 1.41 on a 1=strong buy to 5=strong sell scale, 56 analysts)
 Ratings: 11 strong buy, 43 buy, 7 hold, 0 sell, 0 strong sell
-Price target: mean 393.44 (+38.5% vs last close), range 300.00 - 500.00
+Price target: mean 393.44 (+39.9% vs last close), range 300.00 - 500.00
 Recent rating changes:
   - 2026-11-02 Wells Fargo: main, Overweight -> Overweight
   - 2026-10-30 Citigroup: main, Buy -> Buy
@@ -598,18 +604,24 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [HDB Financial Services Ltd Breaches 52-Week Low, Touches New All-Time Low at Rs 486.9](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f2adb34a4aaa99c0c66ecac28b&url=https%3a%2f%2fwww.marketsmojo.com%2fnews%2fstocks-in-action%2fhdb-financial-services-ltd-hits-all-time-low-amidst-prolonged-downtrend-4310051&c=7230399712739447105&mkt=en-us)  
-  <sub>marketsmojo, 19h ago</sub>  
-  The pace of decline in HDB Financial Services Ltd accelerated sharply as the stock hit a fresh all-time low of Rs 486.9 on 30 Dec 2026, extending its ...
-- [HDFC Bank stock faces US class action after Achmea appointment](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f2adb34a4aaa99c0c66ecac28b&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fcorporate-news%2fhdfc-bank-stock-faces-us-class-action-after-achmea-appointment%2f70711153&c=8314383008467400794&mkt=en-us)  
-  <sub>Ad Hoc News, 13h ago</sub>  
-  HDFC Bank stock faces a US securities case after a court selected Achmea as lead plaintiff. The lender rejects the allegations and will defend itself. A New York court selected Achmea as lead ...
-- [HDFC Bank shares dip around 2%](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f2adb34a4aaa99c0c66ecac28b&url=https%3a%2f%2fwww.thehindubusinessline.com%2fmarkets%2fstock-markets%2fhdfc-bank-shares-dip-around-2%2farticle71871943.ece&c=6191211039636000311&mkt=en-us)  
+- [HDFC Bank shares log first annual loss since 2013; stock ends 2026 down over 14%](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696c60eb492bb515a8b1365517c8&url=https%3a%2f%2fwww.indiaipo.in%2fnews%2fdetail%2fhdfc-bank-shares-log-first-annual-loss-since-2013-stock-ends-2026-down-over-14&c=6200186332137723593&mkt=en-us)  
+  <sub>indiaipo, 11h ago</sub>  
+  The stock gained 1.73% to close at ₹847.45. However, it ended 2026 with a decline of 14.46%, marking its worst calendar-year performance since 2008 and its first annual loss since 2013.
+- [HDFC Bank Operations Head Gourab Roy Retires; N. Srinivasan to Take Over From January 1](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696c60eb492bb515a8b1365517c8&url=https%3a%2f%2fwww.psuconnect.in%2fbank-news%2fhdfc-bank-gourab-roy-retires-n-srinivasan-takes-over%2f70265&c=15792190575516077230&mkt=en-us)  
+  <sub>PSU Connect, 9h ago</sub>  
+  HDFC Bank operations head Gourab Roy retires on December 31, 2026, after nearly 31 years. N. Srinivasan succeeds him from January 1, 2027.
+- [HDFC Bank shares rise 1.51% on 2026's last trading day](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696c60eb492bb515a8b1365517c8&url=https%3a%2f%2fwww.newsbytesapp.com%2fnews%2fbusiness%2fhdfc-bank-shares-rise-151-on-2026s-last-trading-day%2ftldr&c=12653259400780316951&mkt=en-us)  
+  <sub>NewsBytes, 9h ago</sub>  
+  HDFC Bank shares rose 1.51% to ₹844.40 on Thursday, recovering from a previous 2.23% fall, despite being down 14.81% in 2026 overall.
+- [HDFC Bank shares advance 1.94% on the final trading session of the year](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696c60eb492bb515a8b1365517c8&url=https%3a%2f%2fnews.jkn.co.kr%2feditions%2fenglish%2fpost%2f1217014&c=7403795254249510761&mkt=en-us)  
+  <sub>JKN News, 15h ago</sub>  
+  HDFC Bank shares closed at Rs 847.90 on the National Stock Exchange, marking a 1.94% increase on the final trading session of the year.
+- [HDFC Bank shares set for their worst calendar year since 2008 and there is a first to it as well](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696c60eb492bb515a8b1365517c8&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fhdfc-bank-share-price-worst-annual-performance-since-2008-12-year-winning-streak-ends-md-ceo-anup-bagchi-20063439.htm&c=11137137023006845549&mkt=en-us)  
+  <sub>CNBCTV18, 13h ago</sub>  
+  HDFC Bank shares face a 15% decline in 2026, ending a 12-year winning streak amid leadership changes. Analysts though, remain positive on the stock.
+- [HDFC Bank shares gain on year’s last day](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696c60eb492bb515a8b1365517c8&url=https%3a%2f%2fwww.thehindubusinessline.com%2fmarkets%2fstock-markets%2fhdfc-bank-shares-gain-on-years-last-day%2farticle71875798.ece&c=13154291077574504496&mkt=en-us)  
   <sub>The Hindu BusinessLine, 21h ago</sub>  
-  HDFC Bank stock slides near 2% as court case and target raise shuffle trading, with mixed weekly and yearly performance indicators.
-- [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank | Here's why](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f2adb34a4aaa99c0c66ecac28b&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fbanking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why%2far-AA2kBcHe&c=9028224388970347102&mkt=en-us)  
-  <sub>Mint on MSN, 12h ago</sub>  
-  Nuvama says global investors are showing renewed interest in Indian financial stocks, favouring large private banks over NBFCs. It cites stronger growth, margins, asset quality and valuations.
+  HDFC Bank shares rose 1.51 per cent to ₹844.40 at 1.03 pm on Thursday on the National Stock Exchange (NSE), up ₹12.60 from the previous close of ₹831.80. The stock opened at ₹836.50 and traded between ...
 
 </details>
 
@@ -622,13 +634,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 27.37 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 28.34 (-3.4%), 50d 26.32 (+4.0%), 200d 24.84 (+10.2%); 50d above 200d
-Momentum: RSI(14) 45.1 | MACD 0.338 vs signal 0.603 (histogram -0.264)
-Returns: 1d -2.0% | 5d -3.2% | 1m -4.8% | 3m +22.5%
-52-week range: 21.36 - 36.54 (now 39.6% of the way up)
-Volatility: ATR(14) 0.55 (2.0% of price) | annualised 20d 20.9%
-Volume: 0.04x the 20-day average
+Last close 27.46 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 28.28 (-2.9%), 50d 26.40 (+4.0%), 200d 24.83 (+10.6%); 50d above 200d
+Momentum: RSI(14) 46.7 | MACD 0.255 vs signal 0.532 (histogram -0.276)
+Returns: 1d +0.7% | 5d -2.7% | 1m -2.8% | 3m +19.7%
+52-week range: 21.36 - 36.54 (now 40.2% of the way up)
+Volatility: ATR(14) 0.53 (1.9% of price) | annualised 20d 21.3%
+Volume: 0.02x the 20-day average
 ```
 
 </details>
@@ -636,8 +648,8 @@ Volume: 0.04x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Financial Services / Banks - Regional | market cap 140.83B
-Valuation: trailing P/E 17.66 | forward P/E 18.91 | P/B 10.90 | PEG n/a
+Sector: Financial Services / Banks - Regional | market cap 141.29B
+Valuation: trailing P/E 17.72 | forward P/E 18.97 | P/B 10.93 | PEG n/a
 Profitability: profit margin 26.5% | operating margin 36.6% | ROE 11.0%
 Growth (YoY): revenue +80.8% | earnings +21.3%
 Balance sheet: debt/equity n/a | free cash flow n/a
@@ -685,7 +697,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 1.75 on a 1=strong buy to 5=strong sell scale, 4 analysts)
 Ratings: 1 strong buy, 2 buy, 1 hold, 0 sell, 0 strong sell
-Price target: mean 31.80 (+16.2% vs last close), range 26.20 - 36.00
+Price target: mean 31.80 (+15.8% vs last close), range 26.20 - 36.00
 Recent rating changes:
   - 2024-07-22 JP Morgan: down, Overweight -> Neutral
   - 2019-09-09 Bernstein: down, Outperform -> Market Perform
@@ -733,7 +745,12 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-_No news found for this one today._
+- [jpmorgan chase & co. - JPM](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696962e5464e9828c7c18647861b&url=https%3a%2f%2fwww.foxbusiness.com%2fquote%3fstockTicker%3dJPM%26x%3d3&c=8650974175478412617&mkt=en-us)  
+  <sub>Fox Business Network, 31h ago</sub>  
+  Chase systems were coming back online Monday after an hourslong nationwide outage left customers reporting trouble withdrawing funds, accessing accounts and completing transactions. Chase, Bank of ...
+- [STAT@JPM: The Future of Health Care](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696962e5464e9828c7c18647861b&url=https%3a%2f%2fwww.statnews.com%2fevent%2fjpm-health-conference-2027-live-event%2f&c=9317423828481681601&mkt=en-us)  
+  <sub>STAT, 26h ago</sub>  
+  For one week in January, the biotech world convenes in San Francisco to try to take stock of the year ahead. Come here for an evening that will crystallize your thinking about what’s to come. Topics ...
 
 </details>
 
@@ -746,12 +763,12 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 310.92 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 307.90 (+1.0%), 50d 322.97 (-3.7%), 200d 326.50 (-4.8%); 50d below 200d
-Momentum: RSI(14) 48.0 | MACD -3.602 vs signal -5.686 (histogram 2.084)
-Returns: 1d -0.1% | 5d +1.1% | 1m -3.5% | 3m -6.0%
-52-week range: 282.84 - 365.18 (now 34.1% of the way up)
-Volatility: ATR(14) 5.40 (1.7% of price) | annualised 20d 21.7%
+Last close 306.31 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 306.83 (-0.2%), 50d 322.33 (-5.0%), 200d 326.58 (-6.2%); 50d below 200d
+Momentum: RSI(14) 42.9 | MACD -3.676 vs signal -5.318 (histogram 1.642)
+Returns: 1d -0.6% | 5d -0.9% | 1m -5.5% | 3m -8.1%
+52-week range: 282.84 - 365.18 (now 28.5% of the way up)
+Volatility: ATR(14) 5.32 (1.7% of price) | annualised 20d 21.8%
 Volume: 0.02x the 20-day average
 ```
 
@@ -760,8 +777,8 @@ Volume: 0.02x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Financial Services / Banks - Diversified | market cap 825.68B
-Valuation: trailing P/E 13.04 | forward P/E 12.14 | P/B 2.35 | PEG n/a
+Sector: Financial Services / Banks - Diversified | market cap 813.45B
+Valuation: trailing P/E 12.85 | forward P/E 11.96 | P/B 2.32 | PEG n/a
 Profitability: profit margin 34.6% | operating margin 44.8% | ROE 18.0%
 Growth (YoY): revenue +10.2% | earnings +9.9%
 Balance sheet: debt/equity n/a | free cash flow n/a
@@ -809,7 +826,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 2.00 on a 1=strong buy to 5=strong sell scale, 24 analysts)
 Ratings: 5 strong buy, 11 buy, 11 hold, 0 sell, 0 strong sell
-Price target: mean 369.96 (+19.0% vs last close), range 312.00 - 425.00
+Price target: mean 369.96 (+20.8% vs last close), range 312.00 - 425.00
 Recent rating changes:
   - 2026-11-02 UBS: main, Buy -> Buy
   - 2026-10-15 Citigroup: main, Neutral -> Neutral
@@ -855,21 +872,30 @@ _Not available today._
 
 </details>
 
-**Data that was missing** (counted as 0.00, never guessed):
-- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 10 headline(s), none naming JPM)
-
 ### Eli Lilly (LLY) · Company — no answer, no confidence given
 
 **This one did not finish:** https://api.deepinfra.com/v1/openai/chat/completions returned HTTP 402: {"error":{"message":"You need positive balance to do inference. Please add balance manually or setup top-up","type":"invalid_request_error","param":null,"code":null}} (gave up after 1 attempt(s))
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Own Eli Lilly? Its Supply Quiet Is Good News](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f3e4e54c0fba0e6f912c9127ab&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fown-eli-lilly-supply-quiet-121539800.html&c=14064381076008584927&mkt=en-us)  
-  <sub>Yahoo Finance, 10h ago</sub>  
-  At Tuesday's close, Eli Lilly stock cost about 44 times the company's earnings over the past year, roughly twice the S&P 500's 22 times. At that price, you want to know what management thinks you are ...
-- [What Are Eli Lilly Stock Holders Overlooking?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f3e4e54c0fba0e6f912c9127ab&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2feli-lilly-stock-holders-overlooking-202740300.html&c=762484720364459327&mkt=en-us)  
-  <sub>Yahoo Finance, 26h ago</sub>  
-  The number that should worry an Eli Lilly holder is the price Lilly gets for its drugs in the US. Once a one-time adjustment to its rebate estimates is left out, those prices fell 10% in the quarter ...
+- [4 stocks to watch on Thursday: GOOG, LLY, MU, and HOOD](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696d005d45a0b61ca6ddebd25b27&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2f4-stocks-to-watch-on-thursday-goog-lly-mu-and-hood%2far-AA2kGSbO&c=5113089555612568116&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 9h ago</sub>  
+  Stock index futures were lower on Thursday as Wall Street looked to close out the final trading session of 2026. Here are four stocks to watch on the day: Google (GOOG) shares fell 0.90% in premarket ...
+- [Could Viking Therapeutics be the next Eli Lilly? Here's what has to go right in 2027.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696d005d45a0b61ca6ddebd25b27&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fcould-viking-therapeutics-be-the-next-eli-lilly-here-s-what-has-to-go-right-in-2027%2far-AA2kFIDh&c=15099780262484950566&mkt=en-us)  
+  <sub>The Motley Fool on MSN, 12h ago</sub>  
+  The biotech might struggle to become self-sustaining, which makes it hard to see how it'd become a pharma juggernaut.
+- [Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696d005d45a0b61ca6ddebd25b27&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2famgen-vs-eli-lilly-pharmaceutical-230502886.html&c=11937990564030590626&mkt=en-us)  
+  <sub>Yahoo Finance, 24h ago</sub>  
+  Amgen's Tavneos has been pulled from shelves in Japan and Europe, while Mounjaro and Zepbound made up about 56% of Eli Lilly's revenue.
+- [Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696d005d45a0b61ca6ddebd25b27&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fmerck-lilly-teva-united-therapeutics-171000886.html&c=2315992523141823502&mkt=en-us)  
+  <sub>Yahoo Finance, 30h ago</sub>  
+  Teva Pharmaceutical Industries (NASDAQ:TEVA) and United Therapeutics Corporation (NASDAQ:UTHR) are Bank of America's top picks among US biopharmaceutical companies for 2027, as the bank remains ...
+- [Loftus Peak Global Disruption Active ETF Discloses 30 November 2026 Portfolio with Eli Lilly at 9.04%](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696d005d45a0b61ca6ddebd25b27&url=https%3a%2f%2fkalkine.com.au%2fnews%2fannouncements%2floftus-peak-global-disruption-active-etf-discloses-30-november-2026-portfolio-with-eli-lilly-at-904&c=3886539439694636665&mkt=en-us)  
+  <sub>kalkine, 9h ago</sub>  
+  Loftus Peak Global Disruption Active ETF (ASX:LPG) has released its monthly portfolio disclosure for the period ending 30 November 2026, revealing a 28-holding portfolio led by Eli Lilly & Company at ...
+- [Loftus Peak Global Disruption Hedged Active ETF Discloses November 2026 Portfolio with Eli Lilly at 9.05%](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696d005d45a0b61ca6ddebd25b27&url=https%3a%2f%2fkalkine.com.au%2fnews%2fannouncements%2floftus-peak-global-disruption-hedged-active-etf-discloses-november-2026-portfolio-with-eli-lilly-at-905&c=10048905351015225507&mkt=en-us)  
+  <sub>kalkine, 9h ago</sub>  
+  Loftus Peak Global Disruption Hedged Active ETF (ASX:LPH) has released its monthly portfolio disclosure for the period ending 30 November 2026, revealing a 29-holding portfolio led by Eli Lilly & ...
 
 </details>
 
@@ -882,12 +908,12 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 1,359.51 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 1,364.20 (-0.3%), 50d 1,368.50 (-0.7%), 200d 1,163.57 (+16.8%); 50d above 200d
-Momentum: RSI(14) 51.0 | MACD -7.540 vs signal -6.443 (histogram -1.097)
-Returns: 1d +0.7% | 5d +2.9% | 1m -2.5% | 3m +17.5%
-52-week range: 851.21 - 1,443.50 (now 85.8% of the way up)
-Volatility: ATR(14) 28.78 (2.1% of price) | annualised 20d 20.0%
+Last close 1,340.50 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 1,359.69 (-1.4%), 50d 1,369.23 (-2.1%), 200d 1,165.52 (+15.0%); 50d above 200d
+Momentum: RSI(14) 45.9 | MACD -8.879 vs signal -7.188 (histogram -1.690)
+Returns: 1d +0.1% | 5d +0.8% | 1m -2.6% | 3m +16.6%
+52-week range: 851.21 - 1,443.50 (now 82.6% of the way up)
+Volatility: ATR(14) 28.01 (2.1% of price) | annualised 20d 17.6%
 Volume: 0.03x the 20-day average
 ```
 
@@ -896,8 +922,8 @@ Volume: 0.03x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Healthcare / Drug Manufacturers - General | market cap 1.21T
-Valuation: trailing P/E 44.11 | forward P/E 26.71 | P/B 30.08 | PEG n/a
+Sector: Healthcare / Drug Manufacturers - General | market cap 1.19T
+Valuation: trailing P/E 43.51 | forward P/E 26.34 | P/B 29.67 | PEG n/a
 Profitability: profit margin 31.9% | operating margin 51.3% | ROE 86.0%
 Growth (YoY): revenue +38.6% | earnings +16.3%
 Balance sheet: debt/equity 122.9% | free cash flow 9.34B
@@ -945,7 +971,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 1.62 on a 1=strong buy to 5=strong sell scale, 30 analysts)
 Ratings: 5 strong buy, 21 buy, 4 hold, 1 sell, 1 strong sell
-Price target: mean 1,531.43 (+12.6% vs last close), range 960.00 - 1,795.00
+Price target: mean 1,531.43 (+14.2% vs last close), range 960.00 - 1,795.00
 Recent rating changes:
   - 2026-11-09 Jefferies: main, Buy -> Buy
   - 2026-11-02 Cantor Fitzgerald: main, Overweight -> Overweight
@@ -999,15 +1025,12 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [MercadoLibre Stock Is 42% Off Its High, and an Insider Is Buying](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517fc696e405cbd1302fce0af649a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fmercadolibre-stock-42-off-high-161233680.html&c=14503298072117917722&mkt=en-us)  
-  <sub>Yahoo Finance, 30h ago</sub>  
-  A director put $5 million of his own money into MercadoLibre, then watched it sink underwater within days. Brazil's new tax law, a thinning margin, and a swelling loan book now decide whether his bet ...
-- [MercadoLibre Is Down 36% From Its January High. What Will It Take to Get Back to $2,300?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517fc696e405cbd1302fce0af649a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fmercadolibre-down-36-january-high-132048476.html&c=13494064726364091271&mkt=en-us)  
-  <sub>Yahoo Finance, 9h ago</sub>  
-  Key TakeawaysMercadoLibre is down 36% from its January high. It missed on profit twice, Brazil’s election also swung Nu Holdings, and Brazil passed a new 5% digital tax.
-- [MercadoLibre收跌1.45%，成交额4.29亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517fc696e405cbd1302fce0af649a&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9427700.shtml&c=7039758246074348830&mkt=en-us)  
-  <sub>新浪财经, 23h ago</sub>  
-  12月30日，MercadoLibre（MELI）收跌1.45%，报1493.68美元，成交额4.29亿美元，市值757.25亿美元。 公司最新财报显示，季度营收107.5亿美元，同比增长45.09%；净利润4.48亿美元，同比增长6.41%。 公司简介 该公司的电子商务产品通过互联网平台实现零售和批发，旨在为用户提供一系列服务以促进商业交易。该公司的地理覆盖范围包括拉丁美洲的约18个国家。该公司 ...
+- [Here's Why MercadoLibre (MELI) Fell More Than Broader Market](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669744eaa47d9a03449de47f84768&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fhere-s-why-mercadolibre-meli-fell-more-than-broader-market%2far-AA2kE1ty&c=14481662465889548569&mkt=en-us)  
+  <sub>Zacks Investment Research on MSN, 25h ago</sub>  
+  MercadoLibre (MELI) closed at $1,465.02 in the latest trading session, marking a -1.92% move from the prior day. The stock trailed the S&P 500, which registered a daily loss of 0.84%. Elsewhere, the ...
+- [MercadoLibre stock: Argentina court upholds Mercado Pago fine](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669744eaa47d9a03449de47f84768&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fcorporate-news%2fmercadolibre-stock-argentina-court-upholds-mercado-pago-fine%2f70711975&c=13396511503654795112&mkt=en-us)  
+  <sub>Ad Hoc News, 30h ago</sub>  
+  MercadoLibre faces a confirmed consumer-protection fine in Argentina after a provincial court rejected the company’s appeal in a Mercado Pago fraud case on December 30, 2026. Diario Río Negro reported ...
 
 </details>
 
@@ -1020,12 +1043,12 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 1,481.74 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 1,472.99 (+0.6%), 50d 1,535.16 (-3.5%), 200d 1,717.24 (-13.7%); 50d below 200d
-Momentum: RSI(14) 47.9 | MACD -6.661 vs signal -17.829 (histogram 11.168)
-Returns: 1d -0.8% | 5d -1.8% | 1m -3.9% | 3m -14.3%
-52-week range: 1,355.00 - 2,295.00 (now 13.5% of the way up)
-Volatility: ATR(14) 43.28 (2.9% of price) | annualised 20d 26.1%
+Last close 1,459.73 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 1,468.93 (-0.6%), 50d 1,526.43 (-4.4%), 200d 1,715.82 (-14.9%); 50d below 200d
+Momentum: RSI(14) 44.8 | MACD -9.332 vs signal -16.343 (histogram 7.011)
+Returns: 1d -0.4% | 5d -3.8% | 1m -5.9% | 3m -13.4%
+52-week range: 1,355.00 - 2,295.00 (now 11.1% of the way up)
+Volatility: ATR(14) 42.57 (2.9% of price) | annualised 20d 26.2%
 Volume: 0.04x the 20-day average
 ```
 
@@ -1034,8 +1057,8 @@ Volume: 0.04x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Consumer Cyclical / Internet Retail | market cap 75.12B
-Valuation: trailing P/E 39.10 | forward P/E 28.15 | P/B 9.16 | PEG n/a
+Sector: Consumer Cyclical / Internet Retail | market cap 74.00B
+Valuation: trailing P/E 38.52 | forward P/E 27.74 | P/B 9.02 | PEG n/a
 Profitability: profit margin 4.9% | operating margin 7.4% | ROE 26.2%
 Growth (YoY): revenue +45.1% | earnings +6.3%
 Balance sheet: debt/equity 197.4% | free cash flow -2.57B
@@ -1083,7 +1106,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 1.52 on a 1=strong buy to 5=strong sell scale, 26 analysts)
 Ratings: 5 strong buy, 16 buy, 4 hold, 0 sell, 0 strong sell
-Price target: mean 2,120.07 (+43.1% vs last close), range 1,600.00 - 2,700.00
+Price target: mean 2,120.07 (+45.2% vs last close), range 1,600.00 - 2,700.00
 Recent rating changes:
   - 2026-11-11 UBS: main, Neutral -> Neutral
   - 2026-11-09 JP Morgan: main, Neutral -> Neutral
@@ -1133,27 +1156,30 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Why Microsoft Stock Could Be the Top Dow Name to Bet on for a Bounce in 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e6979a4a4ab2a4271bd5b62b1c&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwhy-microsoft-stock-could-top-165004382.html&c=16499453253173949682&mkt=en-us)  
-  <sub>Yahoo Finance, 30h ago</sub>  
-  Microsoft (MSFT) closed at $466.63 on Dec. 24, up about 10% from its Dec. 15 low near $422, after one of its weakest weekly stretches in years. The stock has been up only two of the past 10 weeks. The ...
-- [Microsoft Stock Is Approaching a Potential Turning Point. Here’s What Comes Next.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e6979a4a4ab2a4271bd5b62b1c&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f29%2fmicrosoft-stock-is-approaching-a-potential-turning-point-heres-what-comes-next%2f&c=14573867244577878606&mkt=en-us)  
-  <sub>24/7 Wall St., 30h ago</sub>  
-  Azure just crossed $100 billion and Copilot has 30 million paid seats, yet Microsoft shares are slightly negative for the year. Wall Street sees a big rebound ahead, but a rich valuation and a $170 ...
-- [Should You Buy Microsoft Stock Before Jan. 27?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e6979a4a4ab2a4271bd5b62b1c&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f30%2fshould-you-buy-microsoft-stock-before-jan-27%2f&c=3069555054560129761&mkt=en-us)  
-  <sub>The Motley Fool, 11h ago</sub>  
-  The market's responses to the tech giant's last few quarterly reports offer a pretty good indicator of how it will respond to the next one.
-- [Microsoft's Valuation Has Compressed For Good Reason](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e6979a4a4ab2a4271bd5b62b1c&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981073-microsofts-valuation-has-compressed-for-good-reason&c=650961657954764124&mkt=en-us)  
-  <sub>Seeking Alpha, 9h ago</sub>  
-  Microsoft's near-50% Azure growth is set against free cash flow falling from $60B to under $27B after finance leases and stock-based compensation.
-- [Microsoft: Still A Quality Growth Stock](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e6979a4a4ab2a4271bd5b62b1c&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981013-microsoft-still-a-quality-growth-stock&c=13271316105205855770&mkt=en-us)  
-  <sub>Seeking Alpha, 14h ago</sub>  
-  Q1 revenue rose 19% and Copilot credit customers grew over 75% sequentially, while AI efficiencies could expand margins.
-- [Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e6979a4a4ab2a4271bd5b62b1c&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2fai%2farticles%2fmicrosofts-own-leaders-worried-ai-042838272.html&c=5308501770421715423&mkt=en-us)  
-  <sub>Yahoo Finance, 18h ago</sub>  
-  Neither leader is turning against AI. For Microsoft shareholders, the bigger risk may be whether growth keeps pace with that spending. Mustafa Suleyman, who runs Microsoft AI, published 15 predictions ...
-- [Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e6979a4a4ab2a4271bd5b62b1c&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f29%2fmicrosoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends%2f&c=12242550172500488207&mkt=en-us)  
-  <sub>24/7 Wall St., 28h ago</sub>  
-  Microsoft rebuilt itself around the cloud and AI, and long-term holders cashed in. Yet the past year has punished new buyers while a $170 billion spending plan raises a nagging question about who ...
+- [Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366965f2864026903cf10ed8143302&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f30%2fmicrosoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up%2f&c=8658743664306103057&mkt=en-us)  
+  <sub>The Motley Fool, 24h ago</sub>  
+  We're currently in Microsoft's fiscal year 2027, which began on July 1, 2026, and ends on June 30, 2027. For this fiscal year, Wall Street analysts expect revenue growth of 19% and 21% in FY 2028.
+- [Dan Ives Sees Up to 51% Upside in Microsoft From Here](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366965f2864026903cf10ed8143302&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fdan-ives-sees-51-upside-135227975.html&c=5714060620384065156&mkt=en-us)  
+  <sub>Yahoo Finance, 9h ago</sub>  
+  Microsoft is the only one of Dan Ives's five favorite tech stocks sitting in the red this year, and he says investors are missing what most Azure customers haven't even started. Does the math behind ...
+- [Dan Ives says MSFT could be a $700 stock despite a rough 2026 — calls it 'probably the most underestimated' large cap](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366965f2864026903cf10ed8143302&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fdan-ives-says-msft-could-be-a-700-stock-despite-a-rough-2026-calls-it-probably-the-most-underestimated-large-cap%2far-AA2kEiWH&c=17657465348584566285&mkt=en-us)  
+  <sub>Stocktwits on MSN, 19h ago</sub>  
+  MSFT is the only one of Ives’ five favorite tech stocks for 2027 trading in the red this year, while CRWD leads with a 132% gain. ・Ives said Microsoft must demonstrate AI monetization following its ...
+- [Why Rates Are The Wrong Guide To Microsoft Stock](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366965f2864026903cf10ed8143302&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwhy-rates-wrong-guide-microsoft-131520565.html&c=8785246953939161473&mkt=en-us)  
+  <sub>Yahoo Finance, 9h ago</sub>  
+  If you own Microsoft, rising interest rates probably feel like the thing to watch. The federal funds rate, the Fed's own overnight rate, has climbed from about 3.6% in July to about 4.1%, and the ...
+- [Ives: Microsoft Could Be a $600-$700 Stock in 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366965f2864026903cf10ed8143302&url=https%3a%2f%2fshattered.io%2fives-microsoft-underestimated-large-cap-600-700-stock-azure-dec-31%2f&c=17852163764760303807&mkt=en-us)  
+  <sub>shattered.io, 11h ago</sub>  
+  Dan Ives calls Microsoft the most underestimated large cap, says under 10% of Azure customers finished AI buildouts, and sees $600-$700 as possible.
+- [Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366965f2864026903cf10ed8143302&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2famazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback%2far-AA2kFZk5&c=11142781114400958120&mkt=en-us)  
+  <sub>Yahoo Finance on MSN, 9h ago</sub>  
+  Amazon has had quite the year despite being under the radar.
+- [Microsoft stock forecast: estimate points to $492 by late March](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366965f2864026903cf10ed8143302&url=https%3a%2f%2fwww.techi.com%2fmicrosoft-stock-forecast-estimate-late-march-2027%2f&c=7971667381078205130&mkt=en-us)  
+  <sub>TECHI, 25h ago</sub>  
+  TECHi’s estimate puts Microsoft stock near $492 by late March, in a range of $375 to $569. How it was worked out, and the strongest case against it.
+- [December 31 Exit Deadline: What IBM, Microsoft Employees Get As Severance](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366965f2864026903cf10ed8143302&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fdecember-31-exit-deadline-what-ibm-microsoft-employees-get-as-severance%2far-AA2kEHNM&c=17102242986387685046&mkt=en-us)  
+  <sub>NDTV on MSN, 18h ago</sub>  
+  While Microsoft has offered eligible employees a voluntary exit package, IBM employees who refuse to relocate will receive three months of severance.
 
 </details>
 
@@ -1166,13 +1192,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 462.02 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 453.24 (+1.9%), 50d 491.37 (-6.0%), 200d 451.42 (+2.3%); 50d above 200d
-Momentum: RSI(14) 47.6 | MACD -7.691 vs signal -12.375 (histogram 4.685)
-Returns: 1d +0.0% | 5d +0.7% | 1m -5.2% | 3m -9.9%
-52-week range: 352.83 - 555.80 (now 53.8% of the way up)
-Volatility: ATR(14) 11.80 (2.6% of price) | annualised 20d 37.1%
-Volume: 0.03x the 20-day average
+Last close 459.29 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 452.38 (+1.5%), 50d 489.92 (-6.3%), 200d 451.72 (+1.7%); 50d above 200d
+Momentum: RSI(14) 46.2 | MACD -6.999 vs signal -11.298 (histogram 4.299)
+Returns: 1d -0.6% | 5d -0.2% | 1m -3.4% | 3m -10.4%
+52-week range: 352.83 - 555.80 (now 52.4% of the way up)
+Volatility: ATR(14) 11.69 (2.5% of price) | annualised 20d 37.1%
+Volume: 0.02x the 20-day average
 ```
 
 </details>
@@ -1180,8 +1206,8 @@ Volume: 0.03x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Technology / Software - Infrastructure | market cap 3.43T
-Valuation: trailing P/E 24.11 | forward P/E 19.07 | P/B 7.29 | PEG n/a
+Sector: Technology / Software - Infrastructure | market cap 3.41T
+Valuation: trailing P/E 23.97 | forward P/E 18.96 | P/B 7.25 | PEG n/a
 Profitability: profit margin 41.2% | operating margin 47.1% | ROE 34.2%
 Growth (YoY): revenue +18.8% | earnings +32.3%
 Balance sheet: debt/equity 28.5% | free cash flow 2.99B
@@ -1229,7 +1255,7 @@ _Not available today._
 ```text
 Consensus: strong_buy (mean 1.34 on a 1=strong buy to 5=strong sell scale, 54 analysts)
 Ratings: 14 strong buy, 41 buy, 3 hold, 0 sell, 0 strong sell
-Price target: mean 635.32 (+37.5% vs last close), range 440.00 - 870.00
+Price target: mean 635.32 (+38.3% vs last close), range 440.00 - 870.00
 Recent rating changes:
   - 2026-10-29 Bernstein: main, Outperform -> Outperform
   - 2026-10-29 RBC Capital: reit, Outperform -> Outperform
@@ -1283,36 +1309,33 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [‘Everyone Has a Tax Loss,’ Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here’s What It Means for a 65-Year-Old With $200,000 in NVDA](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2feveryone-tax-loss-says-jim-170229310.html&c=2102076999089683893&mkt=en-us)  
+- [Nvidia stock has more downside than upside in 2027: find out more](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2finvezz.com%2fnews%2f2026%2f12%2f31%2fnvidia-stock-has-more-downside-than-upside-in-2027-find-out-more%2f&c=7863123628765430085&mkt=en-us)  
+  <sub>Invezz, 15h ago</sub>  
+  Jay Goldberg warns Nvidia stock could tumble further in 2027. The Seaport Research analyst explained why in a CNBC interview.
+- [Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here’s the Catch for NVDA Stock.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fjensen-huang-wants-nvidia-paid-161946322.html&c=4905383022879557656&mkt=en-us)  
   <sub>Yahoo Finance, 30h ago</sub>  
-  Revenue doubled, guidance keeps climbing, and still NVIDIA holders are staring at red ink while rival chip stocks soar. Two investors with the same 1,417 shares face opposite tax problems before ...
-- [Dan Ives flags 'black cloud' over NVDA stock ahead of CES 2027 — sees more probes into Blackwell's path to China](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fdan-ives-flags-black-cloud-over-nvda-stock-ahead-of-ces-2027-sees-more-probes-into-blackwell-s-path-to-china%2far-AA2kzrwk&c=2390111988845160806&mkt=en-us)  
-  <sub>Asianet Newsable on MSN, 18h ago</sub>  
-  Ives called Megaspeed the “elephant in the room” as Jensen Huang prepares to demonstrate his leadership of Nvidia and the broader tech industry heading into 2027.
-- [What's going on with Nvidia stock on Wednesday?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fwhat-s-going-on-with-nvidia-stock-on-wednesday%2far-AA2kCJ8x&c=8208879068069007155&mkt=en-us)  
-  <sub>Benzinga on MSN, 9h ago</sub>  
-  Nvidia Corp. (NASDAQ:NVDA) stock ticked higher in Wednesday’s premarket session, as risk appetite stayed steady for large technology companies. At the same time, Nasdaq futures are down 0.09% and S&P ...
-- [Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fnvidia-stock-still-down-25-133734587.html&c=12780912219224461749&mkt=en-us)  
-  <sub>Yahoo Finance, 9h ago</sub>  
-  A single unnamed executive says buyers are pulling back at the edge of Nvidia's sales channel, just as the chipmaker has $390 billion in supply promises to honor. Does the weakest Magnificent Seven ...
-- [Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f29%2fnvidia-bull-vs-bear-what-has-to-go-right-or-wrong-for-the-stock-in-2027%2f&c=10676783640288075402&mkt=en-us)  
-  <sub>The Motley Fool, 30h ago</sub>  
-  While Nvidia has recently faced substantial downside volatility, the stock actually has a lot going for it. For starters, that big pullback means the company's valuation multiples have been pushed ...
-- [Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2fstocktwits.com%2fnews-articles%2fmarkets%2fequity%2fed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027%2fcNdypb9Rafv&c=10754148085349046591&mkt=en-us)  
-  <sub>Stocktwits, 17h ago</sub>  
-  Yardeni sees persistent investor pessimism as a contrarian bullish signal and warned that following “perma bears” could leave investors missing market rebounds.
-- [$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f29%2f10000-in-nvidia-stock-vs-10000-in-broadcom-which-could-be-worth-more-by-2030%2f&c=4456755477819338405&mkt=en-us)  
-  <sub>24/7 Wall St., 29h ago</sub>  
-  One AI chip giant is sinking this year while the other keeps climbing, yet a five-year price model sees a surprising gap between them. A CEO exit, export curbs, and a custom chip surge complicate ...
-- [NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2fstocktwits.com%2fnews-articles%2fmarkets%2fequity%2fnvda-be-gev-eose-trump-ai-ambitions-power-snag-america-largest-grid-operator-2027-risks%2fcNdyoEgRaft&c=10486941798668485576&mkt=en-us)  
-  <sub>Stocktwits, 17h ago</sub>  
-  PJM said even 4 gigawatts of new generating capacity in 2026 won’t keep pace with rising electricity demand, challenging Trump’s AI ambitions.
-- [Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980903-nvidia-why-im-finally-leaning-bullish-with-reservations-rating-upgrade&c=12438859987218782056&mkt=en-us)  
-  <sub>Seeking Alpha, 29h ago</sub>  
-  The bull case for Nvidia Corporation: its moat could stay wide for at least 3-5 more years, and AI spending meeting expectations could support today's price.
-- [The Best AI Stock to Buy Right Now With $1,000 (Hint: It's Down More Than 40%)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517e8eac044c982318f0ff1eb458b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-best-ai-stock-to-buy-right-now-with-1000-hint-its-down-more-than-40%2far-AA2kxXLQ&c=2379411332341673432&mkt=en-us)  
-  <sub>The Motley Fool on MSN, 31h ago</sub>  
-  Nvidia's growth will push it to new heights in 2027.
+  Jensen Huang wants NVIDIA (NASDAQ:NVDA) to collect on the same hardware for years. During a Dec. 22 appearance on the No Priors podcast, he described the shift plainly: "Rather than selling the ...
+- [What's going on with Nvidia stock on Thursday?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fwhat-s-going-on-with-nvidia-stock-on-thursday%2far-AA2kGhgU&c=8273482764131060098&mkt=en-us)  
+  <sub>Benzinga on MSN, 10h ago</sub>  
+  Nvidia Corp (NASDAQ:NVDA) stock ticked lower in Thursday’s premarket session as index futures weakened, with Nasdaq futures down 0.26% and S&P 500 futures down 0.25%. Five-year credit default ...
+- [Nvidia: Setting Out My Top Pick For 2027 (Rating Upgrade)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981169-nvidia-setting-out-my-top-pick-for-2027-rating-upgrade&c=264674275896507605&mkt=en-us)  
+  <sub>Seeking Alpha, 25h ago</sub>  
+  The bull case for Nvidia: forecast EPS growth exceeds 100% in fiscal 2027 and 70% in 2028; shares trade around 8x fiscal 2028 earnings.
+- [Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fnvidia-stock-down-25-vanguards-062301550.html&c=4172522395498928898&mkt=en-us)  
+  <sub>Yahoo Finance, 16h ago</sub>  
+  Two relatively small holdings in the fund have likely offset the decline in the AI chipmaker's stock this year.
+- [Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f30%2fprediction-here-s-what-a-12-000-investment-in-nvidia-stock-could-be-worth-by-the-end-of-2027%2f&c=17848143698966958321&mkt=en-us)  
+  <sub>The Motley Fool, 25h ago</sub>  
+  Wall Street expects Nvidia to earn $9.65 per share on an adjusted basis in its fiscal 2027, which ends in January. For its next fiscal year (which ends in January 2028), analysts expect the chipmaker ...
+- [Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the day](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day%2far-AA2kGksu&c=1869615905136284002&mkt=en-us)  
+  <sub>Yahoo Finance on MSN, 12h ago</sub>  
+  Nvidia got knocked off the top of the stock market in 2026. Here's what happened to other top stocks that took similar dives in previous years.
+- [Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnvidia-vs-spacex-my-prediction-is-that-a-10-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027%2far-AA2kDMfj&c=6943192555343368215&mkt=en-us)  
+  <sub>The Motley Fool on MSN, 26h ago</sub>  
+  Nvidia and SpaceX both have solid upside potential in 2027, but one stock stands out.
+- [Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669664fe340c49bd967d76521ad3b&url=https%3a%2f%2fwww.tipranks.com%2fnews%2fcan-the-sp-500-spx-hit-8800-in-2027-heres-why-evercore-sees-growth-stocks-and-nvda-leading&c=11489815007468555315&mkt=en-us)  
+  <sub>TipRanks, 14h ago</sub>  
+  U.S. equities could gain momentum in 2027, led by a shift toward growth stocks, according to an Evercore note. The analyst sees potential upside of 18% for the ...
 
 </details>
 
@@ -1325,13 +1348,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 137.18 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 135.55 (+1.2%), 50d 162.62 (-15.6%), 200d 197.43 (-30.5%); 50d below 200d
-Momentum: RSI(14) 44.1 | MACD -5.672 vs signal -8.660 (histogram 2.989)
-Returns: 1d -2.1% | 5d +1.7% | 1m -10.1% | 3m -39.9%
-52-week range: 119.22 - 239.24 (now 15.0% of the way up)
-Volatility: ATR(14) 7.67 (5.6% of price) | annualised 20d 69.1%
-Volume: 0.07x the 20-day average
+Last close 135.70 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 134.72 (+0.7%), 50d 161.00 (-15.7%), 200d 197.20 (-31.2%); 50d below 200d
+Momentum: RSI(14) 43.1 | MACD -5.471 vs signal -8.029 (histogram 2.558)
+Returns: 1d -0.7% | 5d -3.6% | 1m -13.4% | 3m -41.2%
+52-week range: 119.22 - 239.24 (now 13.7% of the way up)
+Volatility: ATR(14) 7.34 (5.4% of price) | annualised 20d 68.6%
+Volume: 0.05x the 20-day average
 ```
 
 </details>
@@ -1339,8 +1362,8 @@ Volume: 0.07x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Technology / Semiconductors | market cap 3.29T
-Valuation: trailing P/E 14.73 | forward P/E 8.24 | P/B 12.37 | PEG n/a
+Sector: Technology / Semiconductors | market cap 3.26T
+Valuation: trailing P/E 14.58 | forward P/E 8.15 | P/B 12.24 | PEG n/a
 Profitability: profit margin 62.5% | operating margin 66.1% | ROE 117.4%
 Growth (YoY): revenue +103.2% | earnings +107.7%
 Balance sheet: debt/equity 14.5% | free cash flow 77.34B
@@ -1388,7 +1411,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 1.66 on a 1=strong buy to 5=strong sell scale, 59 analysts)
 Ratings: 11 strong buy, 40 buy, 12 hold, 2 sell, 0 strong sell
-Price target: mean 231.90 (+69.1% vs last close), range 135.00 - 360.00
+Price target: mean 231.90 (+70.9% vs last close), range 135.00 - 360.00
 Recent rating changes:
   - 2026-11-12 Melius Research: down, Buy -> Hold
   - 2026-11-12 DA Davidson: main, Buy -> Buy
@@ -1442,15 +1465,18 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Pricing pressure at Novo Nordisk, flagpole formation at Singulus and Lahontan Gold poised for a rebound?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f44def4df4b5fa965a1124c677&url=https%3a%2f%2fwww.msn.com%2fen-ca%2fnews%2fother%2fpricing-pressure-at-novo-nordisk-flagpole-formation-at-singulus-and-lahontan-gold-poised-for-a-rebound%2far-AA2kAaLu&c=18160095136962292796&mkt=en-us)  
-  <sub>Stockhouse on MSN, 18h ago</sub>  
-  The Market Leader Is Forced to Cut Prices Even a pharmaceutical giant is not spared headwinds when rivals such as Eli Lilly set the pace. US list prices for Wegovy will fall by around 50% to USD 675 ...
-- [Biotech rally 2027: Who will make history? Bayer, BioNxt, Eli Lilly, Evotec and Novo Nordisk in the spotlight](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f44def4df4b5fa965a1124c677&url=https%3a%2f%2fwww.msn.com%2fen-ca%2fmoney%2fgeneral%2fbiotech-rally-2027-who-will-make-history-bayer-bionxt-eli-lilly-evotec-and-novo-nordisk-in-the-spotlight%2far-AA2kA6pc&c=17743371298872833071&mkt=en-us)  
-  <sub>Stockhouse on MSN, 18h ago</sub>  
-  Bayer: Moving Beyond the Glyphosate Shock, Shifting into Pharma Growth Gear Bayer shares end the 2026 stock market year as one of the DAX winners. With prices above EUR 55, the Leverkusen fan base is ...
-- [Novo Nordisk stock consolidates as buyers show support near key levels](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f44def4df4b5fa965a1124c677&url=https%3a%2f%2ftradersunion.com%2fnews%2fstocks%2fshow%2f4897529-novo-nordisk-slides-0-91percent-to%2f&c=5015060344208287315&mkt=en-us)  
+- [Why Novo Nordisk (NVO) Dipped More Than Broader Market Today](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696eeae842b59b819c92b296e12b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwhy-novo-nordisk-nvo-dipped-214504375.html&c=9563336558255024460&mkt=en-us)  
+  <sub>Yahoo Finance, 25h ago</sub>  
+  In the latest trading session, Novo Nordisk (NVO) closed at $39.86, marking a -1.13% move from the previous day.
+- [Forget Novo Nordisk. This weight loss stock is the smarter buy heading into 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696eeae842b59b819c92b296e12b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fhealth%2fweightloss%2fforget-novo-nordisk-this-weight-loss-stock-is-the-smarter-buy-heading-into-2027%2far-AA2kDeBb&c=9654635761488624239&mkt=en-us)  
+  <sub>The Motley Fool on MSN, 27h ago</sub>  
+  This company is one of the smaller players in the weight loss industry and carries risk, but on balance, the risk/reward profile is attractive.
+- [Novo Nordisk stock breaking news! (NVO stock analysis!)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696eeae842b59b819c92b296e12b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnovo-nordisk-stock-breaking-news-nvo-stock-analysis%2fvi-AA2kEvOE&c=4356301530123037559&mkt=en-us)  
+  <sub>YouTube on MSN, 17h ago</sub>  
+  🚀 Tickerdata New Years Sale! (Code "2026"): 💰 Get $30 off and a 7 day free trial to Seeking Alpha: 🔥 Join my newsletter! In this video, we analyze the breaking news surrounding Novo Nordisk stock.
+- [Will Novo Nordisk stock break above resistance as buyer support continues?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696eeae842b59b819c92b296e12b&url=https%3a%2f%2ftradersunion.com%2fnews%2fstocks%2fshow%2f4910069-novo-nordisk-up-0-37percent-at%2f&c=13362865025739504113&mkt=en-us)  
   <sub>tradersunion, 32h ago</sub>  
-  Novo Nordisk stock trades at $40.18 today, down 0.91%. NVO remains above key short-term moving averages but below long-term resistance.
+  Novo Nordisk A/S (NVO) stock is trading at $40.45 today, registering a modest gain and closing near the top of its daily range. The stock sits above its key short- and medium-term moving averages but ...
 
 </details>
 
@@ -1463,13 +1489,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 40.42 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 40.16 (+0.6%), 50d 40.12 (+0.7%), 200d 42.60 (-5.1%); 50d below 200d
-Momentum: RSI(14) 52.7 | MACD -0.118 vs signal -0.185 (histogram 0.067)
-Returns: 1d +0.3% | 5d +4.3% | 1m -1.8% | 3m +6.6%
-52-week range: 35.29 - 63.98 (now 17.9% of the way up)
-Volatility: ATR(14) 0.88 (2.2% of price) | annualised 20d 26.8%
-Volume: 0.05x the 20-day average
+Last close 39.54 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 40.05 (-1.3%), 50d 40.11 (-1.4%), 200d 42.61 (-7.2%); 50d below 200d
+Momentum: RSI(14) 47.2 | MACD -0.175 vs signal -0.190 (histogram 0.015)
+Returns: 1d -0.7% | 5d +0.7% | 1m -3.0% | 3m +5.7%
+52-week range: 35.29 - 63.98 (now 14.8% of the way up)
+Volatility: ATR(14) 0.87 (2.2% of price) | annualised 20d 26.9%
+Volume: 0.03x the 20-day average
 ```
 
 </details>
@@ -1477,8 +1503,8 @@ Volume: 0.05x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Healthcare / Drug Manufacturers - General | market cap 177.91B
-Valuation: trailing P/E 10.23 | forward P/E 11.51 | P/B 5.45 | PEG n/a
+Sector: Healthcare / Drug Manufacturers - General | market cap 174.03B
+Valuation: trailing P/E 10.01 | forward P/E 11.26 | P/B 5.33 | PEG n/a
 Profitability: profit margin 33.9% | operating margin 50.8% | ROE 58.4%
 Growth (YoY): revenue +5.6% | earnings -15.8%
 Balance sheet: debt/equity 61.7% | free cash flow 32.75B
@@ -1526,7 +1552,7 @@ _Not available today._
 ```text
 Consensus: hold (mean 2.86 on a 1=strong buy to 5=strong sell scale, 13 analysts)
 Ratings: 1 strong buy, 2 buy, 9 hold, 1 sell, 1 strong sell
-Price target: mean 44.71 (+10.6% vs last close), range 38.11 - 61.93
+Price target: mean 44.50 (+12.5% vs last close), range 37.93 - 61.64
 Recent rating changes:
   - 2026-10-12 BMO Capital: main, Market Perform -> Market Perform
   - 2026-09-11 Morgan Stanley: down, Equal-Weight -> Underweight
@@ -1574,9 +1600,9 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Nike vs. Procter & Gamble: Should Investors Bet on a Turnaround or Play It Safe in 2027?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517fd7543491aaeaf05aa3286e645&url=https%3a%2f%2fwww.fool.com%2fcoverage%2fbetter-buy%2f2026%2f12%2f30%2fnike-vs-procter-and-gamble-should-investors-bet-on-a-turnaround-or-play-it-safe-in-2027%2f&c=17460065322484389654&mkt=en-us)  
-  <sub>The Motley Fool, 13h ago</sub>  
-  One company is fighting to restore its former strength, while the other offers dependable profits and cash flow, creating two very different opportunities for investors in 2027.
+- [Procter & Gamble Is the Top Consumer Stock in Vanguard's High Dividend Yield ETF. Is It a Buy for 2027?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366975112747ef905f779a1c9a2491&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fprocter-gamble-is-the-top-consumer-stock-in-vanguards-high-dividend-yield-etf-is-it-a-buy-for-2027%2far-AA2kFstH&c=16166868665439374609&mkt=en-us)  
+  <sub>The Motley Fool on MSN, 14h ago</sub>  
+  Does this dividend payer belong in your portfolio?
 
 </details>
 
@@ -1589,12 +1615,12 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 175.82 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 174.56 (+0.7%), 50d 169.74 (+3.6%), 200d 152.26 (+15.5%); 50d above 200d
-Momentum: RSI(14) 60.2 | MACD 1.617 vs signal 1.818 (histogram -0.201)
-Returns: 1d +0.3% | 5d +1.1% | 1m +1.7% | 3m +21.0%
-52-week range: 138.04 - 177.08 (now 96.8% of the way up)
-Volatility: ATR(14) 2.29 (1.3% of price) | annualised 20d 11.6%
+Last close 172.77 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 174.38 (-0.9%), 50d 169.97 (+1.7%), 200d 152.36 (+13.4%); 50d above 200d
+Momentum: RSI(14) 50.1 | MACD 1.226 vs signal 1.675 (histogram -0.449)
+Returns: 1d -0.6% | 5d -1.3% | 1m +0.4% | 3m +20.0%
+52-week range: 138.04 - 177.08 (now 89.0% of the way up)
+Volatility: ATR(14) 2.29 (1.3% of price) | annualised 20d 11.2%
 Volume: 0.02x the 20-day average
 ```
 
@@ -1603,8 +1629,8 @@ Volume: 0.02x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Consumer Defensive / Household & Personal Products | market cap 407.44B
-Valuation: trailing P/E 26.47 | forward P/E 23.63 | P/B 7.50 | PEG n/a
+Sector: Consumer Defensive / Household & Personal Products | market cap 400.44B
+Valuation: trailing P/E 26.02 | forward P/E 23.22 | P/B 7.37 | PEG n/a
 Profitability: profit margin 18.2% | operating margin 24.9% | ROE 29.6%
 Growth (YoY): revenue +4.0% | earnings +0.8%
 Balance sheet: debt/equity 70.3% | free cash flow 12.65B
@@ -1652,7 +1678,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 2.00 on a 1=strong buy to 5=strong sell scale, 23 analysts)
 Ratings: 6 strong buy, 10 buy, 8 hold, 0 sell, 1 strong sell
-Price target: mean 181.48 (+3.2% vs last close), range 151.00 - 205.00
+Price target: mean 181.48 (+5.0% vs last close), range 151.00 - 205.00
 Recent rating changes:
   - 2026-10-26 Barclays: main, Equal-Weight -> Equal-Weight
   - 2026-10-26 Piper Sandler: main, Neutral -> Neutral
@@ -1704,18 +1730,15 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Royal Bank of Canada stock forecast: Price likely to consolidate below C$264.48 resistance](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f046054230866b7288847bd126&url=https%3a%2f%2ftradersunion.com%2fnews%2fstocks%2fshow%2f4897373-royal-bank-of-canada-rises%2f&c=16191313875700797026&mkt=en-us)  
-  <sub>tradersunion, 32h ago</sub>  
-  Royal Bank of Canada stock is up 0.29% today, trading at C$263.14, with intraday momentum favoring buyers amid low volatility.
-- [Royal Bank of Canada stock files Nasdaq-100 buffer notes](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f046054230866b7288847bd126&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fcorporate-news%2froyal-bank-of-canada-stock-files-nasdaq-100-buffer-notes%2f70711722&c=9602288115759769896&mkt=en-us)  
-  <sub>Ad Hoc News, 9h ago</sub>  
-  Royal Bank of Canada filed a preliminary pricing supplement with the SEC for Capped Return Buffer Notes linked to the Nasdaq-100 Index. The filing is dated December 28, 2026, and lists December 30, ...
-- [Royal Bank of Canada](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f046054230866b7288847bd126&url=https%3a%2f%2fmarkets.financialcontent.com%2fstartribune%2fquote%2fny%3ary&c=17694635556520958713&mkt=en-us)  
-  <sub>markets.financialcontent, 26h ago</sub>  
-  Yes. Royal Bank of Canada is publicly traded on the New York Stock Exchange. What exchange does Royal Bank of Canada trade on? Royal Bank of Canada trades on the New York Stock Exchange. What is the ...
-- [Royal Bank of Canada stock rises Tuesday, outperforms market](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f046054230866b7288847bd126&url=https%3a%2f%2fwww.marketwatch.com%2fdata-news%2froyal-bank-of-canada-stock-rises-tuesday-outperforms-market-63e83db6-322f039e035d&c=12707802849185698844&mkt=en-us)  
+- [Royal Bank of Canada](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696bbf0943fd99047304ffebc316&url=https%3a%2f%2fwww.barrons.com%2fmarket-data%2fstocks%2fry%2fstock-grader&c=1481950333299446516&mkt=en-us)  
+  <sub>Barron's, 28h ago</sub>  
+  Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed at least 15 minutes. International stock ...
+- [Royal Bank of Canada stock falls Wednesday, underperforms market](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696bbf0943fd99047304ffebc316&url=https%3a%2f%2fwww.marketwatch.com%2fdata-news%2froyal-bank-of-canada-stock-falls-wednesday-underperforms-market-032fb453-35b8b24a7680&c=2587600687661045667&mkt=en-us)  
   <sub>MarketWatch, 25h ago</sub>  
-  Royal Bank of Canada closed 13.7% short of its 52-week high of C$306.38, which the company reached on July 16th. Supported by world-class markets data from Dow Jones and FactSet, and partnering with ...
+  Royal Bank of Canada closed 14.3% short of its 52-week high of C$306.38, which the company reached on July 16th. Supported by world-class markets data from Dow Jones and FactSet, and partnering with ...
+- [RY:CA - Royal Bank of Canada Dividend Yield](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696bbf0943fd99047304ffebc316&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fRY%3aCA%2fdividends%2fyield&c=10459320434720990683&mkt=en-us)  
+  <sub>Seeking Alpha, 31h ago</sub>  
+  Scan the QR code to download the mobile app.
 
 </details>
 
@@ -1728,12 +1751,12 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 183.79 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 183.05 (+0.4%), 50d 192.18 (-4.4%), 200d 193.62 (-5.1%); 50d below 200d
-Momentum: RSI(14) 46.2 | MACD -2.477 vs signal -3.412 (histogram 0.935)
-Returns: 1d +0.3% | 5d +1.4% | 1m -2.1% | 3m -6.5%
-52-week range: 157.85 - 217.87 (now 43.2% of the way up)
-Volatility: ATR(14) 2.62 (1.4% of price) | annualised 20d 18.3%
+Last close 180.57 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 182.57 (-1.1%), 50d 191.78 (-5.8%), 200d 193.69 (-6.8%); 50d below 200d
+Momentum: RSI(14) 39.3 | MACD -2.561 vs signal -3.264 (histogram 0.704)
+Returns: 1d -0.8% | 5d -1.1% | 1m -2.6% | 3m -7.6%
+52-week range: 157.85 - 217.87 (now 37.9% of the way up)
+Volatility: ATR(14) 2.64 (1.5% of price) | annualised 20d 17.4%
 Volume: 0.02x the 20-day average
 ```
 
@@ -1742,8 +1765,8 @@ Volume: 0.02x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Financial Services / Banks - Diversified | market cap 252.88B
-Valuation: trailing P/E 16.07 | forward P/E 13.19 | P/B 2.67 | PEG n/a
+Sector: Financial Services / Banks - Diversified | market cap 248.44B
+Valuation: trailing P/E 15.78 | forward P/E 12.96 | P/B 2.62 | PEG n/a
 Profitability: profit margin 33.8% | operating margin 45.7% | ROE 16.2%
 Growth (YoY): revenue +7.0% | earnings +8.5%
 Balance sheet: debt/equity n/a | free cash flow n/a
@@ -1791,7 +1814,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 2.00 on a 1=strong buy to 5=strong sell scale, 3 analysts)
 Ratings: 3 strong buy, 6 buy, 6 hold, 0 sell, 0 strong sell
-Price target: mean 200.80 (+9.3% vs last close), range 180.36 - 220.94
+Price target: mean 200.42 (+11.0% vs last close), range 180.03 - 220.54
 Recent rating changes:
   - 2025-08-29 Argus Research: main, Buy -> Buy
   - 2024-12-05 BMO Capital: main, Outperform -> Outperform
@@ -1845,12 +1868,24 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Teva- Pharmaceutical Industries Ltd](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f669214f65be65816cc694cad1&url=https%3a%2f%2f247wallst.com%2fcompanies%2fteva%2fprice-prediction%2f&c=794072516609112509&mkt=en-us)  
-  <sub>24/7 Wall St, 26h ago</sub>  
+- [Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696f7126434d8229aeab8df4c6a0&url=https%3a%2f%2fca.finance.yahoo.com%2fnews%2fmerck-lilly-teva-united-therapeutics-171000886.html&c=13196102666766442709&mkt=en-us)  
+  <sub>Yahoo Finance Canada, 30h ago</sub>  
+  Teva Pharmaceutical Industries (NASDAQ:TEVA) and United Therapeutics Corporation (NASDAQ:UTHR) are Bank of America's top picks among US biopharmaceutical companies for 2027, as the bank remains ...
+- [Teva- Pharmaceutical Industries Ltd](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696f7126434d8229aeab8df4c6a0&url=https%3a%2f%2f247wallst.com%2fcompanies%2fteva%2fprice-prediction%2f&c=794072516609112509&mkt=en-us)  
+  <sub>24/7 Wall St, 29h ago</sub>  
   Looking ahead to 2030, our model projects TEVA could trade at an average price of $73.50, with a potential range between $55.13 and $91.88. This represents a potential 83.3% return from today’s price.
-- [Teva Pharmaceutical Industries Limited Ordinary Shares](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517f669214f65be65816cc694cad1&url=https%3a%2f%2fmarkets.financialcontent.com%2fprnews.pre%2fquote%2fny%3ateva&c=14309239860418300266&mkt=en-us)  
+- [Teva Pharmaceutical Industries Limited Ordinary Shares](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696f7126434d8229aeab8df4c6a0&url=https%3a%2f%2fmarkets.financialcontent.com%2fprnews.pre%2fquote%2fny%3ateva&c=14309239860418300266&mkt=en-us)  
   <sub>markets.financialcontent, 26h ago</sub>  
   Yes. Teva Pharmaceutical Industries Limited Ordinary Shares is publicly traded on the New York Stock Exchange. What exchange does Teva Pharmaceutical Industries Limited Ordinary Shares trade on? Teva ...
+- [Teva Pharmaceutical Industries Limited (TEVA)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696f7126434d8229aeab8df4c6a0&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fTEVA%2fearnings-calls%2f&c=2646209257417279590&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
+- [梯瓦制药收跌0.93%，成交额1.36亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696f7126434d8229aeab8df4c6a0&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhps4896234.shtml&c=17723001987849190296&mkt=en-us)  
+  <sub>新浪财经, 17h ago</sub>  
+  梯瓦制药（Teva Pharmaceutical）是以色列一家跨国制药企业，是全球最大的非专利制药企业；公司致力于非专利药品、专利品牌药品和活性药物成分的研究开发、生产和推广。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+- [以色列股市ETF前十大重仓股占比54.1272%，第一大重仓股为Teva Pharmaceutical Industries Limited ORD](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36696f7126434d8229aeab8df4c6a0&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2fetfzcg%2f2026-12-31%2fdoc-inkfynvn8965881.shtml&c=16288311275768406077&mkt=en-us)  
+  <sub>新浪财经, 23h ago</sub>  
+  数据显示，以色列股市ETF前十大重仓股合计占基金资产的54.1272%。 其中，第一大重仓股为Teva Pharmaceutical Industries Limited ORD，持仓占比12.0894%；第二大重仓股为Bank Leumi Le Israel BM ORD，占比8.8297%；第三大重仓股为Bank Hapoalim B.M. ORD，占比7.8040%。 此外，前十大重仓股还包 ...
 
 </details>
 
@@ -1863,13 +1898,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 39.76 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 39.44 (+0.8%), 50d 40.48 (-1.8%), 200d 36.12 (+10.1%); 50d above 200d
-Momentum: RSI(14) 49.1 | MACD -0.030 vs signal -0.187 (histogram 0.157)
-Returns: 1d -0.1% | 5d -2.7% | 1m -0.9% | 3m +0.4%
-52-week range: 28.35 - 44.50 (now 70.7% of the way up)
-Volatility: ATR(14) 1.08 (2.7% of price) | annualised 20d 28.7%
-Volume: 0.04x the 20-day average
+Last close 39.12 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 39.37 (-0.6%), 50d 40.43 (-3.2%), 200d 36.16 (+8.2%); 50d above 200d
+Momentum: RSI(14) 45.1 | MACD -0.106 vs signal -0.175 (histogram 0.069)
+Returns: 1d -0.7% | 5d -3.5% | 1m -0.5% | 3m -0.5%
+52-week range: 28.35 - 44.50 (now 66.7% of the way up)
+Volatility: ATR(14) 1.06 (2.7% of price) | annualised 20d 28.2%
+Volume: 0.01x the 20-day average
 ```
 
 </details>
@@ -1877,8 +1912,8 @@ Volume: 0.04x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Healthcare / Drug Manufacturers - Specialty & Generic | market cap 46.39B
-Valuation: trailing P/E 92.47 | forward P/E 12.72 | P/B 5.81 | PEG n/a
+Sector: Healthcare / Drug Manufacturers - Specialty & Generic | market cap 45.65B
+Valuation: trailing P/E 90.99 | forward P/E 12.52 | P/B 5.72 | PEG n/a
 Profitability: profit margin 2.9% | operating margin 19.8% | ROE 6.7%
 Growth (YoY): revenue -1.9% | earnings -46.0%
 Balance sheet: debt/equity 212.9% | free cash flow 1.49B
@@ -1926,7 +1961,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 1.56 on a 1=strong buy to 5=strong sell scale, 15 analysts)
 Ratings: 5 strong buy, 9 buy, 2 hold, 0 sell, 0 strong sell
-Price target: mean 50.54 (+27.1% vs last close), range 42.12 - 57.00
+Price target: mean 50.54 (+29.2% vs last close), range 42.12 - 57.00
 Recent rating changes:
   - 2026-11-12 Piper Sandler: main, Overweight -> Overweight
   - 2026-11-05 Leerink Partners: main, Outperform -> Outperform
@@ -1980,15 +2015,24 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Toyota Motor Corporation American Depositary Shares (Each representing ten Ordinary Shares)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517fa67fc47058d183985fa5635ec&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fstocks%2ftm-stock&c=6334363446814354662&mkt=en-us)  
-  <sub>Business Insider, 11h ago</sub>  
-  Latest quote: 222.02 +2.16 (+0.98%) No data available Try again later Founded in 1937, Toyota is one of the world's largest automakers, with 11.3 million units sold at retail in fiscal 2026, including ...
-- [Toyota Motor Corporation Common Stock](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517fa67fc47058d183985fa5635ec&url=https%3a%2f%2fmarkets.financialcontent.com%2fprnews.pressre%2fquote%2fny%3atm&c=12039001676800066601&mkt=en-us)  
+- [Toyota Stock (TM) Drops Amid Reports of a Near 1 Million Vehicle Safety Recall in China](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366972005b4b2d89d429782e1773f5&url=https%3a%2f%2fwww.tipranks.com%2fnews%2ftoyota-stock-tm-drops-amid-reports-of-a-1-million-vehicle-safety-recall-in-china&c=6058854725840880063&mkt=en-us)  
+  <sub>TipRanks, 11h ago</sub>  
+  Shares in Japanese car maker Toyota ($TM) were lower by nearly 4% in pre-market trading on December 31, 2026 amid reports that it is part of a massive 1 ...
+- [Toyota Motor Corporation American Depositary Shares (Each representing ten Ordinary Shares)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366972005b4b2d89d429782e1773f5&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fstocks%2ftm-stock&c=6334363446814354662&mkt=en-us)  
+  <sub>Business Insider, 9h ago</sub>  
+  Latest quote: 224.92 +2.49 (+1.12%) No data available Try again later Founded in 1937, Toyota is one of the world's largest automakers, with 11.3 million units sold at retail in fiscal 2026, including ...
+- [Toyota Motor Corporation](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366972005b4b2d89d429782e1773f5&url=https%3a%2f%2f247wallst.com%2fcompanies%2ftm%2fprice-prediction%2f&c=4569927733816091165&mkt=en-us)  
+  <sub>24/7 Wall St, 29h ago</sub>  
+  Looking ahead to 2030, our model projects TM could trade at an average price of $415.26, with a potential range between $311.44 and $519.07. This represents a potential 89.5% return from today’s price ...
+- [Toyota Motor Corporation Common Stock](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366972005b4b2d89d429782e1773f5&url=https%3a%2f%2fmarkets.financialcontent.com%2fprnews.pressre%2fquote%2fny%3atm&c=12039001676800066601&mkt=en-us)  
   <sub>markets.financialcontent, 26h ago</sub>  
   Yes. Toyota Motor Corporation Common Stock is publicly traded on the New York Stock Exchange. What exchange does Toyota Motor Corporation Common Stock trade on? Toyota Motor Corporation Common Stock ...
-- [YieldMax(TM) RBLX Option Income Strategy ETF (RBLY)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517fa67fc47058d183985fa5635ec&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fRBLY%2fchart%2f&c=18427245070121303409&mkt=en-us)  
-  <sub>Yahoo Finance, 26h ago</sub>  
-  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
+- [TM Natixis NGAM Investment Funds U.K. ICVC - Harris Associates Global ConcentratedEquityFundN/A(GBP)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366972005b4b2d89d429782e1773f5&url=https%3a%2f%2fmarkets.ft.com%2fdata%2ffunds%2ftearsheet%2fsummary%3fs%3dGB00BN405018%3aGBP&c=5906360967919937823&mkt=en-us)  
+  <sub>FT Markets, 26h ago</sub>  
+  The performance data shown in tables and graphs on this page is calculated in GBX of the fund/index/average (as applicable), on a Bid To Bid / Nav to Nav basis, with gross dividends re-invested on ...
+- [Year-end hatchback discounts in India: Get benefits of up to Rs 1 lakh on Toyota Glanza and more](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366972005b4b2d89d429782e1773f5&url=https%3a%2f%2fwww.msn.com%2fen-in%2fautos%2fgeneral%2fyear-end-hatchback-discounts-in-india-get-benefits-of-up-to-rs-1-lakh-on-toyota-glanza-and-more%2far-AA2kER0q&c=3361663852898915165&mkt=en-us)  
+  <sub>Times Drive on MSN, 14h ago</sub>  
+  Popular models from brands like Maruti Suzuki, Hyundai, Tata Motors, Toyota, and Renault feature enticing deals, including cash discounts and exchange bonuses.
 
 </details>
 
@@ -2001,13 +2045,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 223.15 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 213.46 (+4.5%), 50d 209.25 (+6.6%), 200d 194.66 (+14.6%); 50d above 200d
-Momentum: RSI(14) 63.6 | MACD 3.358 vs signal 2.303 (histogram 1.056)
-Returns: 1d +1.5% | 5d +0.9% | 1m +5.0% | 3m +21.9%
-52-week range: 166.50 - 248.29 (now 69.3% of the way up)
-Volatility: ATR(14) 4.06 (1.8% of price) | annualised 20d 29.6%
-Volume: 0.04x the 20-day average
+Last close 222.29 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 213.93 (+3.9%), 50d 209.75 (+6.0%), 200d 194.71 (+14.2%); 50d above 200d
+Momentum: RSI(14) 62.7 | MACD 3.496 vs signal 2.532 (histogram 0.964)
+Returns: 1d -0.1% | 5d +0.1% | 1m +4.0% | 3m +21.2%
+52-week range: 166.50 - 248.29 (now 68.2% of the way up)
+Volatility: ATR(14) 3.78 (1.7% of price) | annualised 20d 29.2%
+Volume: 0.01x the 20-day average
 ```
 
 </details>
@@ -2015,8 +2059,8 @@ Volume: 0.04x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Consumer Cyclical / Auto Manufacturers | market cap 261.82B
-Valuation: trailing P/E 10.18 | forward P/E 14.14 | P/B 17.76 | PEG n/a
+Sector: Consumer Cyclical / Auto Manufacturers | market cap 260.81B
+Valuation: trailing P/E 10.14 | forward P/E 14.09 | P/B 17.69 | PEG n/a
 Profitability: profit margin 8.1% | operating margin 7.5% | ROE 11.6%
 Growth (YoY): revenue +8.6% | earnings -10.1%
 Balance sheet: debt/equity 112.8% | free cash flow -3.04T
@@ -2064,7 +2108,7 @@ _Not available today._
 ```text
 Consensus: none (mean n/a on a 1=strong buy to 5=strong sell scale, 4 analysts)
 Ratings: 2 strong buy, 1 buy, 1 hold, 0 sell, 0 strong sell
-Price target: mean 238.08 (+6.7% vs last close), range 230.00 - 253.00
+Price target: mean 238.08 (+7.1% vs last close), range 230.00 - 253.00
 Recent rating changes:
   - 2026-11-12 Freedom Broker: down, Buy -> Hold
   - 2025-11-07 Freedom Broker: down, Buy -> Hold
@@ -2112,19 +2156,16 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Unusual ExxonMobil call option activity today - investors bullish on XOM](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ff2c3d4a5ca08e921e9cd2287f&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2funusual-exxonmobil-call-option-activity-today-investors-bullish-on-xom%2far-AA2kz7HZ&c=4135631691944778483&mkt=en-us)  
-  <sub>Barchart on MSN, 28h ago</sub>  
-  Today's heavy call option activity in ExxonMobil Holdings Corp. (XOM) call options expiring in just over two weeks shows investors are bullish on XOM. I wrote about this in a prior Barchart article on ...
-- [XOM stock heads for best year since 2022 — why this analyst cut its price target](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ff2c3d4a5ca08e921e9cd2287f&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fxom-stock-heads-for-best-year-since-2022-why-this-analyst-cut-its-price-target%2far-AA2kzDRS&c=7923770674519543370&mkt=en-us)  
-  <sub>Stocktwits on MSN, 20h ago</sub>  
-  The company’s shares have gained nearly 39% year-to-date. ・TD Cowen lowered the price target on ExxonMobil to $189 from $193 and maintained a ‘Buy’ rating. ・The firm cited an update in the company’s ...
-- [John D. Rockefeller Told a Priest to ‘Buy Standard Oil’ When the Supreme Court Broke Up His Company. A Quarter of Exxon Mobil’s Dividend Is Now More Than $4 Billion a ...](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ff2c3d4a5ca08e921e9cd2287f&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fjohn-d-rockefeller-told-priest-024700113.html&c=16559639796151416733&mkt=en-us)  
-  <sub>Yahoo Finance, 20h ago</sub>  
-  John D. Rockefeller kept his quarter of Standard Oil when the Supreme Court broke it up in 1911, and his fortune tripled. The same share of Exxon Mobil's dividends today would be more than $4 billion ...
-- [Exxon Mobil Is Up 30% This Year and CNBC’s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ff2c3d4a5ca08e921e9cd2287f&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f29%2fexxon-mobil-is-up-30-this-year-and-cnbcs-jim-lebenthal-thinks-the-energy-bull-market-is-just-beginning%2f&c=16541513908882250579&mkt=en-us)  
-  <sub>24/7 Wall St., 32h ago</sub>  
-  A Cerity Partners portfolio manager says energy has shed its boom-and-bust label, and he blames something bigger than the war with Iran. One LNG exporter shows his case at work, but price swings could ...
-- [Exxon Mobil (XOM) share price](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3517ff2c3d4a5ca08e921e9cd2287f&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fus-stocks%2fexxonmobil-holdings-corporation%2fxom&c=7725295780730614059&mkt=en-us)  
+- [Exxon Mobil’s (XOM) Guyana Expansion and Permian Growth Are Drawing Hedge Fund Interest](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366976ba094ad996f945d1ff1c467b&url=https%3a%2f%2ffinance.yahoo.com%2fenergy%2farticles%2fexxon-mobil-xom-guyana-expansion-202200630.html&c=8613212853286859641&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  We just published our list of 10 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027, and Exxon Mobil Corporation (NYSE:XOM) ranked 9th on this list. Looking ahead to 2027, J.P. Morgan Asset ...
+- [MGV: Vanguard's Mega-Cap Value Fund Had A Very Good Year](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366976ba094ad996f945d1ff1c467b&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981221-mgv-vanguards-mega-cap-value-fund-had-a-very-good-year&c=3730765462116010163&mkt=en-us)  
+  <sub>Seeking Alpha, 17h ago</sub>  
+  MGV returned 18.7% in 2026, outperforming broad market averages amid a broad market rotation into value and strong returns from Berkshire, Micron, Chevron, and Exxon.
+- [ExxonMobil Holdings (XOM) Approves Final Investment Decision For Papua LNG](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366976ba094ad996f945d1ff1c467b&url=https%3a%2f%2ffinance.yahoo.com%2fenergy%2farticles%2fexxonmobil-holdings-xom-approves-final-160537386.html&c=1351219902673852355&mkt=en-us)  
+  <sub>Yahoo Finance, 31h ago</sub>  
+  ExxonMobil Holdings (NYSE:XOM) has approved a final investment decision for the Papua LNG project in Papua New Guinea. The multibillion dollar liquefied natural gas development is one of the largest ...
+- [Exxon Mobil (XOM) share price](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366976ba094ad996f945d1ff1c467b&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fus-stocks%2fexxonmobil-holdings-corporation%2fxom&c=7725295780730614059&mkt=en-us)  
   <sub>The Economic Times, 9h ago</sub>  
   Exxon Mobil Corporation, stylized as ExxonMobil, is an American multinational oil and gas corporation headquartered in Irving, Texas. It is the largest direct descendant of John D. Rockefeller's ...
 
@@ -2139,13 +2180,13 @@ _Not available today._
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 161.84 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 157.88 (+2.5%), 50d 165.13 (-2.0%), 200d 157.79 (+2.6%); 50d above 200d
-Momentum: RSI(14) 54.3 | MACD -0.740 vs signal -2.153 (histogram 1.413)
-Returns: 1d -0.6% | 5d +2.0% | 1m +0.2% | 3m -0.6%
-52-week range: 118.49 - 187.25 (now 63.0% of the way up)
-Volatility: ATR(14) 3.00 (1.9% of price) | annualised 20d 28.4%
-Volume: 0.02x the 20-day average
+Last close 162.10 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 157.83 (+2.7%), 50d 164.81 (-1.6%), 200d 157.80 (+2.7%); 50d above 200d
+Momentum: RSI(14) 54.8 | MACD -0.424 vs signal -1.808 (histogram 1.384)
+Returns: 1d +0.2% | 5d +1.8% | 1m -0.0% | 3m -1.0%
+52-week range: 118.49 - 187.25 (now 63.4% of the way up)
+Volatility: ATR(14) 2.92 (1.8% of price) | annualised 20d 28.3%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -2153,8 +2194,8 @@ Volume: 0.02x the 20-day average
 <details><summary><b>Company numbers</b> — score n/a</summary>
 
 ```text
-Sector: Energy / Oil & Gas Integrated | market cap 660.16B
-Valuation: trailing P/E 16.65 | forward P/E 13.29 | P/B 2.48 | PEG n/a
+Sector: Energy / Oil & Gas Integrated | market cap 661.26B
+Valuation: trailing P/E 16.68 | forward P/E 13.31 | P/B 2.49 | PEG n/a
 Profitability: profit margin 10.5% | operating margin 12.9% | ROE 15.5%
 Growth (YoY): revenue +32.6% | earnings +111.4%
 Balance sheet: debt/equity 12.6% | free cash flow 28.32B
@@ -2202,7 +2243,7 @@ _Not available today._
 ```text
 Consensus: buy (mean 2.33 on a 1=strong buy to 5=strong sell scale, 23 analysts)
 Ratings: 4 strong buy, 7 buy, 16 hold, 0 sell, 0 strong sell
-Price target: mean 183.39 (+13.3% vs last close), range 162.00 - 213.00
+Price target: mean 183.39 (+13.1% vs last close), range 162.00 - 213.00
 Recent rating changes:
   - 2026-11-12 Bernstein: main, Outperform -> Outperform
   - 2026-11-07 Freedom Broker: main, Hold -> Hold
@@ -2253,20 +2294,26 @@ _Not available today._
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [DBA Breaks Below $25.66 Support](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35185627cb4585b95f31bf3d2f2ee1&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f52%2fDBA_Movement_as_an_Input_in_Quant_Signal_Sets_122926063001_1798587003.html&c=15176567593118322474&mkt=en-us)  
-  <sub>Stock Traders Daily, 23h ago</sub>  
-  DBA broke below long-term support at $25.66 on Dec 28; that level now acts as resistance. Mixed signals across timeframes. Dec 29 analysis.
+- [Woodland Hills Housing Development Project Continues](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699ebfde414193146e2547dd86aa&url=https%3a%2f%2fwww.canyon-news.com%2fwoodland-hills-housing-development-project-continues%2f&c=12022817022226209118&mkt=en-us)  
+  <sub>Canyon News, 20h ago</sub>  
+  Newsroom is open 24 hours, please reach us by email at info@canyon-news.com or by phone Monday through Friday 9-5. You can place DBA (Fictitious Business Name Statement) orders online by clicking on t ...
+- [农业指数ETF-PowerShares DB收跌0.08%，成交额1316.43万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699ebfde414193146e2547dd86aa&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvs0427454.shtml&c=6020923483261151378&mkt=en-us)  
+  <sub>新浪财经, 23h ago</sub>  
+  12月31日，农业指数ETF-PowerShares DB（DBA）收跌0.08%，报25.43美元，成交额1316.43万美元，市值9.64亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+- [农业指数ETF-PowerShares DB开盘下跌0.16%，报25.41美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699ebfde414193146e2547dd86aa&url=https%3a%2f%2ffinance.sina.cn%2f2026-12-30%2fdetail-inkfxrry5120499.d.html%3fvt%3d4&c=1277945897332671573&mkt=en-us)  
+  <sub>新浪财经, 24h ago</sub>  
+  农业指数ETF-PowerShares DB（DBA）周三美股开盘下跌0.16%，报25.41美元。农业指数ETF-PowerShares DB当前市值约为9.62亿美元。此前一个交易日，农业指数ETF-PowerShares DB收盘下跌0.20%，报25.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -2276,13 +2323,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 25.38 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 26.03 (-2.5%), 50d 26.45 (-4.0%), 200d 27.41 (-7.4%); 50d below 200d
-Momentum: RSI(14) 32.8 | MACD -0.291 vs signal -0.250 (histogram -0.041)
-Returns: 1d -0.3% | 5d -0.8% | 1m -4.1% | 3m -9.8%
-52-week range: 25.38 - 29.49 (now 0.0% of the way up)
-Volatility: ATR(14) 0.24 (1.0% of price) | annualised 20d 10.4%
-Volume: 0.05x the 20-day average
+Last close 25.45 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 25.97 (-2.0%), 50d 26.39 (-3.6%), 200d 27.41 (-7.1%); 50d below 200d
+Momentum: RSI(14) 34.2 | MACD -0.291 vs signal -0.257 (histogram -0.034)
+Returns: 1d +0.1% | 5d -1.5% | 1m -4.7% | 3m -9.5%
+52-week range: 25.43 - 29.49 (now 0.5% of the way up)
+Volatility: ATR(14) 0.23 (0.9% of price) | annualised 20d 10.5%
+Volume: 0.01x the 20-day average
 ```
 
 </details>
@@ -2299,7 +2346,7 @@ _Not available today._
 Fund type: Commodities Focused
 What it holds: P/E n/a | P/B 0.00 | P/S 0.00 | 3y earnings growth n/a
 Yield: 3.4%
-Three-year record: +10.5% a year | beta to the market 0.35
+Three-year record: +10.9% a year | beta to the market 0.35
 Cost and size: expense ratio 0.85% | net assets 1.02B
 What it is made of: Other 49.6%, Cash 47.8%, Bonds 2.5%
 Largest holdings: Invesco Shrt-Trm Inv Gov&Agcy Instl 40.1%, Invesco Short Term Treasury ETF 5.8%
@@ -2366,8 +2413,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 27.60M | fund size: 700.49M
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 27.60M | fund size: 702.42M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -2379,26 +2426,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Wells Fargo sees a commodity comeback in 2027: 3 ETFs to watch as supply risks mount](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182d41494905b3c8db0c91f13914&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fwells-fargo-sees-a-commodity-comeback-in-2027-3-etfs-to-watch-as-supply-risks-mount%2far-AA2kzfcA&c=12189428172950916348&mkt=en-us)  
-  <sub>Benzinga on MSN, 27h ago</sub>  
-  Unresolved geopolitical tensions leave markets vulnerable to further supply shocks, according to Wells Fargo global real assets analyst Mason Mendez. The U.S.-Iran conflict, for example, disrupted ...
-- [DBC - Invesco DB Commodity Index Tracking Fund ETF Dividend Growth History](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182d41494905b3c8db0c91f13914&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fDBC%2fdividends%2fdividend-growth&c=12110796109242175452&mkt=en-us)  
-  <sub>Seeking Alpha, 31h ago</sub>  
-  Scan the QR code to download the mobile app.
-- [商品指数ETF-PowerShares DB收跌0.96%，成交额1549.1万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182d41494905b3c8db0c91f13914&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqs5306713.shtml&c=13259000807523198855&mkt=en-us)  
+- [DBC - Invesco DB Commodity Index Tracking Fund ETF Momentum Grade & Price Performance](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366999f11840899b79f49eb514a138&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fDBC%2fmomentum%2fperformance&c=4320183212315351720&mkt=en-us)  
+  <sub>Seeking Alpha, 23h ago</sub>  
+  Invesco DB Commodity Index Tracking Fund ETF (DBC) stock price is 28.22 and Invesco DB Commodity Index Tracking Fund ETF (DBC) 10-day simple moving average is 28.42. Invesco DB Commodity Index ...
+- [商品指数ETF-PowerShares DB收跌1.04%，成交额1447.72万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366999f11840899b79f49eb514a138&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvq4795370.shtml&c=8216338749718411375&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，商品指数ETF-PowerShares DB（DBC）收跌0.96%，报27.8美元，成交额1549.1万美元，市值14.25亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，商品指数ETF-PowerShares DB（DBC）收跌1.04%，报27.51美元，成交额1447.72万美元，市值14.1亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -2408,13 +2452,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 27.56 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 28.89 (-4.6%), 50d 30.39 (-9.3%), 200d 30.18 (-8.7%); 50d above 200d
-Momentum: RSI(14) 28.4 | MACD -0.649 vs signal -0.605 (histogram -0.044)
-Returns: 1d -0.9% | 5d -3.8% | 1m -6.2% | 3m -14.7%
-52-week range: 22.36 - 34.10 (now 44.3% of the way up)
-Volatility: ATR(14) 0.40 (1.4% of price) | annualised 20d 16.8%
-Volume: 0.14x the 20-day average
+Last close 28.22 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 28.79 (-2.0%), 50d 30.29 (-6.8%), 200d 30.18 (-6.5%); 50d above 200d
+Momentum: RSI(14) 39.9 | MACD -0.618 vs signal -0.608 (histogram -0.010)
+Returns: 1d +2.6% | 5d -0.8% | 1m -5.7% | 3m -13.8%
+52-week range: 22.36 - 34.10 (now 49.9% of the way up)
+Volatility: ATR(14) 0.43 (1.5% of price) | annualised 20d 19.4%
+Volume: 0.06x the 20-day average
 ```
 
 </details>
@@ -2431,7 +2475,7 @@ _Not available today._
 Fund type: Commodities Broad Basket
 What it holds: P/E n/a | P/B 0.00 | P/S 0.00 | 3y earnings growth n/a
 Yield: 2.5%
-Three-year record: +12.4% a year | beta to the market 1.09
+Three-year record: +12.3% a year | beta to the market 1.09
 Cost and size: expense ratio 0.85% | net assets 1.61B
 What it is made of: Cash 48.8%, Other 48.4%, Bonds 2.8%
 Largest holdings: Invesco Shrt-Trm Inv Gov&Agcy Instl 37.9%, Invesco Short Term Treasury ETF 6.5%, Brent Crude Future Feb 27 6.4%
@@ -2454,9 +2498,9 @@ _Not available today._
 <details><summary><b>How much oil and gas is in storage</b> — score n/a</summary>
 
 ```text
-US inventories, week ending 2026-12-18 (published the following Wednesday)
-  Crude oil: 423.3 million barrels, +0.8 on the week (a build), 44% percentile over 52 weeks
-  Natural gas: 3,756.0 billion cubic feet, -55.0 on the week (a draw), 88% percentile over 52 weeks -- high for the time of year
+US inventories, week ending 2026-12-25 (published the following Wednesday)
+  Crude oil: 428.3 million barrels, +5.0 on the week (a build), 65% percentile over 52 weeks
+  Natural gas: 3,655.0 billion cubic feet, -101.0 on the week (a draw), 85% percentile over 52 weeks
 A build is more supply than demand and a draw is the reverse, so a build reads bearish and a draw bullish -- as a rule of thumb, not a law. Weigh the change and how unusual the level is above the level itself, and remember the market has already seen this number.
 ```
 
@@ -2501,9 +2545,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 111.40M | fund size: 3.07B
+Direction: money going out (1 month)
+Share count change: 1 week: +4.0% (62.12M) over 8d | 1 month: -12.7% (-235.43M) over 30d | 3 months: +2.2% (34.38M) over 90d
+Shares outstanding: 57.35M | fund size: 1.62B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -2515,20 +2559,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Why Look at iShares EMB (NASDAQ:EMB) for Emerging Market Dollar Debt?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182b2fb54f4ab7895711c7ab8739&url=https%3a%2f%2fkalkine.com.au%2fnews%2fmutual-funds-etfs%2fwhy-look-at-ishares-emb-nasdaqemb-for-emerging-market-dollar-debt&c=7383436774751848208&mkt=en-us)  
-  <sub>kalkine, 14h ago</sub>  
+- [Why Look at iShares EMB (NASDAQ:EMB) for Emerging Market Dollar Debt?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699786314b03b15059da269ebed7&url=https%3a%2f%2fkalkine.com.au%2fnews%2fmutual-funds-etfs%2fwhy-look-at-ishares-emb-nasdaqemb-for-emerging-market-dollar-debt&c=7383436774751848208&mkt=en-us)  
+  <sub>kalkine, 24h ago</sub>  
   iShares J.P. Morgan USD Emerging Markets Bond ETF (NASDAQ:EMB) holds Debt from developing economies that is denominated in US dollars. It is aimed at investors seeking higher yields and a way to ...
+- [紳寶舊換新方案 向希臘推銷「全球之眼」預警機](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699786314b03b15059da269ebed7&url=https%3a%2f%2ftw.news.yahoo.com%2f%25E7%25B4%25B3%25E5%25AF%25B6%25E8%2588%258A%25E6%258F%259B%25E6%2596%25B0%25E6%2596%25B9%25E6%25A1%2588-%25E5%2590%2591%25E5%25B8%258C%25E8%2587%2598%25E6%258E%25A8%25E9%258A%25B7-%25E5%2585%25A8%25E7%2590%2583%25E4%25B9%258B%25E7%259C%25BC-%25E9%25A0%2590%25E8%25AD%25A6%25E6%25A9%259F-163100232.html&c=1244208108786483536&mkt=en-us)  
+  <sub>Yahoo奇摩新聞, 30h ago</sub>  
+  瑞典防務大廠紳寶（Saab）正積極向希臘推銷新一代「全球之眼」（GlobalEye）預警機，並規劃向該國空軍購回現役老舊EMB-145H預警機，藉此推進空中預警與管制（AEW&C）戰力現代化，應對日益複雜的全球安全環境挑戰。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -2538,13 +2585,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 89.64 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 89.95 (-0.3%), 50d 90.79 (-1.3%), 200d 93.72 (-4.4%); 50d below 200d
-Momentum: RSI(14) 38.4 | MACD -0.277 vs signal -0.302 (histogram 0.024)
-Returns: 1d -0.1% | 5d -0.2% | 1m -1.3% | 3m -1.3%
-52-week range: 89.64 - 97.74 (now 0.0% of the way up)
-Volatility: ATR(14) 0.31 (0.4% of price) | annualised 20d 2.9%
-Volume: 0.02x the 20-day average
+Last close 88.94 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 89.89 (-1.1%), 50d 90.74 (-2.0%), 200d 93.69 (-5.1%); 50d below 200d
+Momentum: RSI(14) 29.7 | MACD -0.348 vs signal -0.314 (histogram -0.034)
+Returns: 1d -0.5% | 5d -1.1% | 1m -1.1% | 3m -1.5%
+52-week range: 88.94 - 97.74 (now 0.0% of the way up)
+Volatility: ATR(14) 0.34 (0.4% of price) | annualised 20d 3.6%
+Volume: 0.07x the 20-day average
 ```
 
 </details>
@@ -2561,7 +2608,7 @@ _Not available today._
 Fund type: Emerging Markets Bond
 Yield: 5.4%
 Credit quality: BBB 34.1%, BB 25.5%, B 20.0%, A 17.6% | US government debt 87.9%
-Three-year record: +5.6% a year | beta to the market 1.02
+Three-year record: +5.7% a year | beta to the market 1.02
 Cost and size: expense ratio 0.39% | net assets 13.44B
 What it is made of: Bonds 99.3%, Cash 0.7%
 Largest holdings: BlackRock Cash Funds Treasury SL Agency 0.4%
@@ -2620,9 +2667,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.3% (33.73M) over 7d | 1 month: -0.4% (-55.44M) over 32d | 3 months: -8.4% (-1.23B) over 90d
-Shares outstanding: 149.66M | fund size: 13.42B
+Direction: money coming in (1 month)
+Share count change: 1 week: +0.0% (3.99M) over 7d | 1 month: +0.5% (68.55M) over 30d | 3 months: -8.3% (-1.20B) over 90d
+Shares outstanding: 149.89M | fund size: 13.33B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -2634,32 +2681,32 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Who Has the Most to Lose From the Cuba Strike and 5% Yields: American Airlines (NASDAQ:AAL), iShares iBoxx High Yield Corporate Bond ETF (NYSEARCA:HYG) or SPDR S&P 500 ETF ...](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182991e541d48b73a8e49c91e4ce&url=https%3a%2f%2fkalkine.com.au%2fnews%2fgeneral-news%2fwho-has-the-most-to-lose-from-the-cuba-strike-and-5-yields-american-airlines-nasdaqaal-ishares-iboxx-high-yield-corporate-bond-etf-nysearcahyg-or-spdr-sp-500-etf-nysearcaspy&c=1602513156090908448&mkt=en-us)  
-  <sub>kalkine, 17h ago</sub>  
-  American Airlines (NASDAQ:AAL), iShares iBoxx High Yield Corporate Bond ETF (NYSEARCA:HYG) or SPDR S&P 500 ETF (NYSEARCA:SPY)?
-- [US 7-year notes draw weakest demand in years at the final 2026 coupon auction](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182991e541d48b73a8e49c91e4ce&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fus-7-year-notes-draw-weakest-demand-in-years-at-the-final-2026-coupon-auction%2far-AA2kzmA7&c=6058254908648659963&mkt=en-us)  
-  <sub>Seeking Alpha on MSN, 27h ago</sub>  
-  The Treasury’s last coupon auction of 2026 met softer-than-usual interest. On Tuesday the department sold $44 billion of 7-year notes at a high yield of 4.985%, up sharply from 4.708% at the prior ...
-- [iShares iBoxx $ High Yield Corporate Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182991e541d48b73a8e49c91e4ce&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-iboxx-high-yield-corporate-bond-etf-us4642885135&c=11187015671166576047&mkt=en-us)  
-  <sub>Insider, 12h ago</sub>  
+- [Amplify HYG high yield 10% target income ETF declares $0.1959 dividend](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669960ac9488f9f56cc958023ae48&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2famplify-hyg-high-yield-10-target-income-etf-declares-01959-dividend%2far-AA2kCTqr&c=3349253842556744674&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 31h ago</sub>  
+  Amplify HYG High Yield 10% Target Income ETF (HYGM) declares $0.1959/share monthly dividend. Payable Dec. 31; for shareholders of record Dec. 30; ex-div Dec. 30. See HYGM Dividend Scorecard, Yield ...
+- [iShares iBoxx $ High Yield Corporate Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669960ac9488f9f56cc958023ae48&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-iboxx-high-yield-corporate-bond-etf-us4642885135&c=11187015671166576047&mkt=en-us)  
+  <sub>Insider, 8h ago</sub>  
   Live iShares iBoxx $ High Yield Corporate Bond ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [iShares Interest Rate Hedged High Yield Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182991e541d48b73a8e49c91e4ce&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fetfs%2ftearsheet%2fsummary%3fs%3dHYGH%3aNYS&c=14268048453760237085&mkt=en-us)  
+- [iShares Trust - iShares HYG Premium Income+ ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669960ac9488f9f56cc958023ae48&url=https%3a%2f%2fmoney.usnews.com%2finvesting%2fstocks%2fhygw-ishares-trust-ishares-hyg-premium-income-etf&c=17742098850294243081&mkt=en-us)  
+  <sub>U.S. News & World Report, 23h ago</sub>  
+  U.S. News compares companies to their industry peers based on a variety of company fundamentals, performance metrics and investor preferences to help you find the right stocks for your investing style ...
+- [$100,000 In High-Yield Bond Fund HYG Made $16,800 In 5 Years. A Treasury Bill Fund Made $20,800](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669960ac9488f9f56cc958023ae48&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2foptions%2farticles%2f100-000-high-yield-bond-113042853.html&c=9340811843559052931&mkt=en-us)  
+  <sub>Yahoo Finance, 11h ago</sub>  
+  You may own HYG for the income. It is a fund that lends to weaker companies by buying their bonds. They pay you more, because some of them won't pay you back.
+- [iShares Interest Rate Hedged High Yield Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669960ac9488f9f56cc958023ae48&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fetfs%2ftearsheet%2fsummary%3fs%3dHYGH%3aNYS&c=14268048453760237085&mkt=en-us)  
   <sub>FT Markets, 26h ago</sub>  
   Pricing for ETFs is the latest price and not "real time". Share price information may be rounded up/down and therefore not entirely accurate. FT is not responsible for any use of content by you ...
-- [债券指数ETF-iShares iBoxx高收益公司债收跌0.01%，成交额12.08亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182991e541d48b73a8e49c91e4ce&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqw1488353.shtml&c=5219044767841538386&mkt=en-us)  
-  <sub>新浪财经, 23h ago</sub>  
-  12月30日，债券指数ETF-iShares iBoxx高收益公司债（HYG）收跌0.01%，报76.28美元，成交额12.08亿美元，市值191.84亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -2669,13 +2716,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 76.28 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 76.20 (+0.1%), 50d 76.66 (-0.5%), 200d 78.69 (-3.1%); 50d below 200d
-Momentum: RSI(14) 47.1 | MACD -0.107 vs signal -0.162 (histogram 0.055)
-Returns: 1d -0.0% | 5d +0.2% | 1m -0.5% | 3m -1.2%
-52-week range: 75.95 - 81.18 (now 6.2% of the way up)
-Volatility: ATR(14) 0.21 (0.3% of price) | annualised 20d 3.0%
-Volume: 0.01x the 20-day average
+Last close 75.85 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 76.17 (-0.4%), 50d 76.64 (-1.0%), 200d 78.66 (-3.6%); 50d below 200d
+Momentum: RSI(14) 36.6 | MACD -0.142 vs signal -0.160 (histogram 0.018)
+Returns: 1d -0.3% | 5d -0.5% | 1m -0.5% | 3m -1.4%
+52-week range: 75.85 - 81.18 (now 0.0% of the way up)
+Volatility: ATR(14) 0.23 (0.3% of price) | annualised 20d 3.2%
+Volume: 0.05x the 20-day average
 ```
 
 </details>
@@ -2692,7 +2739,7 @@ _Not available today._
 Fund type: High Yield Bond
 Yield: 6.1%
 Credit quality: BB 60.2%, B 31.9%, Below B 7.1%, BBB 0.5%
-Three-year record: +5.5% a year | beta to the market 0.58
+Three-year record: +5.6% a year | beta to the market 0.58
 Cost and size: expense ratio 0.49% | net assets 17.38B
 What it is made of: Bonds 99.0%, Cash 0.8%, Other 0.2%
 Largest holdings: BlackRock Cash Funds Treasury SL Agency 0.7%
@@ -2751,9 +2798,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 195.60M | fund size: 14.92B
+Direction: money going out (1 month)
+Share count change: 1 week: -0.0% (-7.11M) over 8d | 1 month: -1.3% (-235.21M) over 30d | 3 months: +8.9% (1.41B) over 90d
+Shares outstanding: 228.29M | fund size: 17.32B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -2765,38 +2812,29 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [US Treasury yields hit near four-week high amid Cuba, Middle East tensions — but options traders bet on a reversal](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181e88a34ffb8769801fdc5a70e6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fus-treasury-yields-hit-near-four-week-high-amid-cuba-middle-east-tensions-but-options-traders-bet-on-a-reversal%2far-AA2kAlvL&c=7666387910026164313&mkt=en-us)  
-  <sub>Stocktwits on MSN, 17h ago</sub>  
-  Fresh attacks in the Strait of Hormuz and U.S. military action in Cuba have renewed concerns among investors about the potential impact of the conflicts on the U.S. fiscal position. ・Thin trading ...
-- [STRC vs. Credit ETFs: Michael Saylor Shares One-Year Performance Data](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181e88a34ffb8769801fdc5a70e6&url=https%3a%2f%2fcryptopotato.com%2fstrc-vs-credit-etfs-michael-saylor-shares-one-year-performance-data%2f&c=13805523378603020889&mkt=en-us)  
-  <sub>CryptoPotato, 27h ago</sub>  
-  Treasury bills, often treated as the place to park cash, beat every other fund on the list during a year that left most of them in the red.
-- [The 7-Year Auction's Weak Demand Was a Price Signal, Not a Buyers' Strike](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181e88a34ffb8769801fdc5a70e6&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fthe-7-year-auctions-weak-demand-was-a-price-signal-not-a-buyers-strike-2612%2f&c=18348944609245806834&mkt=en-us)  
-  <sub>ainvest, 17h ago</sub>  
-  Treasury's $44B seven-year auction cleared at 4.985% with 2.30 bid-to-cover, weakest since Dec. 2021, as indirect bidders fell to 50.5%.
-- [U.S.-Cuba Conflict Fears Drive Global Bond Selloff as Bitcoin and Gold Fall](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181e88a34ffb8769801fdc5a70e6&url=https%3a%2f%2fwww.binance.com%2fen%2fsquare%2fpost%2f12-30-2026-u-s-cuba-conflict-fears-drive-global-bond-selloff-as-bitcoin-and-gold-fall-404337278504793&c=10038122749147791200&mkt=en-us)  
-  <sub>Binance, 18h ago</sub>  
-  Fears that possible U.S. military action against Cuba could develop into a prolonged conflict have fueled a global bond selloff and pushed U.S. Treasury yields higher. According to Odaily, Bitcoin fel ...
-- [U.S. 7-year notes draw weakest demand in years at the final 2026 coupon auction](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181e88a34ffb8769801fdc5a70e6&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction&c=5291745089439439344&mkt=en-us)  
-  <sub>Seeking Alpha, 27h ago</sub>  
-  The Treasury's 7-year auction cleared at 4.985%, with bid-to-cover at a five-year low and indirect bidders' share at its lowest since February 2021.
-- [Treasury options activity heats up on bets for 20-bp yield drop - report](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181e88a34ffb8769801fdc5a70e6&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687315-treasury-options-activity-heats-up-on-bets-for-20-bp-yield-drop---report&c=9330100019640050729&mkt=en-us)  
-  <sub>Seeking Alpha, 28h ago</sub>  
-  Bloomberg reports traders bought nearly 50,000 February 2027 10-year Treasury calls in a $9.4 million bet on a roughly 20-basis-point yield drop.
-- [债券指数ETF-iShares Barclays 7-10年收跌0.23%，成交额6.5亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181e88a34ffb8769801fdc5a70e6&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9429453.shtml&c=12877726872250422722&mkt=en-us)  
+- [IEF - iShares 7-10 Year Treasury Bond ETF Dividend Growth History](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36698e987545439706295e26ce5bab&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fIEF%2fdividends%2fdividend-growth&c=3282545584341317562&mkt=en-us)  
+  <sub>Seeking Alpha, 31h ago</sub>  
+  Scan the QR code to download the mobile app.
+- [Bond markets are under pressure as the 30-year yield extends a rare rally](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36698e987545439706295e26ce5bab&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fbond-markets-are-under-pressure-as-the-30-year-yield-extends-a-rare-rally%2far-AA2kCPzC&c=12954214747430370749&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 29h ago</sub>  
+  The U.S. 30-year Treasury yield (US30Y) is extending a rare and sustained climb, placing fresh pressure on longer-duration bonds. The yield has finished higher in each of the past 10 sessions, ...
+- [U.S. 10-year yield rises above 5.15% on new copper import tariff](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36698e987545439706295e26ce5bab&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687832-us-10-year-yield-rises-above-515-on-new-copper-import-tariff&c=15655200776039936877&mkt=en-us)  
+  <sub>Seeking Alpha, 8h ago</sub>  
+  The U.S. 10-year Treasury yield (US10Y) climbed seven basis points to 5.15% Thursday morning after Washington announced a 15% tariff on refined copper imports that takes effect tomorrow.
+- [债券指数ETF-iShares Barclays 7-10年收涨0.03%，成交额6.32亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36698e987545439706295e26ce5bab&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhpw1103040.shtml&c=15460565753691800353&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，债券指数ETF-iShares Barclays 7-10年（IEF）收跌0.23%，报90.51美元，成交额6.5亿美元，市值446.67亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，债券指数ETF-iShares Barclays 7-10年（IEF）收涨0.03%，报90.54美元，成交额6.32亿美元，市值446.91亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -2806,13 +2844,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 90.58 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 91.05 (-0.5%), 50d 91.10 (-0.6%), 200d 92.78 (-2.4%); 50d below 200d
-Momentum: RSI(14) 42.2 | MACD -0.123 vs signal -0.021 (histogram -0.103)
-Returns: 1d +0.1% | 5d -0.2% | 1m -1.1% | 3m +1.4%
-52-week range: 88.92 - 97.99 (now 18.3% of the way up)
-Volatility: ATR(14) 0.36 (0.4% of price) | annualised 20d 4.6%
-Volume: 0.11x the 20-day average
+Last close 89.90 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 91.02 (-1.2%), 50d 91.09 (-1.3%), 200d 92.74 (-3.1%); 50d below 200d
+Momentum: RSI(14) 33.5 | MACD -0.195 vs signal -0.056 (histogram -0.139)
+Returns: 1d -0.7% | 5d -0.9% | 1m -0.7% | 3m +0.7%
+52-week range: 88.92 - 97.99 (now 10.8% of the way up)
+Volatility: ATR(14) 0.39 (0.4% of price) | annualised 20d 5.2%
+Volume: 0.09x the 20-day average
 ```
 
 </details>
@@ -2881,10 +2919,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: UST 10Y NOTE - CHICAGO BOARD OF TRADE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 41.4% of open interest (6,300,708 contracts)
-Change on the week: -1.2% of open interest
-Crowding: 10% percentile over 52 weeks -- a crowded short by the standards of the past year
+Contract: UST 10Y NOTE - CHICAGO BOARD OF TRADE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 42.9% of open interest (6,284,659 contracts)
+Change on the week: -1.5% of open interest
+Crowding: 2% percentile over 52 weeks -- a crowded short by the standards of the past year
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -2893,9 +2931,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 146.00M | fund size: 13.22B
+Direction: money coming in (1 month)
+Share count change: 1 week: +0.7% (315.11M) over 8d | 1 month: +6.0% (2.57B) over 30d | 3 months: +7.7% (3.23B) over 90d
+Shares outstanding: 503.62M | fund size: 45.28B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -2907,29 +2945,26 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Small-Cap Value ETFs Beat the Market in 2026. Can They Keep Winning in 2027?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35180a385440608952a6a01436abca&url=https%3a%2f%2f247wallst.com%2finvesting%2fetf%2f2026%2f12%2f30%2fsmall-cap-value-etfs-beat-the-market-in-2026-can-they-keep-winning-in-2027%2f&c=5356939703506010803&mkt=en-us)  
-  <sub>24/7 Wall St., 12h ago</sub>  
-  After a decade of watching large-cap growth dominate, small-cap value finally got its moment. But the popular Russell 2000 Value fund may be the wrong way to own it, and two rivals add a quality ...
-- [Exclusive Analysis: Amundi goes from the margins to the shortlist, from US Pioneer to its ETF range](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35180a385440608952a6a01436abca&url=https%3a%2f%2fcitywire.com%2famericas%2fnews%2fexclusive-analysis-amundi-goes-from-the-margins-to-the-shortlist-from-us-pioneer-to-its-etf-range%2fa2506296&c=13945279386110179408&mkt=en-us)  
-  <sub>Citywire, 10h ago</sub>  
-  Amundi barely featured in last year's IWM Awards portfolios. This year it appears in close to one in ten, across a wide range of strategies and markets ...
-- [Can US Small Caps Stay Ahead for 2026 After Nine Sessions of Lagging Left the Russell 2000 at 2,692.19 (NYSEARCA:IWM)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35180a385440608952a6a01436abca&url=https%3a%2f%2fkalkine.com.au%2fnews%2fmutual-funds-etfs%2fcan-us-small-caps-stay-ahead-for-2026-after-nine-sessions-of-lagging-left-the-russell-2000-at-269219-nysearcaiwm&c=9521635059606233032&mkt=en-us)  
-  <sub>kalkine, 17h ago</sub>  
-  Can US Small Caps Stay Ahead for 2026 After Nine Sessions of Lagging Left the Russell 2000 at 2,692.19 (NYSEARCA:IWM)?
-- [Small-cap financials screen: Pathward leads on value and buybacks](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35180a385440608952a6a01436abca&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsmall-cap-financials-screen-pathward-230935056.html&c=2041946254730258777&mkt=en-us)  
-  <sub>Yahoo Finance, 24h ago</sub>  
-  Sentiment toward small-cap financials is shaky. Financials have struggled since the sector ETF’s weekly-close high on Nov 14, 2026. Commentary cites cybersecurity scares and talk of capping credit ...
+- [Stock market today: Dow, S&P 500, and Nasdaq in focus this morning](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36697ea2bc47f0811276a2608762fa&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fstock-market-today-dow-s-p-500-and-nasdaq-in-focus-this-morning%2far-AA2kCcK8&c=5591067780263666194&mkt=en-us)  
+  <sub>24/7 Wall St. on MSN, 32h ago</sub>  
+  Quick ReadSPY and QQQ barely budged at the open as the 10-year yield's nine-day climb, the longest since 2017, left traders waiting on Fed minutes.Small caps feel the Fed's hikes first: IWM is down ...
+- [Small-cap stocks had victory in sight, then came Kevin Warsh’s Fed — will 2027 be any better?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36697ea2bc47f0811276a2608762fa&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fsmall-cap-stocks-had-victory-in-sight-then-came-kevin-warsh-s-fed-will-2027-be-any-better%2far-AA2kF9gl&c=1432661169325539574&mkt=en-us)  
+  <sub>Benzinga on MSN, 11h ago</sub>  
+  The Russell 2000 closed at 2,645.17 on Wednesday, trailing the S&P 500 for 2026 after two Federal Reserve rate hikes cut short a small-cap lead the index held for most of the year. The Russell 2000, ...
+- [iShares Russell 2000 ETF (IWM)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36697ea2bc47f0811276a2608762fa&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fIWM%2fseasonality%2f&c=12146252555829667385&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -2939,13 +2974,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 265.89 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 267.33 (-0.5%), 50d 272.01 (-2.3%), 200d 280.66 (-5.3%); 50d below 200d
-Momentum: RSI(14) 46.2 | MACD -1.621 vs signal -2.152 (histogram 0.531)
-Returns: 1d -0.3% | 5d +0.1% | 1m -2.8% | 3m -4.3%
-52-week range: 239.61 - 305.09 (now 40.1% of the way up)
-Volatility: ATR(14) 3.83 (1.4% of price) | annualised 20d 18.0%
-Volume: 0.05x the 20-day average
+Last close 260.56 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 266.34 (-2.2%), 50d 271.64 (-4.1%), 200d 280.70 (-7.2%); 50d below 200d
+Momentum: RSI(14) 39.4 | MACD -2.179 vs signal -2.201 (histogram 0.022)
+Returns: 1d -0.7% | 5d -2.3% | 1m -5.4% | 3m -6.6%
+52-week range: 239.61 - 305.09 (now 32.0% of the way up)
+Volatility: ATR(14) 3.98 (1.5% of price) | annualised 20d 18.5%
+Volume: 0.10x the 20-day average
 ```
 
 </details>
@@ -2962,7 +2997,7 @@ _Not available today._
 Fund type: Small Blend
 What it holds: P/E 14.35 | P/B 1.96 | P/S 1.19 | 3y earnings growth n/a
 Yield: 1.0%
-Three-year record: +10.6% a year | beta to the market 1.28
+Three-year record: +11.2% a year | beta to the market 1.28
 Cost and size: expense ratio 0.19% | net assets 76.07B
 What it is made of: Stocks 99.7%, Cash 0.3%
 Largest holdings: Glaukos Corp 0.5%, JFrog Ltd Ordinary Shares 0.4%, BrightSpring Health Services Inc 0.4%, Bright Horizon Energy Corp 0.4%, Kymera Therapeutics Inc Ordinary Shares 0.4%
@@ -3006,13 +3041,13 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 2.1% of the fund by weight  -- thin, so read this as a fact about that slice rather than the fund
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.36 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +11.5% above the current prices
+Weighted price target: +13.0% above the current prices
 Holdings read: GKOS, FROG, BTSG, HZN, KYMR
 Recent rating changes among them:
   - GKOS: 2026-10-29 HC Wainwright & Co.: main, Buy -> Buy
   - FROG: 2026-11-12 Morgan Stanley: main, Equal-Weight -> Equal-Weight
   - BTSG: 2026-11-03 Guggenheim: main, Buy -> Buy
-  - HZN: 2026-09-21 B of A Securities: main, Buy -> Buy
+  - HZN: 2026-09-30 Freedom Broker: init, ? -> Hold
   - KYMR: 2026-11-02 Barclays: main, Overweight -> Overweight
 ```
 
@@ -3027,10 +3062,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: RUSSELL E-MINI - CHICAGO MERCANTILE EXCHANGE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 6.7% of open interest (391,612 contracts)
-Change on the week: -5.2% of open interest
-Crowding: 87% percentile over 52 weeks -- within its normal range
+Contract: RUSSELL E-MINI - CHICAGO MERCANTILE EXCHANGE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 9.6% of open interest (384,280 contracts)
+Change on the week: -2.9% of open interest
+Crowding: 67% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -3040,8 +3075,8 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 281.05M | fund size: 74.73B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 281.05M | fund size: 73.23B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -3053,35 +3088,38 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Amplify LQD Investment Grade 12% Target Income ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351827e98a4e90a7c6a09a66959b66&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2famplify-lqd-investment-grade-12percent-target-income-etf-us0321083265&c=15589836093763450372&mkt=en-us)  
+- [Amplify LQD investment grade 12% target income ETF declares $0.2286 dividend](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699498cb4ab695712030b42d51b4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2famplify-lqd-investment-grade-12-target-income-etf-declares-02286-dividend%2far-AA2kCf7S&c=6815177990434080430&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 31h ago</sub>  
+  Amplify LQD Investment Grade 12% Target Income ETF (LQDM) declares $0.2286/share monthly dividend. Payable Dec. 31; for shareholders of record Dec. 30; ex-div Dec. 30. See LQDM Dividend Scorecard, ...
+- [iShares iBoxx $ Investment Grade Corporate Bond ETF (LQD)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699498cb4ab695712030b42d51b4&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fLQD%2flatest-news%2f&c=10466159424495302164&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
+- [Amplify LQD Investment Grade 12% Target Income ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699498cb4ab695712030b42d51b4&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2famplify-lqd-investment-grade-12percent-target-income-etf-us0321083265&c=15589836093763450372&mkt=en-us)  
   <sub>Business Insider, 23h ago</sub>  
-  Amplify LQD Investment Grade 12% Target Income ETF price chart Latest quote: 22.84-0.01 (-0.05%) No data available Try again later Snapshot Updated Dec 29, 2026 06:45:05 PM ET Historical Prices No ...
-- [LQDM - Amplify LQD Investment Grade 12% Target Income ETF Dividend History](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351827e98a4e90a7c6a09a66959b66&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fLQDM%2fdividends%2fhistory&c=13635547539788331988&mkt=en-us)  
-  <sub>Seeking Alpha, 31h ago</sub>  
+  Amplify LQD Investment Grade 12% Target Income ETF price chart Latest quote: 22.60-0.23 (-1.02%) No data available Try again later Snapshot Updated Dec 30, 2026 06:45:05 PM ET Historical Prices No ...
+- [LQDW - iShares LQD Premium Income+ ETF Dividend History](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699498cb4ab695712030b42d51b4&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fLQDW%2fdividends%2fhistory&c=13326110723379666365&mkt=en-us)  
+  <sub>Seeking Alpha, 32h ago</sub>  
   Scan the QR code to download the mobile app.
-- [iShares iBoxx $ Investment Grade Corporate Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351827e98a4e90a7c6a09a66959b66&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-iboxx-investment-grade-corporate-bond-etf-us4642872422&c=7135113393734162226&mkt=en-us)  
-  <sub>Insider, 10h ago</sub>  
+- [iShares iBoxx $ Investment Grade Corporate Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699498cb4ab695712030b42d51b4&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-iboxx-investment-grade-corporate-bond-etf-us4642872422&c=7135113393734162226&mkt=en-us)  
+  <sub>Insider, 13h ago</sub>  
   Live iShares iBoxx $ Investment Grade Corporate Bond ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [LQD Holds $102.40 Support, Eyes $103.84 Resistance](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351827e98a4e90a7c6a09a66959b66&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f20%2fWhy_LQD_Price_Action_Is_Critical_for_Tactical_Trading_123026120801_1798607282.html&c=11514610327947586423&mkt=en-us)  
-  <sub>Stock Traders Daily, 18h ago</sub>  
-  LQD held long-term support at $102.40 on Dec 8 and is moving toward resistance at $103.84. Mixed signals across timeframes. Dec 29 analysis.
-- [Who Has the Most to Lose From the Cuba Strike and 5% Yields: American Airlines (NASDAQ:AAL), iShares iBoxx High Yield Corporate Bond ETF (NYSEARCA:HYG) or SPDR S&P 500 ETF ...](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351827e98a4e90a7c6a09a66959b66&url=https%3a%2f%2fkalkine.com.au%2fnews%2fgeneral-news%2fwho-has-the-most-to-lose-from-the-cuba-strike-and-5-yields-american-airlines-nasdaqaal-ishares-iboxx-high-yield-corporate-bond-etf-nysearcahyg-or-spdr-sp-500-etf-nysearcaspy&c=1602513156090908448&mkt=en-us)  
-  <sub>kalkine, 17h ago</sub>  
-  American Airlines (NASDAQ:AAL), iShares iBoxx High Yield Corporate Bond ETF (NYSEARCA:HYG) or SPDR S&P 500 ETF (NYSEARCA:SPY)?
-- [iShares Inflation Hedged Corporate Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351827e98a4e90a7c6a09a66959b66&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fetfs%2ftearsheet%2fsummary%3fs%3dLQDI%3aASE&c=12206206231932164450&mkt=en-us)  
-  <sub>FT Markets, 26h ago</sub>  
+- [iShares Inflation Hedged Corporate Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699498cb4ab695712030b42d51b4&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fequities%2ftearsheet%2fsummary%3fs%3dLQDI%3aBTQ%3aUSD&c=10104018154360134343&mkt=en-us)  
+  <sub>FT Markets, 27h ago</sub>  
   Pricing for ETFs is the latest price and not "real time". Share price information may be rounded up/down and therefore not entirely accurate. FT is not responsible for any use of content by you ...
+- [债券指数ETF-iShares iBoxx投资级公司债收跌0.11%，成交额19.75亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699498cb4ab695712030b42d51b4&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhps4897027.shtml&c=16770572811585295518&mkt=en-us)  
+  <sub>新浪财经, 23h ago</sub>  
+  12月31日，债券指数ETF-iShares iBoxx投资级公司债（LQD）收跌0.11%，报102.67美元，成交额19.75亿美元，市值353.7亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -3091,13 +3129,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 102.89 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 103.28 (-0.4%), 50d 103.58 (-0.7%), 200d 106.21 (-3.1%); 50d below 200d
-Momentum: RSI(14) 41.4 | MACD -0.182 vs signal -0.116 (histogram -0.066)
-Returns: 1d +0.1% | 5d -0.0% | 1m -1.0% | 3m +0.7%
-52-week range: 101.83 - 111.72 (now 10.7% of the way up)
-Volatility: ATR(14) 0.40 (0.4% of price) | annualised 20d 3.0%
-Volume: 0.09x the 20-day average
+Last close 101.93 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 103.22 (-1.3%), 50d 103.55 (-1.6%), 200d 106.18 (-4.0%); 50d below 200d
+Momentum: RSI(14) 28.6 | MACD -0.277 vs signal -0.151 (histogram -0.126)
+Returns: 1d -0.7% | 5d -1.1% | 1m -0.9% | 3m -0.1%
+52-week range: 101.83 - 111.72 (now 1.0% of the way up)
+Volatility: ATR(14) 0.43 (0.4% of price) | annualised 20d 3.9%
+Volume: 0.06x the 20-day average
 ```
 
 </details>
@@ -3114,7 +3152,7 @@ _Not available today._
 Fund type: Corporate Bond
 Yield: 4.8%
 Credit quality: A 46.5%, BBB 40.1%, AA 12.1%, AAA 1.3%
-Three-year record: +2.0% a year | beta to the market 1.23
+Three-year record: +2.1% a year | beta to the market 1.23
 Cost and size: expense ratio 0.14% | net assets 33.53B
 What it is made of: Bonds 99.0%, Cash 1.0%, Convertible 0.0%
 Largest holdings: BlackRock Cash Funds Treasury SL Agency 0.8%
@@ -3173,9 +3211,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 293.50M | fund size: 30.20B
+Direction: money coming in (1 month)
+Share count change: 1 week: +0.6% (200.13M) over 8d | 1 month: +6.0% (1.87B) over 30d | 3 months: +4.3% (1.36B) over 90d
+Shares outstanding: 326.47M | fund size: 33.28B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -3187,29 +3225,29 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Dow Jones Futures Rise, No. 1 Cybersecurity Group Keeps Running; SpaceX, Amazon, Meta Near Buy Points](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518001d0144c49fe8bb4af5868ac3&url=https%3a%2f%2fwww.investors.com%2fmarket-trend%2fstock-market-today%2fdow-jones-futures-sp500-spacex-amazon-meta-buy-points%2f&c=228703293790273253&mkt=en-us)  
-  <sub>Investor's Business Daily, 25h ago</sub>  
-  The stock market fell slightly to modestly Tuesday, with the S&P 500 index just undercutting support. Overall, the market has been pausing at key levels for a few sessions after a strong move. That ...
-- [The season that beat estimates and still went nowhere](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518001d0144c49fe8bb4af5868ac3&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fthe-season-that-beat-estimates-and-still-went-nowhere-2612%2f&c=15413617736131776225&mkt=en-us)  
-  <sub>ainvest, 11h ago</sub>  
-  Q3 2026 delivered 33.4% blended S&P 500 earnings growth and an 85% beat rate, yet SPY fell 3.5% while equal-weight RSP rose 4.5% and QQQ dropped 8.8%.
-- [Pre-Christmas Rally Soothes Jolted Nerves For Now](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518001d0144c49fe8bb4af5868ac3&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981011-pre-christmas-rally-soothes-jolted-nerves-for-now&c=285027792560369530&mkt=en-us)  
-  <sub>Seeking Alpha, 13h ago</sub>  
-  After an autumn selloff and mid-December turbulence, buyers staged a broad and decisive pre-holiday comeback. DJIA (+5.2% YTD), S&P 500 (+8.6% YTD) and Nasdaq Composite (+8.6% YTD) did well.
-- [Tuesday’s Charts – A Death Cross for the S&P 500, but Its Daily MACD Pushes to ‘Go Long’](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518001d0144c49fe8bb4af5868ac3&url=https%3a%2f%2fpro.thestreet.com%2fmarket-commentary%2ftuesdays-charts-a-death-cross-for-the-sp-500-but-its-daily-macd-pushes-to-go-long&c=6187902258826542259&mkt=en-us)  
-  <sub>TheStreet Pro, 24h ago</sub>  
-  The S&P 500 and DJIA both got their first death crosses since April 2025, although the S&P 500’s MACD turned to “go long.” The dollar closed at its highest since February 2025 and Treasury yields rose ...
+- [Five Countries To Own Besides The U.S. In 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366977ea5d4f1798da6189af5cc221&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981192-five-countries-to-own-besides-the-us-in-2027&c=14650895222688808914&mkt=en-us)  
+  <sub>Seeking Alpha, 10h ago</sub>  
+  The bull case for five countries besides America: they could keep pace with the S&P 500 in 2027 without relying on AI, based on four criteria.
+- [Invesco S&P 500 Equal Weight ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366977ea5d4f1798da6189af5cc221&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2finvesco-sp-500-equal-weight-etf-us46137v3574&c=5894999161258811497&mkt=en-us)  
+  <sub>Insider, 26h ago</sub>  
+  Live Invesco S&P 500 Equal Weight ETF price, chart, historical prices and fund holdings from Markets Insider.
+- [History favors the S&P 500 entering 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366977ea5d4f1798da6189af5cc221&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687829-history-favors-the-s-and-p-500-entering-2027&c=4254845901558859034&mkt=en-us)  
+  <sub>Seeking Alpha, 9h ago</sub>  
+  The bull case for the S&P 500: post-midterm years since 1958 delivered a median 18.9% gain, with all 17 positive by June.
+- [2026 Was a Losing Year for the AI Trade. The Market Itself Rose](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366977ea5d4f1798da6189af5cc221&url=https%3a%2f%2fwww.ainvest.com%2fnews%2f2026-was-a-losing-year-for-the-ai-trade-the-market-itself-rose-2612%2f&c=6205880158195521719&mkt=en-us)  
+  <sub>ainvest, 10h ago</sub>  
+  SPY rose 6.99% in 2026, while equal-weight RSP gained 12.43%, showing leadership broadened as the AI trade narrowed.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -3219,13 +3257,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 217.52 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 215.37 (+1.0%), 50d 216.67 (+0.4%), 200d 211.11 (+3.0%); 50d above 200d
-Momentum: RSI(14) 55.2 | MACD 0.208 vs signal -0.392 (histogram 0.600)
-Returns: 1d +0.1% | 5d +1.4% | 1m -0.1% | 3m +4.6%
-52-week range: 188.07 - 223.33 (now 83.5% of the way up)
-Volatility: ATR(14) 2.44 (1.1% of price) | annualised 20d 15.1%
-Volume: 0.04x the 20-day average
+Last close 214.06 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 214.99 (-0.4%), 50d 216.59 (-1.2%), 200d 211.18 (+1.4%); 50d above 200d
+Momentum: RSI(14) 46.7 | MACD -0.080 vs signal -0.357 (histogram 0.277)
+Returns: 1d -0.6% | 5d -0.9% | 1m -2.1% | 3m +2.4%
+52-week range: 188.07 - 223.33 (now 73.7% of the way up)
+Volatility: ATR(14) 2.53 (1.2% of price) | annualised 20d 15.4%
+Volume: 0.03x the 20-day average
 ```
 
 </details>
@@ -3242,7 +3280,7 @@ _Not available today._
 Fund type: Large Blend
 What it holds: P/E 20.31 | P/B 3.04 | P/S 1.88 | 3y earnings growth n/a
 Yield: 1.5%
-Three-year record: +13.0% a year | beta to the market 0.75
+Three-year record: +13.1% a year | beta to the market 0.75
 Cost and size: expense ratio 0.20% | net assets 103.81B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: Moderna Inc 0.4%, PTC Inc 0.3%, IDEXX Laboratories Inc 0.3%, Accenture PLC Class A 0.3%, AppLovin Corp Ordinary Shares - Class A 0.3%
@@ -3285,8 +3323,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 1.5% of the fund by weight  -- thin, so read this as a fact about that slice rather than the fund
-Ratings by weight: buy 55.1% | hold 44.9% | sell 0.0% (mean 2.43 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: -7.3% above the current prices
+Ratings by weight: buy 69.4% | hold 30.6% | sell 0.0% (mean 2.29 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: -6.2% above the current prices
 Holdings read: MRNA, PTC, IDXX, ACN, APP
 Recent rating changes among them:
   - MRNA: 2026-11-09 Goldman Sachs: main, Neutral -> Neutral
@@ -3307,10 +3345,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 20.1% of open interest (1,873,642 contracts)
-Change on the week: -13.4% of open interest
-Crowding: 38% percentile over 52 weeks -- within its normal range
+Contract: E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 23.3% of open interest (1,874,501 contracts)
+Change on the week: -3.2% of open interest
+Crowding: 8% percentile over 52 weeks -- a crowded short by the standards of the past year
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -3319,9 +3357,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 155.55M | fund size: 33.84B
+Direction: money coming in (1 month)
+Share count change: 1 week: -2.2% (-2.32B) over 8d | 1 month: +3.5% (3.49B) over 30d | 3 months: -0.8% (-850.81M) over 90d
+Shares outstanding: 477.56M | fund size: 102.23B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -3333,23 +3371,29 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [The 7-Year Auction's Weak Demand Was a Price Signal, Not a Buyers' Strike](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181baf3641b891fc20f390e06e52&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fthe-7-year-auctions-weak-demand-was-a-price-signal-not-a-buyers-strike-2612%2f&c=18348944609245806834&mkt=en-us)  
-  <sub>ainvest, 17h ago</sub>  
-  Treasury's $44B seven-year auction cleared at 4.985% with 2.30 bid-to-cover, weakest since Dec. 2021, as indirect bidders fell to 50.5%.
-- [债券指数ETF-iShares Barclays 1-3年国收跌0.01%，成交额3.61亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181baf3641b891fc20f390e06e52&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqu0905606.shtml&c=15628759404518608592&mkt=en-us)  
+- [iShares 1-3 Year Treasury Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36698cfc2e48b5879190e432ca919c&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-1-3-year-treasury-bond-etf-us4642874576&c=10462755531876775137&mkt=en-us)  
+  <sub>Business Insider, 8h ago</sub>  
+  Latest quote: 81.09-0.07 (-0.08%) No data available Try again later Snapshot Updated Dec 31, 2026 09:31:02 AM ET Historical Prices No data available Try again later ...
+- [Bond markets are under pressure as the 30-year yield extends a rare rally](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36698cfc2e48b5879190e432ca919c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fbond-markets-are-under-pressure-as-the-30-year-yield-extends-a-rare-rally%2far-AA2kCPzC&c=14417475044192947895&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 29h ago</sub>  
+  The U.S. 30-year Treasury yield (US30Y) is extending a rare and sustained climb, placing fresh pressure on longer-duration bonds. The yield has finished higher in each of the past 10 sessions, ...
+- [U.S. 10-year yield rises above 5.15% on new copper import tariff](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36698cfc2e48b5879190e432ca919c&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687832-us-10-year-yield-rises-above-515-on-new-copper-import-tariff&c=15655200776039936877&mkt=en-us)  
+  <sub>Seeking Alpha, 8h ago</sub>  
+  The U.S. 10-year Treasury yield (US10Y) climbed seven basis points to 5.15% Thursday morning after Washington announced a 15% tariff on refined copper imports that takes effect tomorrow.
+- [债券指数ETF-iShares Barclays 1-3年国收涨0.05%，成交额5.47亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36698cfc2e48b5879190e432ca919c&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhpu0524188.shtml&c=4940173208205160870&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，债券指数ETF-iShares Barclays 1-3年国（SHY）收跌0.01%，报81.11美元，成交额3.61亿美元，市值261.99亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，债券指数ETF-iShares Barclays 1-3年国（SHY）收涨0.05%，报81.15美元，成交额5.47亿美元，市值262.11亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -3359,13 +3403,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 81.15 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 81.23 (-0.1%), 50d 81.36 (-0.3%), 200d 81.80 (-0.8%); 50d below 200d
-Momentum: RSI(14) 43.6 | MACD -0.070 vs signal -0.055 (histogram -0.015)
-Returns: 1d +0.1% | 5d +0.1% | 1m -0.5% | 3m -0.1%
-52-week range: 81.05 - 83.18 (now 4.9% of the way up)
+Last close 81.09 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 81.23 (-0.2%), 50d 81.36 (-0.3%), 200d 81.79 (-0.9%); 50d below 200d
+Momentum: RSI(14) 40.2 | MACD -0.073 vs signal -0.059 (histogram -0.014)
+Returns: 1d -0.1% | 5d +0.0% | 1m -0.1% | 3m -0.0%
+52-week range: 81.05 - 83.18 (now 1.8% of the way up)
 Volatility: ATR(14) 0.10 (0.1% of price) | annualised 20d 1.6%
-Volume: 0.06x the 20-day average
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -3434,10 +3478,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: UST 2Y NOTE - CHICAGO BOARD OF TRADE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 29.6% of open interest (3,976,427 contracts)
-Change on the week: +1.9% of open interest
-Crowding: 80% percentile over 52 weeks -- within its normal range
+Contract: UST 2Y NOTE - CHICAGO BOARD OF TRADE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 29.7% of open interest (3,991,883 contracts)
+Change on the week: -0.1% of open interest
+Crowding: 78% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -3446,9 +3490,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 209.30M | fund size: 16.99B
+Direction: money going out (1 month)
+Share count change: 1 week: +0.3% (70.40M) over 8d | 1 month: -0.9% (-255.47M) over 30d | 3 months: +4.4% (1.14B) over 90d
+Shares outstanding: 333.32M | fund size: 27.03B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -3460,35 +3504,32 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Corgi FTSE U.S. TIPS Bond ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351823d2a54f169f33dcc4b853cf6a&url=https%3a%2f%2fwww.barrons.com%2fmarket-data%2ffunds%2ftttt&c=6960252901472227271&mkt=en-us)  
-  <sub>Barron's, 31h ago</sub>  
-  Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed at least 15 minutes. International stock ...
-- [State Street SPDR Bloomberg 1-10 Year TIPS ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351823d2a54f169f33dcc4b853cf6a&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-spdr-bloomberg-1-10-year-tips-etf-us78468r8613&c=9051636560344281816&mkt=en-us)  
-  <sub>Insider, 31h ago</sub>  
-  Live State Street SPDR Bloomberg 1-10 Year TIPS ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [iShares $ TIPS UCITS ETF USD (Acc)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351823d2a54f169f33dcc4b853cf6a&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fetfs%2ftearsheet%2fsummary%3fs%3dIDTP%3aLSE%3aUSD&c=746593439453282799&mkt=en-us)  
+- [State Street SPDR Portfolio TIPS Index ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366992b1c34d5992fbe004c4878f59&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-spdr-portfolio-tips-index-etf-us78464a6560&c=8679476136650955556&mkt=en-us)  
+  <sub>Business Insider, 25h ago</sub>  
+  Latest quote: 24.31 0.00 (0.00%) No data available Try again later Snapshot Updated Dec 30, 2026 04:43:56 PM ET Historical Prices No data available Try again later ...
+- [iShares iBonds 1-5 Year TIPS Ladder ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366992b1c34d5992fbe004c4878f59&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-ibonds-1-5-year-tips-ladder-etf-us46438g5137&c=13214221100969213158&mkt=en-us)  
+  <sub>Business Insider, 30h ago</sub>  
+  iShares iBonds 1-5 Year TIPS Ladder ETF price chart Latest quote: 24.41-0.02 (-0.08%) No data available Try again later Snapshot Updated Dec 30, 2026 11:20:40 AM ET Historical Prices No data available ...
+- [Capital TIP Customized Taiwan Semiconductor Dividend Yield ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366992b1c34d5992fbe004c4878f59&url=https%3a%2f%2fwww.wsj.com%2fmarket-data%2fquotes%2fetf%2fTW%2f00927&c=16115439486539934622&mkt=en-us)  
+  <sub>Wall Street Journal, 27h ago</sub>  
+  No news for 00927 in the past two years. Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed ...
+- [iShares $ TIPS UCITS ETF USD (Acc)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366992b1c34d5992fbe004c4878f59&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fetfs%2ftearsheet%2fsummary%3fs%3dIDTP%3aLSE%3aUSD&c=746593439453282799&mkt=en-us)  
   <sub>Financial Times, 10h ago</sub>  
   The investment objective of this Fund is to provide investors with a total return, taking into account both capital and income returns, which reflects the return of the Bloomberg US Government ...
-- [Amundi US TIPS UCITS ETF Acc](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351823d2a54f169f33dcc4b853cf6a&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fetfs%2ftearsheet%2fsummary%3fs%3dTIPA%3aLSE%3aUSD&c=9503055235564820786&mkt=en-us)  
-  <sub>FT Markets, 32h ago</sub>  
-  Pricing for ETFs is the latest price and not "real time". Share price information may be rounded up/down and therefore not entirely accurate. FT is not responsible for any use of content by you ...
-- [PIMCO 15+ Year U.S. TIPS Index Exchange-Traded Fund](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351823d2a54f169f33dcc4b853cf6a&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fpimco-15-year-us-tips-index-exchange-traded-fund-us72201r3049&c=13138878103676909192&mkt=en-us)  
-  <sub>Insider, 10h ago</sub>  
-  Live PIMCO 15+ Year U.S. TIPS Index Exchange-Traded Fund price, chart, historical prices and fund holdings from Markets Insider.
-- [今日最夯 ETF／PCB 族群跌深反彈 009828 放量大漲6.5%](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351823d2a54f169f33dcc4b853cf6a&url=https%3a%2f%2fmoney.udn.com%2fmoney%2fstory%2f5618%2f9969426&c=2870584504908990995&mkt=en-us)  
-  <sub>經濟日報, 26h ago</sub>  
-  009828追蹤NYSE TIP 台日韓PCB指數，在9月2日掛牌之後，歷經風風雨雨，參與AI族群這波急漲及暴跌，在10月7日最高衝到11.51元，隨後一路下殺，最低跌到11月23日的5.66元，在一個半月內從價格快速腰斬，12月4日急速反彈到8元以上，但之後又陷入震盪整理；規模同樣大起大落，最新規模來到104.9億元。
+- [5年奪智財最高級！日月光通過TIPS AAA驗證 吳田玉點出AI封測關鍵](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366992b1c34d5992fbe004c4878f59&url=https%3a%2f%2ftw.stock.yahoo.com%2fnews%2f5%25E5%25B9%25B4%25E5%25A5%25AA%25E6%2599%25BA%25E8%25B2%25A1%25E6%259C%2580%25E9%25AB%2598%25E7%25B4%259A-%25E6%2597%25A5%25E6%259C%2588%25E5%2585%2589%25E9%2580%259A%25E9%2581%258Etips-aaa%25E9%25A9%2597%25E8%25AD%2589-%25E5%2590%25B3%25E7%2594%25B0%25E7%258E%2589%25E9%25BB%259E%25E5%2587%25BAai%25E5%25B0%2581%25E6%25B8%25AC%25E9%2597%259C%25E9%258D%25B5-065424233.html&c=4006376237043160535&mkt=en-us)  
+  <sub>tw.stock, 23h ago</sub>  
+  封測龍頭日月光半導體2026年通過「台灣智慧財產管理制度（TIPS）」最高等級AAA級驗證，自2021年導入、2024年取得AA級後，耗時5年攻頂。 執行長吳田玉指出，隨人工智慧（AI）推動先進封測演進，技術優勢讓企業走得快，唯有信任能與客戶攜手走得遠。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -3498,13 +3539,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 104.07 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 104.42 (-0.3%), 50d 105.17 (-1.1%), 200d 107.64 (-3.3%); 50d below 200d
-Momentum: RSI(14) 38.8 | MACD -0.276 vs signal -0.247 (histogram -0.030)
-Returns: 1d +0.0% | 5d -0.1% | 1m -1.5% | 3m +0.0%
-52-week range: 103.90 - 111.88 (now 2.1% of the way up)
-Volatility: ATR(14) 0.31 (0.3% of price) | annualised 20d 3.2%
-Volume: 0.07x the 20-day average
+Last close 103.56 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 104.39 (-0.8%), 50d 105.13 (-1.5%), 200d 107.60 (-3.8%); 50d below 200d
+Momentum: RSI(14) 31.8 | MACD -0.322 vs signal -0.263 (histogram -0.059)
+Returns: 1d -0.4% | 5d -0.7% | 1m -0.7% | 3m -0.7%
+52-week range: 103.56 - 111.88 (now 0.0% of the way up)
+Volatility: ATR(14) 0.32 (0.3% of price) | annualised 20d 3.4%
+Volume: 0.09x the 20-day average
 ```
 
 </details>
@@ -3573,10 +3614,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: UST 10Y NOTE - CHICAGO BOARD OF TRADE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 41.4% of open interest (6,300,708 contracts)
-Change on the week: -1.2% of open interest
-Crowding: 10% percentile over 52 weeks -- a crowded short by the standards of the past year
+Contract: UST 10Y NOTE - CHICAGO BOARD OF TRADE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 42.9% of open interest (6,284,659 contracts)
+Change on the week: -1.5% of open interest
+Crowding: 2% percentile over 52 weeks -- a crowded short by the standards of the past year
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -3585,9 +3626,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 177.70M | fund size: 18.49B
+Direction: money going out (1 month)
+Share count change: 1 week: +0.5% (66.55M) over 8d | 1 month: -1.0% (-139.16M) over 30d | 3 months: -4.7% (-705.70M) over 90d
+Shares outstanding: 137.48M | fund size: 14.24B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -3599,29 +3640,32 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [US Treasury yields hit near four-week high amid Cuba, Middle East tensions — but options traders bet on a reversal](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182066384642aaf1121cfc1931aa&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fus-treasury-yields-hit-near-four-week-high-amid-cuba-middle-east-tensions-but-options-traders-bet-on-a-reversal%2far-AA2kA6y8&c=9089399801137895236&mkt=en-us)  
-  <sub>Asianet Newsable on MSN, 17h ago</sub>  
-  The yield on the benchmark 10-year U.S. Treasury note was hovering around 5.068% at the time of writing, after briefly climbing to 5.105% on Tuesday, according to LSEG data.
-- [The 7-Year Auction's Weak Demand Was a Price Signal, Not a Buyers' Strike](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182066384642aaf1121cfc1931aa&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fthe-7-year-auctions-weak-demand-was-a-price-signal-not-a-buyers-strike-2612%2f&c=18348944609245806834&mkt=en-us)  
-  <sub>ainvest, 17h ago</sub>  
-  Treasury's $44B seven-year auction cleared at 4.985% with 2.30 bid-to-cover, weakest since Dec. 2021, as indirect bidders fell to 50.5%.
-- [TLT Holds $79.19 Support, Eyes $81.37 Resistance](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182066384642aaf1121cfc1931aa&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f14%2fTrading_Systems_Reacting_to_TLT_Volatility_123026071202_1798632723.html&c=8769637381552146970&mkt=en-us)  
-  <sub>Stock Traders Daily, 10h ago</sub>  
-  TLT held long-term support at $79.19 and is moving toward resistance at $81.37. Mixed signals across timeframes. Dec 29 analysis.
-- [Treasury options activity heats up on bets for 20-bp yield drop - report](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35182066384642aaf1121cfc1931aa&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687315-treasury-options-activity-heats-up-on-bets-for-20-bp-yield-drop---report&c=9330100019640050729&mkt=en-us)  
-  <sub>Seeking Alpha, 28h ago</sub>  
-  Bloomberg reports traders bought nearly 50,000 February 2027 10-year Treasury calls in a $9.4 million bet on a roughly 20-basis-point yield drop.
+- [Amplify TLT US Treasury 12% option income ETF declares $0.206 dividend](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699022e04b8e98ff126244e4bd29&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2famplify-tlt-us-treasury-12-option-income-etf-declares-0206-dividend%2far-AA2kCCa8&c=12184867302956039574&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 31h ago</sub>  
+  Amplify TLT US Treasury 12% Option Income ETF (TLTP) declares $0.206/share monthly dividend. Payable Dec. 31; for shareholders of record Dec. 30; ex-div Dec. 30. See TLTP Dividend Scorecard, Yield ...
+- [US 10-year yield rises above 5.15% on new copper import tariff](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699022e04b8e98ff126244e4bd29&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fus-10-year-yield-rises-above-515-on-new-copper-import-tariff%2far-AA2kGDmN&c=757511669512503181&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 8h ago</sub>  
+  The U.S. 10-year Treasury yield (US10Y) climbed seven basis points to 5.15% Thursday morning after Washington announced a 15% tariff on refined copper imports that takes effect tomorrow. Moreover, the ...
+- [iShares TLT Premium Income+ ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699022e04b8e98ff126244e4bd29&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-20-year-treasury-bond-buywrite-strategy-etf-us46436e3383&c=13955970647221592002&mkt=en-us)  
+  <sub>Insider, 31h ago</sub>  
+  Live iShares TLT Premium Income+ ETF price, chart, historical prices and fund holdings from Markets Insider.
+- [Amplify TLT U.S. Treasury 12% Option Income ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699022e04b8e98ff126244e4bd29&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2famplify-tlt-us-treasury-12percent-option-income-etf-us0321085161&c=9348989439065450400&mkt=en-us)  
+  <sub>Business Insider, 17h ago</sub>  
+  Amplify TLT U.S. Treasury 12% Option Income ETF price chart Latest quote: 19.15 +0.40 (+2.13%) No data available Try again later Snapshot Updated Dec 31, 2026 12:24:34 AM ET Historical Prices No data ...
+- [The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36699022e04b8e98ff126244e4bd29&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f30%2fthe-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors%2f&c=5488640378479157597&mkt=en-us)  
+  <sub>24/7 Wall St., 28h ago</sub>  
+  Stocks keep climbing while Treasurys pay more than the S&P 500 earns. Morgan Stanley's Andrew Sheets says that gap leaves one thing standing between investors and a painful repricing, and retirees ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -3631,13 +3675,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 79.38 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 80.54 (-1.4%), 50d 80.84 (-1.8%), 200d 83.07 (-4.4%); 50d below 200d
-Momentum: RSI(14) 37.7 | MACD -0.344 vs signal -0.144 (histogram -0.200)
-Returns: 1d -0.1% | 5d -0.6% | 1m -2.6% | 3m +2.1%
-52-week range: 77.11 - 90.82 (now 16.5% of the way up)
-Volatility: ATR(14) 0.60 (0.8% of price) | annualised 20d 8.3%
-Volume: 0.08x the 20-day average
+Last close 78.21 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 80.45 (-2.8%), 50d 80.80 (-3.2%), 200d 83.02 (-5.8%); 50d below 200d
+Momentum: RSI(14) 29.8 | MACD -0.481 vs signal -0.214 (histogram -0.268)
+Returns: 1d -1.2% | 5d -2.1% | 1m -2.1% | 3m +0.6%
+52-week range: 77.11 - 90.82 (now 8.0% of the way up)
+Volatility: ATR(14) 0.63 (0.8% of price) | annualised 20d 9.4%
+Volume: 0.17x the 20-day average
 ```
 
 </details>
@@ -3654,7 +3698,7 @@ _Not available today._
 Fund type: Long Government
 Yield: 4.8%
 Credit quality: AA 100.0% | US government debt 99.6%
-Three-year record: -3.1% a year | beta to the market 2.28
+Three-year record: -2.9% a year | beta to the market 2.28
 Cost and size: expense ratio 0.15% | net assets 49.06B
 What it is made of: Bonds 99.6%, Cash 0.4%
 ```
@@ -3706,10 +3750,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: ULTRA UST BOND - CHICAGO BOARD OF TRADE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 35.5% of open interest (2,502,749 contracts)
-Change on the week: +0.7% of open interest
-Crowding: 43% percentile over 52 weeks -- within its normal range
+Contract: ULTRA UST BOND - CHICAGO BOARD OF TRADE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 35.7% of open interest (2,474,503 contracts)
+Change on the week: -0.2% of open interest
+Crowding: 38% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -3719,8 +3763,8 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 109.70M | fund size: 8.71B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 109.70M | fund size: 8.58B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -3732,23 +3776,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Slow and steady wins the race? Dollar bulls vs. chip bulls](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351858764041e98e6911c56af10c5e&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687555-slow-and-steady-wins-the-race-dollar-bulls-vs-chip-bulls&c=7788034171634563457&mkt=en-us)  
-  <sub>Seeking Alpha, 9h ago</sub>  
-  Dollar fund UUP rose from roughly $27 to $29.92 in 2026; semiconductor ETF SOXL fell roughly 11% to $37.20 from its 2025 year-end close.
-- [美元ETF-PowerShares DB收涨0.47%，成交额4589.12万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351858764041e98e6911c56af10c5e&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9473425.shtml&c=14203419956673140171&mkt=en-us)  
+- [美元ETF-PowerShares DB收涨0.13%，成交额3986.37万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669a0ea4b4731abae6a2d0b354c7f&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvq4807547.shtml&c=8130046426365371123&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，美元ETF-PowerShares DB（UUP）收涨0.47%，报29.92美元，成交额4589.12万美元，市值5.94亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，美元ETF-PowerShares DB（UUP）收涨0.13%，报29.96美元，成交额3986.37万美元，市值5.95亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -3758,13 +3799,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 29.91 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 30.03 (-0.4%), 50d 29.58 (+1.1%), 200d 28.45 (+5.1%); 50d above 200d
-Momentum: RSI(14) 51.5 | MACD 0.059 vs signal 0.128 (histogram -0.068)
-Returns: 1d -0.1% | 5d +0.8% | 1m +0.3% | 3m +3.9%
-52-week range: 26.47 - 30.50 (now 85.2% of the way up)
+Last close 30.03 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 30.03 (-0.0%), 50d 29.61 (+1.4%), 200d 28.47 (+5.5%); 50d above 200d
+Momentum: RSI(14) 54.9 | MACD 0.067 vs signal 0.116 (histogram -0.050)
+Returns: 1d +0.2% | 5d +0.9% | 1m +0.4% | 3m +3.7%
+52-week range: 26.47 - 30.50 (now 88.3% of the way up)
 Volatility: ATR(14) 0.16 (0.5% of price) | annualised 20d 11.7%
-Volume: 0.02x the 20-day average
+Volume: 0.09x the 20-day average
 ```
 
 </details>
@@ -3781,7 +3822,7 @@ _Not available today._
 Fund type: Trading--Miscellaneous
 What it holds: P/E n/a | P/B 0.00 | P/S 0.00 | 3y earnings growth n/a
 Yield: 3.1%
-Three-year record: +6.0% a year | beta to the market -13.21
+Three-year record: +6.1% a year | beta to the market -13.21
 Cost and size: expense ratio 0.75% | net assets 486.07M
 What it is made of: Cash 100.0%
 Largest holdings: Invesco Shrt-Trm Inv Gov&Agcy Instl 49.8%
@@ -3840,10 +3881,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: USD INDEX - ICE FUTURES U.S. (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 11.7% of open interest (50,343 contracts)
-Change on the week: +9.1% of open interest
-Crowding: 95% percentile over 52 weeks -- a crowded long by the standards of the past year
+Contract: USD INDEX - ICE FUTURES U.S. (positions as of 2026-12-28, published the following Friday)
+Large speculators: net long 9.9% of open interest (49,537 contracts)
+Change on the week: -1.8% of open interest
+Crowding: 90% percentile over 52 weeks -- a crowded long by the standards of the past year
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -3852,9 +3893,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +1.9% (9.17M) over 7d | 1 month: +0.3% (1.62M) over 32d | 3 months: +56.8% (176.75M) over 90d
-Shares outstanding: 16.32M | fund size: 488.11M
+Direction: money coming in (1 month)
+Share count change: 1 week: -0.4% (-1.82M) over 7d | 1 month: +0.7% (3.60M) over 30d | 3 months: +57.0% (178.03M) over 90d
+Shares outstanding: 16.32M | fund size: 490.13M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -3866,26 +3907,26 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [5 Best-Performing Country ETFs of Q4 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35180fc0244dfead6afe1beb1714dc&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fworld-indices%2farticles%2f5-best-performing-country-etfs-130000150.html&c=1814705095292223666&mkt=en-us)  
-  <sub>Yahoo Finance, 10h ago</sub>  
-  International equities have given a moderate performance this year, with Europe and China underperforming among the key economies. iShares China Large-Cap ETF FXI is off 21% this year and fell in Q4 ...
-- [欧洲ETF-Vanguard MSCI开盘下跌0.26%，报85.00美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35180fc0244dfead6afe1beb1714dc&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2fkpgg%2f2026-12-29%2fdoc-inkfvnte1702138.shtml&c=2296095714851925773&mkt=en-us)  
-  <sub>新浪财经, 24h ago</sub>  
-  欧洲ETF-Vanguard MSCI（VGK）周二美股开盘下跌0.26%，报85.00美元。欧洲ETF-Vanguard MSCI当前市值约为298.94亿美元。 此前一个交易日，欧洲ETF-Vanguard MSCI收盘下跌0.46%，报83.64美元。过去5个交易日，欧洲ETF-Vanguard MSCI累计上涨2.05%。年初至今，欧洲ETF-Vanguard MSCI累计上涨0.80%。
-- [欧洲ETF-Vanguard MSCI收跌0.57%，成交额1.49亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35180fc0244dfead6afe1beb1714dc&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqs5278584.shtml&c=9112186405257611904&mkt=en-us)  
+- [ENOR: Still Cheap, But Growth Tailwinds May Fade](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366982a8fb46d29b6bf5aa98924351&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981252-enor-still-cheap-but-growth-tailwinds-may-fade-downgrade&c=1988246984204510502&mkt=en-us)  
+  <sub>Seeking Alpha, 13h ago</sub>  
+  ENOR trades at 10x earnings, 25% below diversified Europe, while gas realizations may fall and confidence has declined for five straight quarters.
+- [Can European Shares Lock In Their Best Monthly Run Since April, and What Is at Stake for the Vanguard FTSE Europe ETF (NYSEARCA:VGK)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366982a8fb46d29b6bf5aa98924351&url=https%3a%2f%2fkalkine.com.au%2fnews%2fgeneral-news%2fcan-european-shares-lock-in-their-best-monthly-run-since-april-and-what-is-at-stake-for-the-vanguard-ftse-europe-etf-nysearcavgk&c=8776915470522280781&mkt=en-us)  
+  <sub>kalkine, 19h ago</sub>  
+  Can European Shares Lock In Their Best Monthly Run Since April, and What Is at Stake for the Vanguard FTSE Europe ETF (NYSEARCA:VGK)?
+- [欧洲ETF-Vanguard MSCI收跌0.55%，成交额1.43亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366982a8fb46d29b6bf5aa98924351&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhpq9050401.shtml&c=6160277597182158503&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，欧洲ETF-Vanguard MSCI（VGK）收跌0.57%，报84.73美元，成交额1.49亿美元，市值298.03亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，欧洲ETF-Vanguard MSCI（VGK）收跌0.55%，报84.26美元，成交额1.43亿美元，市值296.38亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -3895,12 +3936,12 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 84.80 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 84.74 (+0.1%), 50d 86.14 (-1.6%), 200d 87.57 (-3.2%); 50d below 200d
-Momentum: RSI(14) 48.8 | MACD -0.412 vs signal -0.640 (histogram 0.228)
-Returns: 1d +0.1% | 5d +0.9% | 1m -0.8% | 3m -2.3%
-52-week range: 79.18 - 93.19 (now 40.1% of the way up)
-Volatility: ATR(14) 0.92 (1.1% of price) | annualised 20d 16.4%
+Last close 83.94 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 84.58 (-0.8%), 50d 86.07 (-2.5%), 200d 87.57 (-4.1%); 50d below 200d
+Momentum: RSI(14) 44.5 | MACD -0.463 vs signal -0.612 (histogram 0.148)
+Returns: 1d -0.4% | 5d -0.8% | 1m -2.0% | 3m -1.8%
+52-week range: 79.18 - 93.19 (now 34.0% of the way up)
+Volatility: ATR(14) 0.91 (1.1% of price) | annualised 20d 16.0%
 Volume: 0.03x the 20-day average
 ```
 
@@ -3918,7 +3959,7 @@ _Not available today._
 Fund type: Europe Stock
 What it holds: P/E 16.03 | P/B 2.25 | P/S 1.50 | 3y earnings growth n/a
 Yield: 3.0%
-Three-year record: +13.4% a year | beta to the market 0.85
+Three-year record: +13.1% a year | beta to the market 0.85
 Cost and size: expense ratio 0.06% | net assets 36.32B
 What it is made of: Stocks 99.1%, Cash 0.6%, Other 0.3%
 Largest holdings: ASML Holding NV 3.4%, Roche Holding AG Ordinary Shares new 2.2%, HSBC Holdings PLC 1.9%, Novartis AG Registered Shares 1.9%, Shell PLC 1.8%
@@ -3961,8 +4002,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 11.2% of the fund by weight  -- thin, so read this as a fact about that slice rather than the fund
-Ratings by weight: buy 83.4% | hold 16.6% | sell 0.0% (mean 2.10 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +22.1% above the current prices
+Ratings by weight: buy 73.7% | hold 26.3% | sell 0.0% (mean 1.92 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +22.8% above the current prices
 Holdings read: ASML.AS, ROP.SW, HSBA.L, NOVN.SW, SHEL.L
 Recent rating changes among them: none reported
 ```
@@ -3978,10 +4019,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: MSCI EAFE  - ICE FUTURES U.S. (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 2.2% of open interest (487,714 contracts)
-Change on the week: +1.4% of open interest
-Crowding: 77% percentile over 52 weeks -- within its normal range
+Contract: MSCI EAFE  - ICE FUTURES U.S. (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 0.0% of open interest (486,467 contracts)
+Change on the week: -2.2% of open interest
+Crowding: 53% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -3990,9 +4031,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 282.09M | fund size: 23.92B
+Direction: money going out (1 month)
+Share count change: 1 week: -1.7% (-610.70M) over 8d | 1 month: -0.7% (-266.46M) over 30d | 3 months: -3.4% (-1.29B) over 90d
+Shares outstanding: 429.28M | fund size: 36.04B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -4004,23 +4045,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Vanguard FTSE Emerging Markets ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181558644021a41e2ff43922a419&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fvanguard-ftse-emerging-markets-index-fund-etf-shares-us9220428588&c=16767634429554103983&mkt=en-us)  
-  <sub>Insider, 9h ago</sub>  
+- [Vanguard FTSE Emerging Markets ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366987fd2a42bfb2196d5045193fa3&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fvanguard-ftse-emerging-markets-index-fund-etf-shares-us9220428588&c=16767634429554103983&mkt=en-us)  
+  <sub>Insider, 17h ago</sub>  
   Live Vanguard FTSE Emerging Markets ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [新兴市场ETF-Vanguard MSCI收跌0.13%，成交额7.8亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35181558644021a41e2ff43922a419&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqu0899890.shtml&c=12636132303320065672&mkt=en-us)  
+- [新兴市场ETF-Vanguard MSCI收跌0.52%，成交额8.37亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366987fd2a42bfb2196d5045193fa3&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhpu0519896.shtml&c=17949917465533101404&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，新兴市场ETF-Vanguard MSCI（VWO）收跌0.13%，报52.23美元，成交额7.8亿美元，市值1131.93亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，新兴市场ETF-Vanguard MSCI（VWO）收跌0.52%，报51.96美元，成交额8.37亿美元，市值1126.08亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -4030,13 +4071,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 52.39 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 53.11 (-1.4%), 50d 54.49 (-3.9%), 200d 57.75 (-9.3%); 50d below 200d
-Momentum: RSI(14) 43.2 | MACD -0.661 vs signal -0.703 (histogram 0.041)
-Returns: 1d +0.3% | 5d +0.1% | 1m -4.8% | 3m -11.7%
-52-week range: 50.62 - 61.44 (now 16.4% of the way up)
-Volatility: ATR(14) 0.81 (1.5% of price) | annualised 20d 19.9%
-Volume: 0.03x the 20-day average
+Last close 52.38 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 52.95 (-1.1%), 50d 54.37 (-3.7%), 200d 57.74 (-9.3%); 50d below 200d
+Momentum: RSI(14) 43.8 | MACD -0.661 vs signal -0.700 (histogram 0.039)
+Returns: 1d +0.8% | 5d +0.0% | 1m -5.5% | 3m -11.3%
+52-week range: 50.62 - 61.44 (now 16.3% of the way up)
+Volatility: ATR(14) 0.82 (1.6% of price) | annualised 20d 20.1%
+Volume: 0.05x the 20-day average
 ```
 
 </details>
@@ -4053,7 +4094,7 @@ _Not available today._
 Fund type: Diversified Emerging Mkts
 What it holds: P/E 4.68 | P/B 1.98 | P/S 1.65 | 3y earnings growth n/a
 Yield: 2.2%
-Three-year record: +11.5% a year | beta to the market 0.77
+Three-year record: +11.4% a year | beta to the market 0.77
 Cost and size: expense ratio 0.06% | net assets 153.36B
 What it is made of: Stocks 95.1%, Cash 4.4%, Other 0.4%, Preferred 0.0%
 Largest holdings: Taiwan Semiconductor Manufacturing Co Ltd 14.9%, Tencent Holdings Ltd 2.5%, Alibaba Group Holding Ltd Ordinary Shares 1.9%, MediaTek Inc 1.6%, China Construction Bank Corp Class H 1.0%
@@ -4097,7 +4138,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 21.9% of the fund by weight  -- thin, so read this as a fact about that slice rather than the fund
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.32 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +60.4% above the current prices
+Weighted price target: +61.8% above the current prices
 Holdings read: 2330.TW, 0700.HK, 9988.HK, 2454.TW, 00939
 Recent rating changes among them: none reported
 ```
@@ -4113,10 +4154,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: MSCI EM INDEX - ICE FUTURES U.S. (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 2.5% of open interest (1,065,944 contracts)
-Change on the week: +3.9% of open interest
-Crowding: 47% percentile over 52 weeks -- within its normal range
+Contract: MSCI EM INDEX - ICE FUTURES U.S. (positions as of 2026-12-28, published the following Friday)
+Large speculators: net long 0.8% of open interest (1,074,001 contracts)
+Change on the week: -1.8% of open interest
+Crowding: 28% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -4126,8 +4167,8 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 1.42B | fund size: 74.30B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 1.42B | fund size: 74.28B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -4139,23 +4180,26 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Global X MSCI Argentina ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35193e30104d7db426329d6e5a6662&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fglobal-x-msci-argentina-etf-us37950e2596&c=11280950104682063543&mkt=en-us)  
-  <sub>Business Insider, 31h ago</sub>  
-  Latest quote: 73.61 +0.38 (+0.52%) No data available Try again later Snapshot Updated Dec 29, 2026 10:43:01 AM ET Historical Prices No data available Try again later ...
-- [Global X MSCI Argentina ETF (ARGT)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35193e30104d7db426329d6e5a6662&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fARGT%2fnews%2f&c=12213296638074623026&mkt=en-us)  
-  <sub>Yahoo Finance, 26h ago</sub>  
-  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
+- [Global X MSCI Argentina ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a1e40e04bcc8fda0d357fc6dfb4&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fglobal-x-msci-argentina-etf-us37950e2596&c=11280950104682063543&mkt=en-us)  
+  <sub>Business Insider, 29h ago</sub>  
+  Latest quote: 71.32-1.71 (-2.34%) No data available Try again later Snapshot Updated Dec 30, 2026 01:00:01 PM ET Historical Prices No data available Try again later ...
+- [MSCI Argentina ETF declares semi-annual distribution of $0.9700](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a1e40e04bcc8fda0d357fc6dfb4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fmsci-argentina-etf-declares-semi-annual-distribution-of-0-9700%2far-AA2kCKD3&c=2286319781379519164&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 29h ago</sub>  
+  Day SEC Yield of 1.51% as of Dec. 29. Payable Jan 07; for shareholders of record Dec 30; ex-div Dec 30. More on Global X MSCI Argentina ETF ARGT: Argentina Is A Great Opportunity, But Beware The ...
+- [ARGT Rejected at $79.21 Resistance, $70.62 Support Next](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a1e40e04bcc8fda0d357fc6dfb4&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f134%2fARGT_Movement_as_an_Input_in_Quant_Signal_Sets_123026031202_1798661523.html&c=1147648523864081267&mkt=en-us)  
+  <sub>Stock Traders Daily, 27h ago</sub>  
+  ARGT was rejected at long-term resistance of $79.21 on Dec 18 and is moving toward support at $70.62. Bearish signals across all timeframes. Dec 30 analysis.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -4165,13 +4209,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 72.26 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 70.85 (+2.0%), 50d 73.59 (-1.8%), 200d 87.59 (-17.5%); 50d below 200d
-Momentum: RSI(14) 50.8 | MACD 0.161 vs signal -0.444 (histogram 0.605)
-Returns: 1d -1.1% | 5d -2.4% | 1m +1.7% | 3m -16.2%
-52-week range: 64.56 - 102.94 (now 20.1% of the way up)
-Volatility: ATR(14) 1.61 (2.2% of price) | annualised 20d 18.2%
-Volume: 0.02x the 20-day average
+Last close 71.70 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 70.87 (+1.2%), 50d 73.25 (-2.1%), 200d 87.51 (-18.1%); 50d below 200d
+Momentum: RSI(14) 48.7 | MACD 0.046 vs signal -0.359 (histogram 0.406)
+Returns: 1d +0.7% | 5d -2.4% | 1m +1.3% | 3m -15.0%
+52-week range: 64.56 - 102.94 (now 18.6% of the way up)
+Volatility: ATR(14) 1.60 (2.2% of price) | annualised 20d 20.0%
+Volume: 0.05x the 20-day average
 ```
 
 </details>
@@ -4231,8 +4275,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 49.0% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.57 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +55.0% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.61 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +55.7% above the current prices
 Holdings read: MELI, YPF, VIST, GGAL, PAM
 Recent rating changes among them:
   - MELI: 2026-11-11 UBS: main, Neutral -> Neutral
@@ -4260,8 +4304,8 @@ _Not available today._
 
 ```text
 Direction: money going out (1 month)
-Share count change: 1 week: -2.7% (-14.10M) over 7d | 1 month: -22.5% (-149.47M) over 32d | 3 months: -24.3% (-165.12M) over 90d
-Shares outstanding: 7.13M | fund size: 515.36M
+Share count change: 1 week: +1.3% (6.80M) over 7d | 1 month: -19.2% (-122.35M) over 30d | 3 months: -24.0% (-162.27M) over 90d
+Shares outstanding: 7.18M | fund size: 514.65M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -4273,7 +4317,7 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares MSCI Israel ETF (EIS)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518dbc7a4438ebfceb8b8c17b361b&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fEIS%2fnews%2f&c=6986584866186102777&mkt=en-us)  
+- [iShares MSCI Israel ETF (EIS)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669dcef934251927d5e166a27c2da&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fEIS%2fnews%2f&c=6986584866186102777&mkt=en-us)  
   <sub>Yahoo Finance, 26h ago</sub>  
   The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
 
@@ -4282,11 +4326,11 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -4296,12 +4340,12 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 111.96 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 112.19 (-0.2%), 50d 112.61 (-0.6%), 200d 121.13 (-7.6%); 50d below 200d
-Momentum: RSI(14) 49.8 | MACD 0.212 vs signal 0.024 (histogram 0.188)
-Returns: 1d -0.5% | 5d -0.2% | 1m +1.9% | 3m -7.7%
-52-week range: 101.51 - 137.69 (now 28.9% of the way up)
-Volatility: ATR(14) 1.94 (1.7% of price) | annualised 20d 25.9%
+Last close 109.99 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 112.08 (-1.9%), 50d 112.38 (-2.1%), 200d 121.07 (-9.2%); 50d below 200d
+Momentum: RSI(14) 45.1 | MACD -0.010 vs signal 0.011 (histogram -0.021)
+Returns: 1d -1.4% | 5d -2.8% | 1m -2.6% | 3m -9.3%
+52-week range: 101.51 - 137.69 (now 23.4% of the way up)
+Volatility: ATR(14) 1.95 (1.8% of price) | annualised 20d 26.2%
 Volume: 0.05x the 20-day average
 ```
 
@@ -4319,7 +4363,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 16.72 | P/B 2.31 | P/S 2.31 | 3y earnings growth n/a
 Yield: 1.7%
-Three-year record: +26.3% a year | beta to the market 0.90
+Three-year record: +26.4% a year | beta to the market 0.90
 Cost and size: expense ratio 0.59% | net assets 773.35M
 What it is made of: Stocks 99.7%, Cash 0.3%
 Largest holdings: Teva Pharmaceutical Industries Ltd 12.5%, Bank Leumi Le-Israel BM 8.8%, Bank Hapoalim BM 7.7%, Elbit Systems Ltd 5.4%, Tower Semiconductor Ltd 4.1%
@@ -4363,7 +4407,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 38.5% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.00 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +29.2% above the current prices
+Weighted price target: +30.5% above the current prices
 Holdings read: TEVA.TA, LUMI.TA, POLI.TA, ESLT.TA, TSEM.TA
 Recent rating changes among them:
   - TEVA.TA: 2026-11-12 Piper Sandler: main, Overweight -> Overweight
@@ -4389,8 +4433,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 2.55M | fund size: 285.50M
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 2.55M | fund size: 280.46M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -4402,20 +4446,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares MSCI Poland ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351938b07b40a8820cc646445ac188&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-poland-etf-us46429b6065&c=14039527490846282493&mkt=en-us)  
-  <sub>Business Insider, 25h ago</sub>  
-  Latest quote: 40.93 +0.44 (+1.09%) No data available Try again later Snapshot Updated Dec 29, 2026 04:30:00 PM ET Historical Prices No data available Try again later ...
+- [iShares MSCI Poland ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a1b9ce246c79ce960bca5126f94&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-poland-etf-us46429b6065&c=14039527490846282493&mkt=en-us)  
+  <sub>Business Insider, 26h ago</sub>  
+  Latest quote: 40.53-0.40 (-0.99%) No data available Try again later Snapshot Updated Dec 30, 2026 03:58:49 PM ET Historical Prices No data available Try again later ...
+- [iShares MSCI Poland ETF (EPOL)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a1b9ce246c79ce960bca5126f94&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fEPOL%2fnews%2f&c=12159709946508865067&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -4425,13 +4472,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 40.79 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 40.25 (+1.3%), 50d 41.91 (-2.7%), 200d 41.25 (-1.1%); 50d above 200d
-Momentum: RSI(14) 50.7 | MACD -0.399 vs signal -0.673 (histogram 0.273)
-Returns: 1d -0.3% | 5d +2.8% | 1m -0.4% | 3m -8.0%
-52-week range: 34.48 - 45.76 (now 55.9% of the way up)
-Volatility: ATR(14) 0.66 (1.6% of price) | annualised 20d 26.8%
-Volume: 0.01x the 20-day average
+Last close 40.43 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 40.15 (+0.7%), 50d 41.83 (-3.3%), 200d 41.27 (-2.0%); 50d above 200d
+Momentum: RSI(14) 48.1 | MACD -0.372 vs signal -0.616 (histogram 0.244)
+Returns: 1d -0.2% | 5d +0.7% | 1m -3.8% | 3m -6.5%
+52-week range: 34.48 - 45.76 (now 52.7% of the way up)
+Volatility: ATR(14) 0.65 (1.6% of price) | annualised 20d 26.9%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -4448,8 +4495,8 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 11.26 | P/B 1.98 | P/S 1.33 | 3y earnings growth n/a
 Yield: 3.6%
-Three-year record: +26.3% a year | beta to the market 0.89
-Cost and size: expense ratio 0.59% | net assets 1.27B
+Three-year record: +27.2% a year | beta to the market 0.89
+Cost and size: expense ratio 0.53% | net assets 1.27B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: PKO Bank Polski SA 14.1%, Orlen SA 9.9%, Allegro.EU SA Ordinary Shares 8.1%, Bank Polska Kasa Opieki SA 5.8%, Powszechny Zaklad Ubezpieczen SA 5.0%
 Sector mix: Financial services 41.2%, Consumer cyclical 18.4%, Energy 10.4%, Basic materials 7.0%
@@ -4492,7 +4539,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 42.8% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 2.12 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +8.6% above the current prices
+Weighted price target: +9.1% above the current prices
 Holdings read: PKO.WA, PKN.WA, ALE.WA, PEO.WA, PZU.WA
 Recent rating changes among them: none reported
 ```
@@ -4515,8 +4562,8 @@ _Not available today._
 
 ```text
 Direction: money coming in (1 month)
-Share count change: 1 week: -3.8% (-50.31M) over 7d | 1 month: +22.4% (234.17M) over 32d | 3 months: +64.4% (500.50M) over 90d
-Shares outstanding: 31.32M | fund size: 1.28B
+Share count change: 1 week: -3.3% (-43.29M) over 7d | 1 month: +23.3% (236.81M) over 30d | 3 months: +61.2% (475.15M) over 90d
+Shares outstanding: 30.95M | fund size: 1.25B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -4528,29 +4575,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [What You Own When You Buy Australia](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351905c6d6407a8f56a7a76a635caf&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fwhat-you-own-when-you-buy-australia-2612%2f&c=13066504501633970282&mkt=en-us)  
-  <sub>ainvest, 13h ago</sub>  
-  Australia’s ASX 200 nears record highs despite an 8.5% housing slump, as banks 861045-- and miners dominate the index. CBA trades at 3.7 times book and 25.1 times earnings, buoyed by compulsory ...
-- [iShares MSCI Australia ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351905c6d6407a8f56a7a76a635caf&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-australia-etf-us4642861037&c=14460139732865322138&mkt=en-us)  
-  <sub>Insider, 12h ago</sub>  
+- [iShares MSCI Australia ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669f848464f3bba276950b1e6a5df&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-australia-etf-us4642861037&c=14460139732865322138&mkt=en-us)  
+  <sub>Insider, 10h ago</sub>  
   Live iShares MSCI Australia ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [EWA Breaks Below $26.87 Support](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351905c6d6407a8f56a7a76a635caf&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f1%2fEWA_Movement_Within_Algorithmic_Entry_Frameworks_122926081202_1798593123.html&c=5460261254160970851&mkt=en-us)  
-  <sub>Stock Traders Daily, 22h ago</sub>  
-  EWA broke below long-term support at $26.87; that level now acts as resistance. Mixed signals across timeframes. Dec 29 analysis.
-- [澳大利亚ETF-iShares MSCI收跌0.11%，成交额6139.02万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351905c6d6407a8f56a7a76a635caf&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9462244.shtml&c=1523725516495894800&mkt=en-us)  
-  <sub>新浪财经, 23h ago</sub>  
-  12月30日，澳大利亚ETF-iShares MSCI（EWA）收跌0.11%，报27.14美元，成交额6139.02万美元，市值11.72亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+- [澳大利亚ETF-iShares MSCI收跌0.96%，成交额7310万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669f848464f3bba276950b1e6a5df&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvu1004765.shtml&c=4349675846244177714&mkt=en-us)  
+  <sub>新浪财经, 16h ago</sub>  
+  12月31日，澳大利亚ETF-iShares MSCI（EWA）收跌0.96%，报26.88美元，成交额7310万美元，市值11.61亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -4560,13 +4601,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 27.12 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 27.29 (-0.7%), 50d 28.15 (-3.7%), 200d 28.76 (-5.7%); 50d below 200d
-Momentum: RSI(14) 46.2 | MACD -0.335 vs signal -0.433 (histogram 0.098)
-Returns: 1d -0.1% | 5d +1.7% | 1m -2.9% | 3m -4.2%
-52-week range: 25.60 - 30.43 (now 31.4% of the way up)
-Volatility: ATR(14) 0.36 (1.3% of price) | annualised 20d 22.0%
-Volume: 0.06x the 20-day average
+Last close 26.76 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 27.18 (-1.5%), 50d 28.10 (-4.8%), 200d 28.75 (-6.9%); 50d below 200d
+Momentum: RSI(14) 41.9 | MACD -0.344 vs signal -0.418 (histogram 0.074)
+Returns: 1d -0.4% | 5d -0.8% | 1m -5.3% | 3m -4.4%
+52-week range: 25.60 - 30.43 (now 24.1% of the way up)
+Volatility: ATR(14) 0.35 (1.3% of price) | annualised 20d 20.9%
+Volume: 0.12x the 20-day average
 ```
 
 </details>
@@ -4583,7 +4624,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 20.12 | P/B 2.82 | P/S 3.29 | 3y earnings growth n/a
 Yield: 3.0%
-Three-year record: +7.1% a year | beta to the market 0.96
+Three-year record: +7.2% a year | beta to the market 0.96
 Cost and size: expense ratio 0.50% | net assets 1.22B
 What it is made of: Stocks 99.4%, Cash 0.6%
 Largest holdings: Commonwealth Bank of Australia 14.0%, BHP Group Ltd 13.9%, Westpac Banking Corp 6.1%, ANZ Group Holdings Ltd 5.8%, National Australia Bank Ltd 5.7%
@@ -4626,8 +4667,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 45.5% of the fund by weight
-Ratings by weight: buy 30.6% | hold 25.3% | sell 44.1% (mean 3.46 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: -6.3% above the current prices
+Ratings by weight: buy 49.8% | hold 0.0% | sell 50.2% (mean 3.65 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: -5.7% above the current prices
 Holdings read: CBA.AX, BHP.AX, WBC.AX, ANZ.AX, NAB.AX
 Recent rating changes among them: none reported
 ```
@@ -4649,9 +4690,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 63.60M | fund size: 1.72B
+Direction: money coming in (1 month)
+Share count change: 1 week: -4.1% (-51.41M) over 8d | 1 month: +0.8% (9.09M) over 30d | 3 months: -3.8% (-48.09M) over 90d
+Shares outstanding: 45.13M | fund size: 1.21B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -4663,20 +4704,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [加拿大ETF-iShares MSCI收跌0.14%，成交额1.62亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190118864f74a29ffb7c4da9dc0e&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqs5288144.shtml&c=13027943228202072648&mkt=en-us)  
+- [iShares MSCI Canada ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669f599684624b5612e6347182522&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-canada-etf-us4642865095&c=5831857821723746335&mkt=en-us)  
+  <sub>Insider, 10h ago</sub>  
+  Live iShares MSCI Canada ETF price, chart, historical prices and fund holdings from Markets Insider.
+- [加拿大ETF-iShares MSCI收跌0.64%，成交额7511.54万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669f599684624b5612e6347182522&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhpu0530809.shtml&c=12832795164392585646&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，加拿大ETF-iShares MSCI（EWC）收跌0.14%，报57.95美元，成交额1.62亿美元，市值75.62亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，加拿大ETF-iShares MSCI（EWC）收跌0.64%，报57.58美元，成交额7511.54万美元，市值75.14亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -4686,13 +4730,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 58.10 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 57.52 (+1.0%), 50d 58.68 (-1.0%), 200d 58.72 (-1.1%); 50d below 200d
-Momentum: RSI(14) 53.5 | MACD -0.156 vs signal -0.397 (histogram 0.241)
-Returns: 1d +0.3% | 5d +1.6% | 1m +0.8% | 3m -0.5%
-52-week range: 53.21 - 62.64 (now 51.9% of the way up)
-Volatility: ATR(14) 0.69 (1.2% of price) | annualised 20d 16.1%
-Volume: 0.02x the 20-day average
+Last close 57.41 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 57.43 (-0.0%), 50d 58.60 (-2.0%), 200d 58.73 (-2.2%); 50d below 200d
+Momentum: RSI(14) 47.8 | MACD -0.187 vs signal -0.362 (histogram 0.175)
+Returns: 1d -0.3% | 5d -0.5% | 1m -0.8% | 3m -1.5%
+52-week range: 53.21 - 62.64 (now 44.5% of the way up)
+Volatility: ATR(14) 0.68 (1.2% of price) | annualised 20d 15.3%
+Volume: 0.01x the 20-day average
 ```
 
 </details>
@@ -4753,7 +4797,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 28.0% of the fund by weight
 Ratings by weight: buy 87.0% | hold 13.0% | sell 0.0% (mean 2.17 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +7.9% above the current prices
+Weighted price target: +9.9% above the current prices
 Holdings read: RY, TD, SHOP, BMO.TO, ENB.TO
 Recent rating changes among them:
   - RY: 2025-08-29 Argus Research: main, Buy -> Buy
@@ -4781,8 +4825,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 94.80M | fund size: 5.51B
+Share count change: 1 week: -3.4% (-261.83M) over 8d | 1 month: -0.2% (-12.07M) over 30d | 3 months: +12.7% (845.73M) over 90d
+Shares outstanding: 130.93M | fund size: 7.52B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -4801,11 +4845,11 @@ _No news found for this one today._
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -4815,13 +4859,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 50.53 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 50.40 (+0.3%), 50d 51.07 (-1.0%), 200d 51.19 (-1.3%); 50d below 200d
-Momentum: RSI(14) 50.0 | MACD -0.122 vs signal -0.290 (histogram 0.167)
-Returns: 1d -0.1% | 5d +0.7% | 1m -1.2% | 3m +1.1%
-52-week range: 46.79 - 54.72 (now 47.2% of the way up)
-Volatility: ATR(14) 0.73 (1.4% of price) | annualised 20d 21.1%
-Volume: 0.00x the 20-day average
+Last close 49.88 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 50.32 (-0.9%), 50d 51.04 (-2.3%), 200d 51.19 (-2.6%); 50d below 200d
+Momentum: RSI(14) 45.6 | MACD -0.162 vs signal -0.266 (histogram 0.104)
+Returns: 1d -1.1% | 5d -2.2% | 1m -2.6% | 3m +1.0%
+52-week range: 46.79 - 54.72 (now 39.0% of the way up)
+Volatility: ATR(14) 0.73 (1.5% of price) | annualised 20d 21.3%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -4838,7 +4882,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 16.08 | P/B 2.82 | P/S 2.95 | 3y earnings growth n/a
 Yield: 3.5%
-Three-year record: +11.6% a year | beta to the market 1.10
+Three-year record: +11.7% a year | beta to the market 1.10
 Cost and size: expense ratio 0.51% | net assets 1.43B
 What it is made of: Stocks 99.3%, Cash 0.7%
 Largest holdings: Spotify Technology SA 12.5%, Investor AB Class B 9.7%, Volvo AB Class B 6.8%, Atlas Copco AB Class A 6.4%, Assa Abloy AB Class B 5.1%
@@ -4882,7 +4926,7 @@ _Not available today._
 ```text
 Rolled up from the 4 largest holdings, 30.8% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.98 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +5.2% above the current prices
+Weighted price target: +5.4% above the current prices
 Holdings read: SPOT, VOLV-B.ST, ATCO-A.ST, ASSA-B.ST
 Recent rating changes among them:
   - SPOT: 2026-10-23 Morgan Stanley: main, Overweight -> Overweight
@@ -4906,16 +4950,16 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 7.65M | fund size: 386.59M
+Direction: money coming in (1 month)
+Share count change: 1 week: -4.1% (-59.77M) over 8d | 1 month: +31.9% (342.13M) over 30d | 3 months: +90.0% (670.43M) over 90d
+Shares outstanding: 28.38M | fund size: 1.42B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
 
 **Data that was missing** (counted as 0.00, never guessed):
-- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 0 headline(s), none naming EWD)
+- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 1 headline(s), none naming EWD)
 
 ### Germany (EWG) · Sector or country — no answer, no confidence given
 
@@ -4923,23 +4967,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [European markets hold gains, Stoxx 600 on course for strongest month since April](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518e4f8fb40028464e3909328baf7&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687415-european-markets-hold-gains-stoxx-600-on-course-for-strongest-month-since-april&c=11353562783831533449&mkt=en-us)  
-  <sub>Seeking Alpha, 14h ago</sub>  
-  European stocks edge higher, with the Stoxx 600 up 0.20% to 662.7; London, Germany and France gain, while 10-year yields are mixed.
-- [德国ETF-iShares MSCI收跌0.39%，成交额2328.12万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518e4f8fb40028464e3909328baf7&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqs5302326.shtml&c=11011510294399692000&mkt=en-us)  
+- [德国ETF-iShares MSCI收跌0.17%，成交额1889.19万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669e2bf6c431abb77273cd492b8fe&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvn8943781.shtml&c=12362581730670433646&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，德国ETF-iShares MSCI（EWG）收跌0.39%，报40.76美元，成交额2328.12万美元，市值19.56亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，德国ETF-iShares MSCI（EWG）收跌0.17%，报40.69美元，成交额1889.19万美元，市值19.53亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -4949,13 +4990,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 40.95 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 40.17 (+1.9%), 50d 41.01 (-0.1%), 200d 41.80 (-2.0%); 50d below 200d
-Momentum: RSI(14) 55.3 | MACD -0.028 vs signal -0.252 (histogram 0.224)
-Returns: 1d +0.5% | 5d +1.6% | 1m +1.8% | 3m -0.9%
-52-week range: 38.08 - 44.59 (now 44.1% of the way up)
-Volatility: ATR(14) 0.51 (1.2% of price) | annualised 20d 17.6%
-Volume: 0.02x the 20-day average
+Last close 40.47 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 40.16 (+0.8%), 50d 40.98 (-1.2%), 200d 41.80 (-3.2%); 50d below 200d
+Momentum: RSI(14) 50.3 | MACD -0.038 vs signal -0.213 (histogram 0.174)
+Returns: 1d -0.5% | 5d -0.5% | 1m +0.1% | 3m -0.8%
+52-week range: 38.08 - 44.59 (now 36.8% of the way up)
+Volatility: ATR(14) 0.49 (1.2% of price) | annualised 20d 17.6%
+Volume: 0.06x the 20-day average
 ```
 
 </details>
@@ -4972,7 +5013,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 17.99 | P/B 1.86 | P/S 1.22 | 3y earnings growth n/a
 Yield: 2.1%
-Three-year record: +13.6% a year | beta to the market 0.90
+Three-year record: +13.4% a year | beta to the market 0.90
 Cost and size: expense ratio 0.49% | net assets 2.10B
 What it is made of: Stocks 99.8%, Cash 0.2%
 Largest holdings: SAP SE 11.5%, Siemens AG 11.0%, Allianz SE 10.5%, Siemens Energy AG Ordinary Shares 5.6%, Deutsche Telekom AG 5.2%
@@ -5015,7 +5056,7 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 43.8% of the fund by weight
-Ratings by weight: buy 76.0% | hold 24.0% | sell 0.0% (mean 2.01 on a 1=strong buy to 5=strong sell scale)
+Ratings by weight: buy 72.7% | hold 27.3% | sell 0.0% (mean 2.05 on a 1=strong buy to 5=strong sell scale)
 Weighted price target: +15.8% above the current prices
 Holdings read: SAP.DE, SIE.DE, ALV.DE, ENR.DE, DTE.DE
 Recent rating changes among them: none reported
@@ -5039,8 +5080,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 79.50M | fund size: 3.26B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 79.50M | fund size: 3.22B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -5052,26 +5093,26 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Italy's 95.0 Confidence Rebound Is a Services Story. EWI Is Mostly a Bank Bet.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518f1bbfa4738a974ad79abc47d8c&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fitalys-95-point-0-confidence-rebound-is-a-services-story-ewi-is-mostly-a-bank-bet-2612%2f&c=410909847997218983&mkt=en-us)  
-  <sub>ainvest, 9h ago</sub>  
-  The iShares MSCI Italy ETF EWI -- (EWI) is 45.4% banks 861045-- and 16.6% utilities/energy, limiting its exposure to the services rebound. Italy's 2027 budget lifts the deficit to 3.4% of GDP, while ...
-- [iShares MSCI Italy ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518f1bbfa4738a974ad79abc47d8c&url=https%3a%2f%2fwww.barrons.com%2fmarket-data%2ffunds%2fewi&c=10563642463261866545&mkt=en-us)  
-  <sub>Barron's, 22h ago</sub>  
+- [iShares MSCI Italy ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669eb2b014821befd1949e021e56c&url=https%3a%2f%2fwww.barrons.com%2fmarket-data%2ffunds%2fewi&c=10563642463261866545&mkt=en-us)  
+  <sub>Barron's, 31h ago</sub>  
   Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed at least 15 minutes. International stock ...
-- [意大利ETF-iShares MSCI收跌0.23%，成交额550.48万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518f1bbfa4738a974ad79abc47d8c&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqs5309435.shtml&c=96487500750967017&mkt=en-us)  
+- [iShares MSCI Italy ETF (EWI)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669eb2b014821befd1949e021e56c&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fEWI%2flatest-news%2f&c=5663603106828630729&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
+- [意大利ETF-iShares MSCI收跌0.5%，成交额667.03万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669eb2b014821befd1949e021e56c&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvq4797680.shtml&c=4077073512622863609&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，意大利ETF-iShares MSCI（EWI）收跌0.23%，报55.63美元，成交额550.48万美元，市值11.72亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，意大利ETF-iShares MSCI（EWI）收跌0.5%，报55.35美元，成交额667.03万美元，市值11.96亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -5081,12 +5122,12 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 55.62 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 55.05 (+1.0%), 50d 55.87 (-0.4%), 200d 58.23 (-4.5%); 50d below 200d
-Momentum: RSI(14) 51.7 | MACD -0.118 vs signal -0.372 (histogram 0.253)
-Returns: 1d -0.0% | 5d +0.9% | 1m +0.3% | 3m -5.3%
-52-week range: 50.70 - 63.35 (now 38.9% of the way up)
-Volatility: ATR(14) 0.77 (1.4% of price) | annualised 20d 22.0%
+Last close 54.90 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 54.97 (-0.1%), 50d 55.84 (-1.7%), 200d 58.24 (-5.7%); 50d below 200d
+Momentum: RSI(14) 47.4 | MACD -0.152 vs signal -0.331 (histogram 0.179)
+Returns: 1d -0.8% | 5d -1.2% | 1m -1.7% | 3m -4.1%
+52-week range: 50.70 - 63.35 (now 33.2% of the way up)
+Volatility: ATR(14) 0.76 (1.4% of price) | annualised 20d 22.0%
 Volume: 0.00x the 20-day average
 ```
 
@@ -5104,7 +5145,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 13.37 | P/B 1.71 | P/S 1.43 | 3y earnings growth n/a
 Yield: 3.4%
-Three-year record: +22.2% a year | beta to the market 0.89
+Three-year record: +22.1% a year | beta to the market 0.89
 Cost and size: expense ratio 0.50% | net assets 1.04B
 What it is made of: Stocks 99.7%, Cash 0.3%
 Largest holdings: UniCredit SpA 19.6%, Intesa Sanpaolo 13.4%, Enel SpA 12.2%, Generali 4.5%, Eni SpA 4.4%
@@ -5147,8 +5188,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 54.1% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.93 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +16.0% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 2.07 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +15.8% above the current prices
 Holdings read: UCG.MI, ISP.MI, ENEL.MI, G.MI, ENI.MI
 Recent rating changes among them: none reported
 ```
@@ -5170,9 +5211,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 8.55M | fund size: 475.55M
+Direction: money going out (1 month)
+Share count change: 1 week: -3.7% (-38.93M) over 8d | 1 month: -12.7% (-149.62M) over 30d | 3 months: -1.7% (-18.22M) over 90d
+Shares outstanding: 18.68M | fund size: 1.03B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -5184,23 +5225,29 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares MSCI Japan ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518d4c2f8483f80ecc8957b3330ac&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-japan-etf-us46434g8226&c=13681968954991906737&mkt=en-us)  
-  <sub>Insider, 9h ago</sub>  
+- [Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d9fa534580aaba5b46e1560d30&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981291-cuba-strike-japanese-yen-and-butterfly-effect-on-s-and-p-500&c=14184087532432675801&mkt=en-us)  
+  <sub>Seeking Alpha, 9h ago</sub>  
+  Japan's yen weakened to 162.39 per dollar, with a roughly 3% one-year yield disadvantage favoring dollar assets.
+- [iShares MSCI Japan ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d9fa534580aaba5b46e1560d30&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-japan-etf-us46434g8226&c=13681968954991906737&mkt=en-us)  
+  <sub>Insider, 25h ago</sub>  
   Live iShares MSCI Japan ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [日本ETF-iShares MSCI收涨0.18%，成交额2.18亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518d4c2f8483f80ecc8957b3330ac&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9433208.shtml&c=14260484588651836347&mkt=en-us)  
+- [Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d9fa534580aaba5b46e1560d30&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687728-asian-markets-trade-mixed-on-final-day-of-2026-as-china-pmi-stabilizes-trump-sets-15-copper-tariff&c=7171882844660033273&mkt=en-us)  
+  <sub>Seeking Alpha, 17h ago</sub>  
+  Asian equity markets traded mixed on Thursday, the final trading day of 2026, with exchanges in Japan and South Korea closed for year-end holidays while investors digested fresh U.S. tariff ...
+- [日本ETF-iShares MSCI收涨0.13%，成交额2.28亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d9fa534580aaba5b46e1560d30&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhpq9051435.shtml&c=11219577686583872646&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，日本ETF-iShares MSCI（EWJ）收涨0.18%，报89.66美元，成交额2.18亿美元，市值225亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，日本ETF-iShares MSCI（EWJ）收涨0.13%，报89.78美元，成交额2.28亿美元，市值225.3亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -5210,13 +5257,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 90.12 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 88.96 (+1.3%), 50d 90.24 (-0.1%), 200d 92.04 (-2.1%); 50d below 200d
-Momentum: RSI(14) 53.9 | MACD -0.093 vs signal -0.477 (histogram 0.384)
-Returns: 1d +0.5% | 5d +0.7% | 1m +0.2% | 3m -7.5%
-52-week range: 80.74 - 99.32 (now 50.5% of the way up)
-Volatility: ATR(14) 1.23 (1.4% of price) | annualised 20d 20.8%
-Volume: 0.05x the 20-day average
+Last close 89.86 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 88.87 (+1.1%), 50d 90.12 (-0.3%), 200d 92.06 (-2.4%); 50d below 200d
+Momentum: RSI(14) 52.8 | MACD -0.054 vs signal -0.397 (histogram 0.343)
+Returns: 1d +0.1% | 5d +0.0% | 1m -1.1% | 3m -7.7%
+52-week range: 80.74 - 99.32 (now 49.1% of the way up)
+Volatility: ATR(14) 1.18 (1.3% of price) | annualised 20d 20.7%
+Volume: 0.09x the 20-day average
 ```
 
 </details>
@@ -5293,10 +5340,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: NIKKEI STOCK AVERAGE YEN DENOM - CHICAGO MERCANTILE EXCHANGE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 1.3% of open interest (20,591 contracts)
-Change on the week: -8.0% of open interest
-Crowding: 30% percentile over 52 weeks -- within its normal range
+Contract: NIKKEI STOCK AVERAGE YEN DENOM - CHICAGO MERCANTILE EXCHANGE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net long 0.8% of open interest (21,690 contracts)
+Change on the week: -0.6% of open interest
+Crowding: 28% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -5305,9 +5352,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 227.85M | fund size: 20.53B
+Direction: money going out (1 month)
+Share count change: 1 week: -1.1% (-252.08M) over 8d | 1 month: -1.1% (-251.39M) over 30d | 3 months: +11.6% (2.44B) over 90d
+Shares outstanding: 260.35M | fund size: 23.39B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -5319,20 +5366,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares MSCI Switzerland ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518e9a764492c9fca3ee563f97d5f&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-switzerland-etf-us4642867497&c=8741580649413279556&mkt=en-us)  
-  <sub>Insider, 8h ago</sub>  
-  Live iShares MSCI Switzerland ETF price, chart, historical prices and fund holdings from Markets Insider.
+- [iShares MSCI Switzerland ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669e620b741c79eeef95d193d1b15&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-switzerland-etf-us4642867497&c=8741580649413279556&mkt=en-us)  
+  <sub>Business Insider, 12h ago</sub>  
+  Latest quote: 62.24 0.00 (0.00%) No data available Try again later Snapshot Updated Dec 31, 2026 05:17:33 AM ET Historical Prices No data available Try again later ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -5342,13 +5389,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 62.63 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 62.32 (+0.5%), 50d 63.33 (-1.1%), 200d 62.00 (+1.0%); 50d above 200d
-Momentum: RSI(14) 50.8 | MACD -0.171 vs signal -0.345 (histogram 0.174)
-Returns: 1d +0.1% | 5d +0.7% | 1m -1.3% | 3m +5.9%
-52-week range: 56.31 - 66.56 (now 61.7% of the way up)
-Volatility: ATR(14) 0.67 (1.1% of price) | annualised 20d 15.9%
-Volume: 0.01x the 20-day average
+Last close 61.83 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 62.20 (-0.6%), 50d 63.30 (-2.3%), 200d 62.01 (-0.3%); 50d above 200d
+Momentum: RSI(14) 44.9 | MACD -0.224 vs signal -0.326 (histogram 0.102)
+Returns: 1d -0.7% | 5d -1.2% | 1m -2.0% | 3m +5.1%
+52-week range: 56.31 - 66.56 (now 53.9% of the way up)
+Volatility: ATR(14) 0.66 (1.1% of price) | annualised 20d 15.1%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -5365,7 +5412,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 26.89 | P/B 4.56 | P/S 2.95 | 3y earnings growth n/a
 Yield: 1.7%
-Three-year record: +11.7% a year | beta to the market 0.79
+Three-year record: +11.1% a year | beta to the market 0.79
 Cost and size: expense ratio 0.50% | net assets 3.13B
 What it is made of: Stocks 99.1%, Cash 0.9%
 Largest holdings: Roche Holding AG Ordinary Shares new 14.9%, Novartis AG Registered Shares 12.1%, Nestle SA 11.6%, UBS Group AG Registered Shares 5.5%, Zurich Insurance Group AG 4.5%
@@ -5408,8 +5455,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 48.7% of the fund by weight
-Ratings by weight: buy 65.9% | hold 34.1% | sell 0.0% (mean 2.44 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +2.4% above the current prices
+Ratings by weight: buy 58.7% | hold 41.3% | sell 0.0% (mean 2.45 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +2.6% above the current prices
 Holdings read: ROP.SW, NOVN.SW, NESN.SW, UBSG.SW, ZURN.SW
 Recent rating changes among them:
   - UBSG.SW: 2026-04-20 Barclays: up, Underweight -> Equal-Weight
@@ -5434,8 +5481,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 28.62M | fund size: 1.79B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 28.62M | fund size: 1.77B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -5454,11 +5501,11 @@ _No news found for this one today._
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -5468,13 +5515,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 61.53 (bar of 2026-12-29), from 501 daily bars
-Trend: vs 20d SMA 60.85 (+1.1%), 50d 62.44 (-1.5%), 200d 65.07 (-5.4%); 50d below 200d
-Momentum: RSI(14) 50.9 | MACD -0.207 vs signal -0.535 (histogram 0.329)
-Returns: 1d -0.7% | 5d +0.4% | 1m +0.9% | 3m -10.3%
-52-week range: 55.33 - 71.61 (now 38.1% of the way up)
-Volatility: ATR(14) 0.89 (1.4% of price) | annualised 20d 18.6%
-Volume: 0.11x the 20-day average
+Last close 61.12 (bar of 2026-12-30), from 501 daily bars
+Trend: vs 20d SMA 60.86 (+0.4%), 50d 62.37 (-2.0%), 200d 65.08 (-6.1%); 50d below 200d
+Momentum: RSI(14) 48.2 | MACD -0.194 vs signal -0.467 (histogram 0.273)
+Returns: 1d -0.7% | 5d +0.1% | 1m +0.5% | 3m -9.8%
+52-week range: 55.33 - 71.61 (now 35.6% of the way up)
+Volatility: ATR(14) 0.86 (1.4% of price) | annualised 20d 18.7%
+Volume: 0.09x the 20-day average
 ```
 
 </details>
@@ -5491,7 +5538,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 17.65 | P/B 2.45 | P/S 1.75 | 3y earnings growth n/a
 Yield: 4.7%
-Three-year record: +14.6% a year | beta to the market 1.11
+Three-year record: +14.3% a year | beta to the market 1.11
 Cost and size: expense ratio 0.50% | net assets 692.91M
 What it is made of: Stocks 99.8%, Cash 0.2%
 Largest holdings: ASML Holding NV 22.0%, ING Groep NV 8.3%, Prosus NV Ordinary Shares - Class N 4.3%, Koninklijke Ahold Delhaize NV 3.7%, ASM International NV 3.4%
@@ -5534,8 +5581,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 41.6% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.53 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +44.3% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.40 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +45.4% above the current prices
 Holdings read: ASML.AS, INGA.AS, PRX.AS, AD.AS, ASM.AS
 Recent rating changes among them: none reported
 ```
@@ -5558,15 +5605,15 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 5.55M | fund size: 341.49M
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 5.55M | fund size: 339.22M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
 
 **Data that was missing** (counted as 0.00, never guessed):
-- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 0 headline(s), none naming EWN)
+- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 1 headline(s), none naming EWN)
 
 ### Spain (EWP) · Sector or country — no answer, no confidence given
 
@@ -5574,23 +5621,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Spanish Inflation Hits Nine-Month Low in Final 2026 Estimate](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518f796224d29af0a18b329942433&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fspanish-inflation-hits-nine-month-low-in-final-2026-estimate-2612%2f&c=8690265147114015136&mkt=en-us)  
-  <sub>ainvest, 14h ago</sub>  
-  Spain's December flash CPI rose 3.5% YoY, down from 4.0% and below the 3.7% forecast, with EU-harmonised inflation at 3.4%, a nine-month low.
-- [西班牙ETF-iShares MSCI收跌0.5%，成交额1383.49万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518f796224d29af0a18b329942433&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqs5302604.shtml&c=17729564812153222421&mkt=en-us)  
+- [西班牙ETF-iShares MSCI收跌0.29%，成交额1529.83万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ef8a1d4c28bb9e934ae541f277&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvu0997992.shtml&c=9688873746581123940&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，西班牙ETF-iShares MSCI（EWP）收跌0.5%，报55.58美元，成交额1383.49万美元，市值18.88亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，西班牙ETF-iShares MSCI（EWP）收跌0.29%，报55.42美元，成交额1529.83万美元，市值18.83亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -5600,13 +5644,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 55.49 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 55.77 (-0.5%), 50d 56.99 (-2.6%), 200d 58.23 (-4.7%); 50d below 200d
-Momentum: RSI(14) 45.7 | MACD -0.492 vs signal -0.652 (histogram 0.160)
-Returns: 1d -0.2% | 5d +0.1% | 1m -3.1% | 3m -6.3%
-52-week range: 51.63 - 63.23 (now 33.3% of the way up)
-Volatility: ATR(14) 0.76 (1.4% of price) | annualised 20d 18.6%
-Volume: 0.05x the 20-day average
+Last close 55.34 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 55.64 (-0.5%), 50d 56.94 (-2.8%), 200d 58.24 (-5.0%); 50d below 200d
+Momentum: RSI(14) 44.7 | MACD -0.474 vs signal -0.617 (histogram 0.143)
+Returns: 1d -0.1% | 5d -0.7% | 1m -3.3% | 3m -4.4%
+52-week range: 51.63 - 63.23 (now 32.0% of the way up)
+Volatility: ATR(14) 0.72 (1.3% of price) | annualised 20d 18.2%
+Volume: 0.00x the 20-day average
 ```
 
 </details>
@@ -5623,7 +5667,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 14.16 | P/B 2.12 | P/S 1.62 | 3y earnings growth n/a
 Yield: 2.9%
-Three-year record: +26.3% a year | beta to the market 0.80
+Three-year record: +26.0% a year | beta to the market 0.80
 Cost and size: expense ratio 0.50% | net assets 2.05B
 What it is made of: Stocks 99.7%, Cash 0.3%
 Largest holdings: Banco Santander SA 16.9%, Iberdrola SA 15.5%, Banco Bilbao Vizcaya Argentaria SA 12.8%, Amadeus IT Group SA 4.6%, Ferrovial NV 4.5%
@@ -5666,8 +5710,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 54.3% of the fund by weight
-Ratings by weight: buy 55.5% | hold 44.5% | sell 0.0% (mean 2.21 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +11.3% above the current prices
+Ratings by weight: buy 21.1% | hold 78.9% | sell 0.0% (mean 2.56 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +11.5% above the current prices
 Holdings read: SAN.MC, IBE.MC, BBVA.MC, AMS.MC, FER
 Recent rating changes among them:
   - SAN.MC: 2023-11-08 JP Morgan: main, Neutral -> Neutral
@@ -5692,7 +5736,7 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
 Shares outstanding: 37.35M | fund size: 2.07B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
@@ -5705,23 +5749,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Taiwan Shines as Global Stocks Slip: SPY, QQQ, DIA Fall Amid Fading Santa Rally Hopes](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351919cc20435ab63f9f496ac73df5&url=https%3a%2f%2ffinance.biggo.com%2fnews%2f62ae446e-2808-45e3-981e-a29344ce1353&c=1102086704183372953&mkt=en-us)  
-  <sub>finance.biggo, 16h ago</sub>  
-  U.S. equity benchmarks are headed for a weekly loss as geopolitical shocks, rising Treasury yields and a chip-export bill extinguish Santa Claus ...
-- [iShares MSCI Taiwan ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351919cc20435ab63f9f496ac73df5&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-taiwan-etf-us46434g7723&c=16339008689548415216&mkt=en-us)  
-  <sub>Insider, 16h ago</sub>  
-  Live iShares MSCI Taiwan ETF price, chart, historical prices and fund holdings from Markets Insider.
+- [iShares MSCI Taiwan ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a0739f7407fb6a008003838a48b&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fewt&c=16102284783825079396&mkt=en-us)  
+  <sub>Business Insider, 19h ago</sub>  
+  Latest quote: 76.57 +0.92 (+1.22%) No data available Try again later Snapshot Updated Dec 30, 2026 10:30:59 PM ET Historical Prices No data available Try again later ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -5731,13 +5772,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 76.68 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 80.98 (-5.3%), 50d 89.70 (-14.5%), 200d 96.41 (-20.5%); 50d below 200d
-Momentum: RSI(14) 41.3 | MACD -4.142 vs signal -4.375 (histogram 0.232)
-Returns: 1d +0.1% | 5d +1.0% | 1m -15.7% | 3m -32.1%
-52-week range: 63.53 - 118.00 (now 24.1% of the way up)
-Volatility: ATR(14) 3.45 (4.5% of price) | annualised 20d 67.1%
-Volume: 0.04x the 20-day average
+Last close 76.21 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 80.18 (-4.9%), 50d 89.05 (-14.4%), 200d 96.42 (-21.0%); 50d below 200d
+Momentum: RSI(14) 41.1 | MACD -4.036 vs signal -4.320 (histogram 0.284)
+Returns: 1d +0.7% | 5d +1.6% | 1m -19.0% | 3m -32.4%
+52-week range: 63.53 - 118.00 (now 23.3% of the way up)
+Volatility: ATR(14) 3.38 (4.4% of price) | annualised 20d 66.8%
+Volume: 0.05x the 20-day average
 ```
 
 </details>
@@ -5754,7 +5795,7 @@ _Not available today._
 Fund type: Greater China Region
 What it holds: P/E 21.61 | P/B 3.56 | P/S 2.02 | 3y earnings growth n/a
 Yield: 1.1%
-Three-year record: +25.3% a year | beta to the market 1.42
+Three-year record: +25.7% a year | beta to the market 1.42
 Cost and size: expense ratio 0.59% | net assets 8.70B
 What it is made of: Stocks 99.3%, Cash 0.7%
 Largest holdings: Taiwan Semiconductor Manufacturing Co Ltd 23.0%, MediaTek Inc 6.9%, Hon Hai Precision Industry Co Ltd 3.5%, Delta Electronics Inc 2.9%, ASE Technology Holding Co Ltd 2.8%
@@ -5797,8 +5838,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 39.1% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.32 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +61.0% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.33 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +61.8% above the current prices
 Holdings read: 2330.TW, 2454.TW, 2317.TW, 2308.TW, 3711.TW
 Recent rating changes among them: none reported
 ```
@@ -5820,9 +5861,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 85.00M | fund size: 6.52B
+Direction: money going out (1 month)
+Share count change: 1 week: +4.6% (383.13M) over 8d | 1 month: -10.1% (-973.04M) over 30d | 3 months: +10.3% (812.44M) over 90d
+Shares outstanding: 114.04M | fund size: 8.69B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -5834,26 +5875,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares MSCI United Kingdom ETF (EWU)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518e00b7d482d86aa90e64548bace&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fEWU%2fchart%2f&c=7926136263903755575&mkt=en-us)  
-  <sub>Yahoo Finance, 24h ago</sub>  
-  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
-- [英国ETF-iShares MSCI开盘下跌0.49%，报46.26美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518e00b7d482d86aa90e64548bace&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2fkpgg%2f2026-12-29%2fdoc-inkfvnte1704007.shtml&c=6530402307537165933&mkt=en-us)  
-  <sub>新浪财经, 24h ago</sub>  
-  英国ETF-iShares MSCI（EWU）周二美股开盘下跌0.49%，报46.26美元。英国ETF-iShares MSCI当前市值约为38.17亿美元。 此前一个交易日，英国ETF-iShares MSCI收盘下跌0.09%，报46.49美元。过去5个交易日，英国ETF-iShares MSCI累计上涨2.58%。年初至今，英国ETF-iShares MSCI累计上涨7.46%。
-- [英国ETF-iShares MSCI收跌0.75%，成交额5172.3万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518e00b7d482d86aa90e64548bace&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9447694.shtml&c=1534054208554517430&mkt=en-us)  
+- [英国ETF-iShares MSCI收跌0.69%，成交额1958.68万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669df2f61445b8c74e43727c04014&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvn8934876.shtml&c=7911099110851711006&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，英国ETF-iShares MSCI（EWU）收跌0.75%，报46.14美元，成交额5172.3万美元，市值38.3亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，英国ETF-iShares MSCI（EWU）收跌0.69%，报45.82美元，成交额1958.68万美元，市值38.03亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -5863,13 +5898,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 46.12 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 46.31 (-0.4%), 50d 46.85 (-1.5%), 200d 46.97 (-1.8%); 50d below 200d
-Momentum: RSI(14) 48.5 | MACD -0.226 vs signal -0.321 (histogram 0.095)
-Returns: 1d -0.0% | 5d +1.0% | 1m -1.1% | 3m -0.9%
-52-week range: 43.85 - 49.39 (now 41.0% of the way up)
-Volatility: ATR(14) 0.54 (1.2% of price) | annualised 20d 18.5%
-Volume: 0.01x the 20-day average
+Last close 45.89 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 46.21 (-0.7%), 50d 46.80 (-1.9%), 200d 46.97 (-2.3%); 50d below 200d
+Momentum: RSI(14) 46.6 | MACD -0.239 vs signal -0.308 (histogram 0.069)
+Returns: 1d +0.2% | 5d -0.5% | 1m -1.9% | 3m +0.0%
+52-week range: 43.85 - 49.39 (now 36.8% of the way up)
+Volatility: ATR(14) 0.53 (1.1% of price) | annualised 20d 17.6%
+Volume: 0.03x the 20-day average
 ```
 
 </details>
@@ -5886,8 +5921,8 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 12.97 | P/B 2.27 | P/S 1.45 | 3y earnings growth n/a
 Yield: 3.2%
-Three-year record: +16.1% a year | beta to the market 0.68
-Cost and size: expense ratio 0.50% | net assets 3.60B
+Three-year record: +15.8% a year | beta to the market 0.68
+Cost and size: expense ratio 0.48% | net assets 3.60B
 What it is made of: Stocks 98.2%, Other 1.1%, Cash 0.6%
 Largest holdings: HSBC Holdings PLC 9.2%, Shell PLC 9.0%, AstraZeneca PLC 8.9%, Rolls-Royce Holdings PLC 4.7%, Unilever PLC 4.6%
 Sector mix: Financial services 23.3%, Consumer defensive 15.5%, Healthcare 14.2%, Industrials 13.7%
@@ -5929,8 +5964,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 36.4% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 2.01 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +17.3% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.86 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +17.6% above the current prices
 Holdings read: HSBA.L, SHEL.L, AZN.L, RR.L, ULVR.L
 Recent rating changes among them:
   - AZN.L: 2026-08-24 CICC: init, ? -> Outperform
@@ -5953,9 +5988,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 67.80M | fund size: 3.13B
+Direction: money going out (1 month)
+Share count change: 1 week: -2.6% (-96.60M) over 8d | 1 month: -1.6% (-59.43M) over 30d | 3 months: -3.2% (-117.64M) over 90d
+Shares outstanding: 78.47M | fund size: 3.60B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -5967,23 +6002,26 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares MSCI Mexico ETF (EWW)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351922259e40599e622c779865ff0d&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fEWW%2flatest-news%2f&c=11875460064645588513&mkt=en-us)  
-  <sub>Yahoo Finance, 26h ago</sub>  
-  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
-- [墨西哥投资指数ETF-iShares MSCI收跌0.24%，成交额5200.18万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351922259e40599e622c779865ff0d&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqw1513664.shtml&c=17066648948017912595&mkt=en-us)  
-  <sub>新浪财经, 23h ago</sub>  
-  12月30日，墨西哥投资指数ETF-iShares MSCI（EWW）收跌0.24%，报71.18美元，成交额5200.18万美元，市值13.95亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+- [iShares MSCI Mexico ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a0d069743ffb556e919df5e41e1&url=https%3a%2f%2fwww.barrons.com%2fmarket-data%2ffunds%2feww&c=16494022228612693454&mkt=en-us)  
+  <sub>Barron's, 22h ago</sub>  
+  Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed at least 15 minutes. International stock ...
+- [Mexico's 195 Billion-Peso November Deficit Leaves a Thinner Fiscal Cushion](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a0d069743ffb556e919df5e41e1&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fmexicos-195-billion-peso-november-deficit-leaves-a-thinner-fiscal-cushion-2612%2f&c=14299078409025696976&mkt=en-us)  
+  <sub>ainvest, 11h ago</sub>  
+  Mexico's finance ministry reported November's public balance swung to a 195.01B-peso deficit from October's 29.68B-peso surplus, a 224.7B-peso deterioration.
+- [墨西哥投资指数ETF-iShares MSCI收跌0.93%，成交额3838.51万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a0d069743ffb556e919df5e41e1&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvn8948486.shtml&c=10738579883158322562&mkt=en-us)  
+  <sub>新浪财经, 16h ago</sub>  
+  12月31日，墨西哥投资指数ETF-iShares MSCI（EWW）收跌0.93%，报70.35美元，成交额3838.51万美元，市值13.79亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -5993,13 +6031,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 71.00 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 70.73 (+0.4%), 50d 73.34 (-3.2%), 200d 75.26 (-5.7%); 50d below 200d
-Momentum: RSI(14) 47.5 | MACD -0.684 vs signal -1.020 (histogram 0.336)
-Returns: 1d -0.3% | 5d +0.5% | 1m -3.4% | 3m -0.1%
-52-week range: 67.05 - 81.23 (now 27.9% of the way up)
-Volatility: ATR(14) 1.20 (1.7% of price) | annualised 20d 21.9%
-Volume: 0.03x the 20-day average
+Last close 70.78 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 70.53 (+0.4%), 50d 73.23 (-3.4%), 200d 75.24 (-5.9%); 50d below 200d
+Momentum: RSI(14) 46.9 | MACD -0.666 vs signal -0.957 (histogram 0.292)
+Returns: 1d +0.6% | 5d -0.4% | 1m -3.4% | 3m +1.4%
+52-week range: 67.05 - 81.23 (now 26.3% of the way up)
+Volatility: ATR(14) 1.22 (1.7% of price) | annualised 20d 21.6%
+Volume: 0.01x the 20-day average
 ```
 
 </details>
@@ -6016,7 +6054,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 12.78 | P/B 2.06 | P/S 1.63 | 3y earnings growth n/a
 Yield: 3.4%
-Three-year record: +5.4% a year | beta to the market 0.86
+Three-year record: +5.3% a year | beta to the market 0.86
 Cost and size: expense ratio 0.50% | net assets 1.52B
 What it is made of: Stocks 99.7%, Cash 0.3%
 Largest holdings: Grupo Mexico SAB de CV Class B 13.0%, Grupo Financiero Banorte SAB de CV Class O 11.2%, Fomento Economico Mexicano SAB de CV Units Cons. Of 1 Shs-B- And 4 Shs-D- 9.3%, America Movil SAB de CV Ordinary Shares - Class B 8.1%, Cemex SAB de CV Cert Part Ord Repr 2 Shs-A- & 1 Shs-B- 4.7%
@@ -6060,7 +6098,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 46.3% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 2.05 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +14.4% above the current prices
+Weighted price target: +14.6% above the current prices
 Holdings read: GMEXICOB.MX, GFNORTEO.MX, FEMSAUBD.MX, AMXB.MX, CEMEXCPO.MX
 Recent rating changes among them:
   - GMEXICOB.MX: 2018-11-12 Citigroup: down, Buy -> Neutral
@@ -6084,7 +6122,7 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
 Shares outstanding: 18.90M | fund size: 1.34B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
@@ -6097,26 +6135,35 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares MSCI South Korea ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35191364fd44ae82600d41a656604e&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fewy&c=790452059397338268&mkt=en-us)  
-  <sub>Business Insider, 14h ago</sub>  
-  Latest quote: 126.03 +1.17 (+0.94%) No data available Try again later Snapshot Updated Dec 30, 2026 08:37:01 AM ET Historical Prices No data available Try again later ...
-- [iShares MSCI South Korea ETF (EWY)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35191364fd44ae82600d41a656604e&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fEWY%2flatest-news%2f&c=9665331078479750015&mkt=en-us)  
-  <sub>Yahoo Finance, 23h ago</sub>  
-  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
-- [韩国ETF-iShares MSCI收跌0.08%，成交额11.89亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35191364fd44ae82600d41a656604e&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9434637.shtml&c=3151272295487973166&mkt=en-us)  
-  <sub>新浪财经, 23h ago</sub>  
-  12月30日，韩国ETF-iShares MSCI（EWY）收跌0.08%，报124.86美元，成交额11.89亿美元，市值184.98亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+- [BlackRock changes Korea ETF index to allow more frequent rebalancing](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a031d924b079e5f9dafff0163d0&url=https%3a%2f%2fbiz.chosun.com%2fen%2fen-finance%2f2026%2f12%2f31%2fLNVFB2P76NEDLMUBQSOKCXXWSI%2f&c=14956709446217717831&mkt=en-us)  
+  <sub>Chosunbiz, 26h ago</sub>  
+  BlackRock changes Korea ETF index to allow more frequent rebalancing Korea ETF benchmark change could trigger chip stock sales ...
+- [iShares MSCI South Korea ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a031d924b079e5f9dafff0163d0&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fewy&c=790452059397338268&mkt=en-us)  
+  <sub>Business Insider, 13h ago</sub>  
+  Latest quote: 124.06 +0.33 (+0.26%) No data available Try again later Snapshot Updated Dec 31, 2026 06:43:19 AM ET Historical Prices No data available Try again later ...
+- [Best-Performing Country ETFs of 2026: South Korea Leads](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a031d924b079e5f9dafff0163d0&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fbest-performing-country-etfs-2026-214751807.html&c=12759774476629128304&mkt=en-us)  
+  <sub>Yahoo Finance, 25h ago</sub>  
+  At the top of the heap is the Franklin FTSE South Korea ETF (FLKR), with a gain of 50.8%. The larger and better-known iShares MSCI South Korea ETF (EWY) is up 45.1%. Both owe their returns largely to ...
+- [Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a031d924b079e5f9dafff0163d0&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687728-asian-markets-trade-mixed-on-final-day-of-2026-as-china-pmi-stabilizes-trump-sets-15-copper-tariff&c=7171882844660033273&mkt=en-us)  
+  <sub>Seeking Alpha, 17h ago</sub>  
+  Asian equity markets traded mixed on Thursday, the final trading day of 2026, with exchanges in Japan and South Korea closed for year-end holidays while investors digested fresh U.S. tariff ...
+- [[마켓H] 24조원 EWY의 변심…한국 반도체주 수급 흔드나](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a031d924b079e5f9dafff0163d0&url=https%3a%2f%2fwww.hansbiz.co.kr%2fnews%2farticleView.html%3fidxno%3d900284&c=601109287640964536&mkt=en-us)  
+  <sub>한스경제, 15h ago</sub>  
+  | 서울=한스경제 김유진 기자 |삼성전자와 SK하이닉스 주식을 10조원 넘게 보유한 미국 상장지수펀드(ETF) '아이셰어즈 MSCI 사우스코리아 ETF(EWY)'의 운용 방식이 바뀌면서 국내 반도체 대형주의 새로운 수급 변수로 떠올랐다.기초지수가 변경되면서 특정 기업집단의 비중이 일정 수준을 넘으면 분기별 정기변경일이 아니더라도 편입 비중을 낮출 수 있게 ...
+- [米韓国株ETFが指数変更、サムスンなど随時売却も](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a031d924b079e5f9dafff0163d0&url=https%3a%2f%2fbiz.chosun.com%2fjp%2fjp-finance%2f2026%2f12%2f31%2fVL7DR5PV2JAYFGPLQEHYBKI3LY%2f&c=8844172785931020028&mkt=en-us)  
+  <sub>Chosunbiz, 26h ago</sub>  
+  新指数は四半期ごとの定期変更を維持しつつ、毎営業日の終値を基準に特定の企業グループの組み入れ比率が25%を超えた場合、その比率を22.5%に引き下げるよう設計された。サムスン電子やSKハイニックスの株価が他の組み入れ銘柄に比べて急上昇すれば、指数に連動するEWYから随時売りが出る可能性があることを意味する。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -6126,12 +6173,12 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 125.55 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 134.82 (-6.9%), 50d 140.69 (-10.8%), 200d 164.47 (-23.7%); 50d below 200d
-Momentum: RSI(14) 41.5 | MACD -5.327 vs signal -4.984 (histogram -0.343)
-Returns: 1d +0.6% | 5d +0.8% | 1m -13.3% | 3m -31.3%
-52-week range: 97.22 - 219.20 (now 23.2% of the way up)
-Volatility: ATR(14) 5.29 (4.2% of price) | annualised 20d 67.4%
+Last close 124.35 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 133.53 (-6.9%), 50d 140.07 (-11.2%), 200d 164.41 (-24.4%); 50d below 200d
+Momentum: RSI(14) 40.6 | MACD -5.371 vs signal -5.085 (histogram -0.286)
+Returns: 1d +0.5% | 5d -2.3% | 1m -16.6% | 3m -33.2%
+52-week range: 97.22 - 219.20 (now 22.2% of the way up)
+Volatility: ATR(14) 5.09 (4.1% of price) | annualised 20d 67.4%
 Volume: 0.07x the 20-day average
 ```
 
@@ -6149,7 +6196,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 6.77 | P/B 1.40 | P/S 1.14 | 3y earnings growth n/a
 Yield: 1.4%
-Three-year record: +31.1% a year | beta to the market 2.70
+Three-year record: +31.3% a year | beta to the market 2.70
 Cost and size: expense ratio 0.59% | net assets 21.19B
 What it is made of: Stocks 98.4%, Cash 1.6%
 Largest holdings: SK hynix Inc 22.8%, Samsung Electronics Co Ltd 21.1%, SK Square 2.8%, KB Financial Group Inc 2.2%, Samsung Electro-Mechanics Co Ltd 2.2%
@@ -6215,9 +6262,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 75.60M | fund size: 9.49B
+Direction: money coming in (1 month)
+Share count change: 1 week: +2.2% (447.57M) over 8d | 1 month: +3.0% (617.97M) over 30d | 3 months: +13.4% (2.49B) over 90d
+Shares outstanding: 168.93M | fund size: 21.01B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -6229,26 +6276,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [巴西ETF-iShares MSCI收涨0.43%，成交额5.7亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35191dbeb343afa2184a406c3f1e75&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9441003.shtml&c=16949877893242354704&mkt=en-us)  
-  <sub>新浪财经, 23h ago</sub>  
-  12月30日，巴西ETF-iShares MSCI（EWZ）收涨0.43%，报30.25美元，成交额5.7亿美元，市值75.28亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
-- [Caged e ata do Federal Reserve fecham semana antes do Ano Novo; Ibovespa em dólar sobe hoje (30)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35191dbeb343afa2184a406c3f1e75&url=https%3a%2f%2fwww.moneytimes.com.br%2fcaged-e-ata-do-federal-reserve-fecham-semana-antes-do-ano-novo-ibovespa-em-dolar-sobe-hoje-30-rens%2f&c=8912976592292365701&mkt=en-us)  
-  <sub>Money Times, 15h ago</sub>  
-  No último pregão da B3 de 2026, os investidores devem aguardar até a tarde para encarar os últimos indicadores do ano nesta quarta-feira (30). Por aqui, ...
-- [Estados Unidos — Brasil: Ibovespa fecha quase estável com dólar em alta e agenda concentrada em desemprego e contas públicas](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35191dbeb343afa2184a406c3f1e75&url=https%3a%2f%2fprensamercosur.org%2f2026%2f12%2f29%2festados-unidos-brasil-ibovespa-fecha-quase-estavel-com-dolar-em-alta-e-agenda-concentrada-em-desemprego-e-contas-publicas%2f&c=12710675888304204547&mkt=en-us)  
-  <sub>prensamercosur, 25h ago</sub>  
-  O Ibovespa encerrou a segunda-feira (28) praticamente estável, com alta de 0,01%, aos 166.996,88 pontos, depois de passar boa parte do pregão no vermelho. Já o dólar à vista subiu 0,57%, cotado a R$ 5 ...
+- [Brazil's Record-Low Unemployment Doesn't Cover the Workers Its Banks Lend To](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a0aab9548d8898444d99c290fa0&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fbrazils-record-low-unemployment-does-not-cover-the-workers-its-banks-lend-to-2612%2f&c=14789187609485707587&mkt=en-us)  
+  <sub>ainvest, 14h ago</sub>  
+  Brazil's unemployment hit a record-low 5.0% in the three months through November, while the formal payroll register lost 12,751 jobs, its first 2026 decline.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -6258,13 +6299,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 30.34 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 30.30 (+0.1%), 50d 32.05 (-5.3%), 200d 35.87 (-15.4%); 50d below 200d
-Momentum: RSI(14) 46.2 | MACD -0.535 vs signal -0.742 (histogram 0.207)
-Returns: 1d +0.3% | 5d +1.3% | 1m -8.8% | 3m -18.6%
-52-week range: 28.54 - 43.54 (now 12.0% of the way up)
-Volatility: ATR(14) 0.66 (2.2% of price) | annualised 20d 25.7%
-Volume: 0.03x the 20-day average
+Last close 30.15 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 30.17 (-0.1%), 50d 31.78 (-5.2%), 200d 35.84 (-15.9%); 50d below 200d
+Momentum: RSI(14) 45.0 | MACD -0.520 vs signal -0.702 (histogram 0.182)
+Returns: 1d +0.6% | 5d -0.3% | 1m -7.6% | 3m -18.8%
+52-week range: 28.54 - 43.54 (now 10.7% of the way up)
+Volatility: ATR(14) 0.67 (2.2% of price) | annualised 20d 25.7%
+Volume: 0.06x the 20-day average
 ```
 
 </details>
@@ -6281,7 +6322,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 3.91 | P/B 0.59 | P/S 0.75 | 3y earnings growth n/a
 Yield: 4.4%
-Three-year record: +0.7% a year | beta to the market 0.76
+Three-year record: +0.9% a year | beta to the market 0.76
 Cost and size: expense ratio 0.59% | net assets 9.09B
 What it is made of: Stocks 98.1%, Cash 1.6%, Preferred 0.3%
 Largest holdings: Nu Holdings Ltd Ordinary Shares Class A 9.7%, Itau Unibanco Holding SA 8.7%, Vale SA 7.8%, Petroleo Brasileiro SA Petrobras 6.3%, B3 SA - Brasil Bolsa Balcao 3.6%
@@ -6325,7 +6366,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 36.2% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.78 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +32.5% above the current prices
+Weighted price target: +34.4% above the current prices
 Holdings read: NU, ITUB4, VALE3.SA, PETR3.SA, B3SA3.SA
 Recent rating changes among them:
   - NU: 2026-10-20 UBS: main, Buy -> Buy
@@ -6349,8 +6390,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 200.55M | fund size: 6.08B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 200.55M | fund size: 6.05B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -6362,20 +6403,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [South Africa Seeks Additional $715 Million for Student Funding](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351933d48f43328ad9d52ab89ad17c&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fsouth-africa-seeks-additional-715-million-for-student-funding-2612%2f&c=16317089306129609000&mkt=en-us)  
-  <sub>ainvest, 14h ago</sub>  
-  South Africa's government needs an additional R12.8B ($715M) for NSFAS's 2027 academic year, with ministers agreeing in principle, Bloomberg reported.
+- [iShares MSCI South Africa ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a18e61c4032a7cd5bbc0d449e79&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-south-africa-etf-us4642867802&c=6489756991578953506&mkt=en-us)  
+  <sub>Business Insider, 30h ago</sub>  
+  Latest quote: 59.39-0.63 (-1.04%) No data available Try again later Snapshot Updated Dec 30, 2026 11:30:53 AM ET Historical Prices No data available Try again later ...
+- [South Africa's $4 Billion Duty-Free Win Was Only Worth $55 Million](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a18e61c4032a7cd5bbc0d449e79&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fsouth-africas-4-billion-duty-free-win-was-only-worth-55-million-2612%2f&c=10280032808777834147&mkt=en-us)  
+  <sub>ainvest, 17h ago</sub>  
+  President Donald Trump signed a proclamation terminating South Africa’s and Rwanda’s AGOA beneficiary status effective Jan.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -6385,13 +6429,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 59.91 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 60.40 (-0.8%), 50d 62.02 (-3.4%), 200d 65.81 (-9.0%); 50d below 200d
-Momentum: RSI(14) 45.9 | MACD -0.447 vs signal -0.619 (histogram 0.173)
-Returns: 1d -0.2% | 5d +0.0% | 1m -1.1% | 3m -6.4%
-52-week range: 56.26 - 81.60 (now 14.4% of the way up)
-Volatility: ATR(14) 1.17 (2.0% of price) | annualised 20d 25.4%
-Volume: 0.02x the 20-day average
+Last close 59.66 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 60.29 (-1.0%), 50d 61.89 (-3.6%), 200d 65.76 (-9.3%); 50d below 200d
+Momentum: RSI(14) 45.4 | MACD -0.504 vs signal -0.606 (histogram 0.102)
+Returns: 1d +0.8% | 5d -2.1% | 1m -1.2% | 3m -5.1%
+52-week range: 56.26 - 81.60 (now 13.4% of the way up)
+Volatility: ATR(14) 1.18 (2.0% of price) | annualised 20d 25.6%
+Volume: 0.01x the 20-day average
 ```
 
 </details>
@@ -6408,7 +6452,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 10.24 | P/B 2.01 | P/S 1.67 | 3y earnings growth n/a
 Yield: 8.3%
-Three-year record: +20.0% a year | beta to the market 1.15
+Three-year record: +18.8% a year | beta to the market 1.15
 Cost and size: expense ratio 0.59% | net assets 437.24M
 What it is made of: Stocks 99.8%, Cash 0.2%
 Largest holdings: Anglogold Ashanti PLC 12.2%, Gold Fields Ltd 9.6%, Naspers Ltd Class N 8.1%, Firstrand Ltd 7.8%, MTN Group Ltd 6.8%
@@ -6451,8 +6495,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 44.6% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.84 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +29.2% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 2.25 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +29.7% above the current prices
 Holdings read: AU, GFI.JO, NPN.JO, FSR.JO, MTN.JO
 Recent rating changes among them:
   - AU: 2026-10-30 JP Morgan: main, Overweight -> Overweight
@@ -6476,8 +6520,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 7.90M | fund size: 473.29M
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 7.90M | fund size: 471.31M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -6489,35 +6533,32 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [5 Reasons to Buy Gold, Silver and Copper in 2027, Plus 6 Top Metal Funds](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518d1321548bfa87c958ff198d0a9&url=https%3a%2f%2fweissratings.com%2fen%2fweiss-ratings-daily%2f5-reasons-to-buy-gold-silver-and-copper-in-2027-plus-6-top-metal-funds&c=12006016592171091622&mkt=en-us)  
-  <sub>weissratings, 19h ago</sub>  
-  If economic growth cools in 2027 or inflation eases enough for the Fed to pivot, even a modest dip in 10-year Treasury yields could quickly light a fire under gold and silver. Ballooning sovereign ...
-- [VanEck Gold Miners ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518d1321548bfa87c958ff198d0a9&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fvaneck-gold-miners-etf-us92189f1066&c=3954378611205053520&mkt=en-us)  
-  <sub>Insider, 12h ago</sub>  
+- [GDX - VanEck Gold Miners ETF Dividend History](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d6eaef462992ac2352f685d2e2&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fGDX%2fdividends%2fhistory&c=1740111522567894580&mkt=en-us)  
+  <sub>Seeking Alpha, 31h ago</sub>  
+  Scan the QR code to download the mobile app.
+- [Vaneck Gold Miners ETF (ASX:GDX) Posts a Large Annual Distribution](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d6eaef462992ac2352f685d2e2&url=https%3a%2f%2fkalkine.com.au%2fnews%2fmining%2fvaneck-gold-miners-etf-asxgdx-posts-a-large-annual-distribution&c=15617461196123849143&mkt=en-us)  
+  <sub>kalkine, 14h ago</sub>  
+  You are reading a free article with opinions that may differ from the recommendation given by Kalkine in its paid research reports. Become a Kalkine member today to get access to our research reports, ...
+- [VanEck Gold Miners ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d6eaef462992ac2352f685d2e2&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fvaneck-gold-miners-etf-us92189f1066&c=3954378611205053520&mkt=en-us)  
+  <sub>Insider, 16h ago</sub>  
   Live VanEck Gold Miners ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [GDX Rejected at $77.91 Resistance, $66.79 Support Next](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518d1321548bfa87c958ff198d0a9&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f149%2fGDX_as_a_Liquidity_Pulse_for_Institutional_Tactics_122926091801_1798597082.html&c=2546033034317833371&mkt=en-us)  
-  <sub>Stock Traders Daily, 20h ago</sub>  
-  GDX was rejected at long-term resistance of $77.91 on Dec 11 and is moving toward support at $66.79. Mixed signals across timeframes. Dec 29 analysis.
-- [Gold Mining Shares Sit Behind the VanEck GDX Payout Figure (ASX:GDX)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518d1321548bfa87c958ff198d0a9&url=https%3a%2f%2fkalkine.com.au%2fnews%2ffinancial%2fgold-mining-shares-sit-behind-the-vaneck-gdx-payout-figure-asxgdx&c=7901524435563223155&mkt=en-us)  
-  <sub>kalkine, 23h ago</sub>  
-  Canada and the United States are the largest country weights.
-- [Gold's worst year since 2013: What history says happens when the Fed stops hiking](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518d1321548bfa87c958ff198d0a9&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fpersonalfinance%2fgold-s-worst-year-since-2013-what-history-says-happens-when-the-fed-stops-hiking%2far-AA2ky33e&c=7676563185062911875&mkt=en-us)  
-  <sub>Benzinga on MSN, 32h ago</sub>  
-  The common rule of thumb on Wall Street is that gold suffers during Fed hiking cycles. History has rarely been that simple. In seven of the past 10 cycles, gold was actually higher a year after the ...
-- [金矿指数ETF-Market Vectors 美交所收跌1.84%，成交额11.38亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518d1321548bfa87c958ff198d0a9&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqu0906022.shtml&c=11015148196811460484&mkt=en-us)  
-  <sub>新浪财经, 23h ago</sub>  
-  12月30日，金矿指数ETF-Market Vectors 美交所（GDX）收跌1.84%，报75.25美元，成交额11.38亿美元，市值240.99亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+- [VanEck Gold Miners ETF (GDX)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d6eaef462992ac2352f685d2e2&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fGDX%2fseasonality%2f&c=13186595136831654863&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
+- [Gold closed 2026 a third below its highest close since 2000. One ounce now buys 86 ounces of silver, versus 62 a year ago](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d6eaef462992ac2352f685d2e2&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fgold-closed-2026-a-third-below-its-highest-close-since-2000-one-ounce-now-buys-86-ounces-of-silver-versus-62-a-year-ago-2612%2f&c=12064766228090627783&mkt=en-us)  
+  <sub>ainvest, 18h ago</sub>  
+  Gold fell 18.6% in 2026 and ended 33.6% below its highest close since 2000, while the gold–silver ratio rose 38% to 85.6 from 61.9.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -6527,13 +6568,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 75.50 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 78.31 (-3.6%), 50d 79.52 (-5.1%), 200d 85.61 (-11.8%); 50d below 200d
-Momentum: RSI(14) 43.4 | MACD -1.094 vs signal -1.012 (histogram -0.082)
-Returns: 1d +0.3% | 5d -0.7% | 1m -3.2% | 3m -14.0%
-52-week range: 68.40 - 115.84 (now 15.0% of the way up)
-Volatility: ATR(14) 2.47 (3.3% of price) | annualised 20d 36.4%
-Volume: 0.05x the 20-day average
+Last close 75.65 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 78.04 (-3.1%), 50d 79.28 (-4.6%), 200d 85.51 (-11.5%); 50d below 200d
+Momentum: RSI(14) 44.7 | MACD -1.192 vs signal -1.066 (histogram -0.126)
+Returns: 1d +2.1% | 5d -2.0% | 1m -3.2% | 3m -12.8%
+52-week range: 68.40 - 115.84 (now 15.3% of the way up)
+Volatility: ATR(14) 2.55 (3.4% of price) | annualised 20d 36.9%
+Volume: 0.12x the 20-day average
 ```
 
 </details>
@@ -6550,7 +6591,7 @@ _Not available today._
 Fund type: Equity Precious Metals
 What it holds: P/E 12.30 | P/B 2.75 | P/S 4.06 | 3y earnings growth n/a
 Yield: 0.8%
-Three-year record: +36.3% a year | beta to the market 0.94
+Three-year record: +35.7% a year | beta to the market 0.94
 Cost and size: expense ratio 0.51% | net assets 24.55B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: Agnico Eagle Mines Ltd 11.6%, Newmont Corp 11.4%, Barrick Mining Corp 7.9%, Franco-Nevada Corp 6.2%, Wheaton Precious Metals Corp 6.0%
@@ -6621,9 +6662,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: money going out (1 month)
-Share count change: 1 week: +0.6% (153.01M) over 7d | 1 month: -1.1% (-266.99M) over 32d | 3 months: -7.7% (-2.02B) over 90d
-Shares outstanding: 319.67M | fund size: 24.13B
+Direction: money coming in (1 month)
+Share count change: 1 week: +1.3% (322.24M) over 7d | 1 month: +7.8% (1.78B) over 30d | 3 months: -5.2% (-1.34B) over 90d
+Shares outstanding: 325.52M | fund size: 24.63B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -6635,35 +6676,32 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Which ETFs Hold Palo Alto Networks As Software Stocks Slip?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a8e33e40c8b7ab133ac7740b26&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fetfs-hold-palo-alto-networks-140939172.html&c=16900082472764433550&mkt=en-us)  
-  <sub>Yahoo Finance, 9h ago</sub>  
-  You can own Palo Alto Networks directly and let that single stock drive more of your portfolio’s ups and downs. Or you can own it inside a fund, where its results are blended with other companies.
-- [Should you invest in the iShares expanded tech-software sector ETF (IGV)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a8e33e40c8b7ab133ac7740b26&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftechnology%2fshould-you-invest-in-the-ishares-expanded-tech-software-sector-etf-igv%2far-AA2kC3SN&c=12210034536466025268&mkt=en-us)  
-  <sub>Zacks Investment Research on MSN, 12h ago</sub>  
-  Designed to provide broad exposure to the Technology - Software segment of the equity market, the iShares Expanded Tech-Software Sector ETF (IGV) is a passively managed exchange traded fund launched ...
-- [A stealth SaaSpocalypse is hammering Salesforce and ServiceNow: Chart of the day](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a8e33e40c8b7ab133ac7740b26&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fa-stealth-saaspocalypse-is-hammering-salesforce-and-servicenow-chart-of-the-day%2far-AA2kBGFM&c=10640437047703043670&mkt=en-us)  
-  <sub>Yahoo Finance on MSN, 12h ago</sub>  
-  Software stocks look like they did fine this year — until you take out the cybersecurity winners.
-- [The SaaSpocalypse isn't over. It's just gone into stealth mode](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a8e33e40c8b7ab133ac7740b26&url=https%3a%2f%2ffinance.yahoo.com%2fvideo%2fthe-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html&c=15253891558086477275&mkt=en-us)  
-  <sub>Yahoo Finance, 25h ago</sub>  
-  Yahoo Finance Markets and Data Editor joins Deirdre Bosa Live to break down the ongoing "stealth SaaSpocalypse," which software companies are still feeling the pain, and why the sector's struggles ...
-- [iShares Expanded Tech-Software Sector ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a8e33e40c8b7ab133ac7740b26&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-expanded-tech-software-sector-etf-us4642875151&c=7297180070538033476&mkt=en-us)  
-  <sub>Insider, 14h ago</sub>  
-  Live iShares Expanded Tech-Software Sector ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [一场隐蔽的“SaaS 崩盘”正在冲击Salesforce和ServiceNow](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a8e33e40c8b7ab133ac7740b26&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fc%2f2026-12-30%2fdoc-inkfxmiy9321756.shtml%3ffinpagefr%3dp_108&c=5783067972130683349&mkt=en-us)  
-  <sub>新浪财经, 10h ago</sub>  
-  今年 2 月，投资者看了一眼 Anthropic 推出的办公 AI，便纷纷抛售软件股。而自 8 月下旬以来，他们则在悄悄离场。 你可能没有注意到这一点。软件 ETF（IGV）今年仅下跌约 1%。但据雅虎财经计算，如果剔除其中十几只网络安全股，其余成分股下跌约 20%。 第一轮抛售被称为 “SaaSpocalypse”。SaaS 是指通过订阅方式租用的软件。交易员不分好坏地抛售，软件股在一周内下跌约 ...
+- [3 Funds With Software Exposure After Wyoming's Cyberattack Emergency](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ba034f434fb995d7b7c0058113&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2f3-funds-software-exposure-wyomings-120945848.html&c=7136844562444789199&mkt=en-us)  
+  <sub>Yahoo Finance, 11h ago</sub>  
+  Two funds can both lean on software, yet one quietly puts nearly two thirds of its money into security tools while another spends almost half on application software that helps run everything from ...
+- [IGPT And IGV: Choosing The Right Side Of The AI Revolution](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ba034f434fb995d7b7c0058113&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981190-igpt-and-igv-choosing-the-right-side-of-the-ai-revolution&c=14039384501882218940&mkt=en-us)  
+  <sub>Seeking Alpha, 22h ago</sub>  
+  The bull case for IGPT: its AI exposure includes Alphabet and Meta at 19% of the fund, and it trades at 9.6x forward earnings versus IGV's 23x.
+- [Why Oracle's New Chip Loan Could Point Some Investors To ETFs](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ba034f434fb995d7b7c0058113&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwhy-oracles-chip-loan-could-170943063.html&c=12945621091842237112&mkt=en-us)  
+  <sub>Yahoo Finance, 30h ago</sub>  
+  You can own Oracle directly or hold it through a fund that owns Oracle alongside many other businesses. Owning a single stock means you feel that company’s specific issues more sharply, such as Simply ...
+- [一场隐蔽的“SaaS 崩盘”正在冲击Salesforce和ServiceNow](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ba034f434fb995d7b7c0058113&url=https%3a%2f%2ffinance.sina.cn%2fusstock%2fmggd%2f2026-12-30%2fdetail-inkfxmiy9321756.d.html%3fvt%3d4&c=4061062464946299706&mkt=en-us)  
+  <sub>新浪财经, 26h ago</sub>  
+  今年 2 月，投资者看了一眼 Anthropic 推出的办公 AI，便纷纷抛售软件股。而自 8 月下旬以来，他们则在悄悄离场。 你可能没有注意到这一点。软件 ETF（IGV）今年仅下跌约 1%。但据雅虎财经计算，如果剔除其中十几只网络安全股，其余成分股下跌约 ...
+- [Oracle Kabarnya Atur Utang Rp288 Triliun, Pemasok Tak Diungkap](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ba034f434fb995d7b7c0058113&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f31%2foracle-kabarnya-atur-utang-rp288-triliun-pemasok-tak-diungkap%2f&c=8466531048247498932&mkt=en-us)  
+  <sub>Journalarta, 23h ago</sub>  
+  Pinjaman chip AI Oracle kabarnya tembus Rp288 triliun demi cip Jalapeno OpenAI rancangan Broadcom, meski dokumen resmi masih merahasiakan pemasok.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -6673,12 +6711,12 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 106.84 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 101.47 (+5.3%), 50d 101.71 (+5.0%), 200d 96.65 (+10.5%); 50d above 200d
-Momentum: RSI(14) 63.0 | MACD 1.364 vs signal 0.574 (histogram 0.789)
-Returns: 1d +2.1% | 5d +3.2% | 1m +8.2% | 3m +0.3%
-52-week range: 74.67 - 112.67 (now 84.7% of the way up)
-Volatility: ATR(14) 2.56 (2.4% of price) | annualised 20d 30.5%
+Last close 105.63 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 101.67 (+3.9%), 50d 101.66 (+3.9%), 200d 96.74 (+9.2%); 50d above 200d
+Momentum: RSI(14) 60.7 | MACD 1.377 vs signal 0.719 (histogram 0.658)
+Returns: 1d +0.0% | 5d +2.0% | 1m +5.8% | 3m -2.4%
+52-week range: 74.67 - 112.67 (now 81.5% of the way up)
+Volatility: ATR(14) 2.48 (2.4% of price) | annualised 20d 29.8%
 Volume: 0.03x the 20-day average
 ```
 
@@ -6696,7 +6734,7 @@ _Not available today._
 Fund type: Technology
 What it holds: P/E 30.03 | P/B 6.47 | P/S 7.81 | 3y earnings growth n/a
 Yield: 0.0%
-Three-year record: +8.5% a year | beta to the market 1.15
+Three-year record: +8.9% a year | beta to the market 1.15
 Cost and size: expense ratio 0.38% | net assets 11.99B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: Palo Alto Networks Inc 10.5%, Palantir Technologies Inc Ordinary Shares - Class A 8.6%, Microsoft Corp 8.6%, CrowdStrike Holdings Inc Class A 8.4%, Oracle Corp 6.7%
@@ -6739,8 +6777,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 42.9% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.56 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +14.8% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.57 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +16.3% above the current prices
 Holdings read: PANW, PLTR, MSFT, CRWD, ORCL
 Recent rating changes among them:
   - PANW: 2026-11-12 Jefferies: main, Buy -> Buy
@@ -6768,8 +6806,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 12.50M | fund size: 1.34B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 12.50M | fund size: 1.32B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -6779,41 +6817,35 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [SBI Mutual Fund's new ETF FoF: NFO dates, minimum investment and other details](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190e9be1424b94edfc33166c0537&url=https%3a%2f%2fwww.cnbctv18.com%2fpersonal-finance%2fsbi-mutual-fund-new-etf-fof-nfo-minimum-investment-details-20062812.htm&c=8898016921185363335&mkt=en-us)  
-  <sub>CNBCTV18, 14h ago</sub>  
-  SBI Mutual Fund has launched the SBI MSCI India ETF Fund of Fund, with the NFO opening on January 1, 2027. Discover investment details, asset allocation, and ri ...
-- [SBI Mutual Fund opens SBI MSCI India ETF FoF NFO](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190e9be1424b94edfc33166c0537&url=https%3a%2f%2fwww.newsbytesapp.com%2fnews%2fbusiness%2fsbi-mutual-fund-opens-sbi-msci-india-etf-fof-nfo%2ftldr&c=4818732930768635076&mkt=en-us)  
-  <sub>NewsBytes, 22h ago</sub>  
+- [SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ffbc804ef49852de43a32fcd51&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fsebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms%2far-AA2kFVMY&c=6954711081541491319&mkt=en-us)  
+  <sub>ET BFSI on MSN, 11h ago</sub>  
+  The Securities and Exchange Board of India (SEBI) has notified revised governance norms for depositories, capping the tenure of managing directors at eight years in a single institution, along with ...
+- [Rigetti Just Delivered India’s Largest Operational Quantum Computer. Here’s the $8.4 Million Question Before Investing](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ffbc804ef49852de43a32fcd51&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f31%2frigetti-just-delivered-indias-largest-operational-quantum-computer-heres-the-8-4-million-question-before-investing%2f&c=17296094226874367399&mkt=en-us)  
+  <sub>24/7 Wall St., 9h ago</sub>  
+  Rigetti Computing announced an order for India's largest operational quantum computer. The stock continues to struggle.
+- [SBI Mutual Fund opens SBI MSCI India ETF FoF NFO](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ffbc804ef49852de43a32fcd51&url=https%3a%2f%2fwww.newsbytesapp.com%2fnews%2fbusiness%2fsbi-mutual-fund-opens-sbi-msci-india-etf-fof-nfo%2ftldr&c=4818732930768635076&mkt=en-us)  
+  <sub>NewsBytes, 32h ago</sub>  
   SBI Mutual Fund has launched the SBI MSCI India ETF Fund of Fund, with the NFO running from January 1 to January 14, 2027. The minimum investment during this period is ₹5,000.
-- [Investing in 2027? 5 investment options Indian investors should watch - from mutual funds to gold ETFs; list](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190e9be1424b94edfc33166c0537&url=https%3a%2f%2fwww.msn.com%2fen-in%2fmoney%2finvestment%2finvesting-in-2027-5-investment-options-indian-investors-should-watch-from-mutual-funds-to-gold-etfs-list%2far-AA2ky7VT&c=11914895920948257042&mkt=en-us)  
-  <sub>Mint on MSN, 31h ago</sub>  
-  The company expects 2027 to offer investment opportunities across different asset classes. It has stressed the importance of diversifying portfolios and following disciplined investment strategies to ...
-- [Rigetti Climbs 7% as India’s C-DAC Accepts Its 108-Qubit Quantum Computer, but the Stock Is Still Down 50% This Year](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190e9be1424b94edfc33166c0537&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f29%2frigetti-climbs-7-as-indias-c-dac-accepts-its-108-qubit-quantum-computer-but-the-stock-is-still-down-50-this-year%2f&c=2838522532745287070&mkt=en-us)  
-  <sub>24/7 Wall St., 31h ago</sub>  
-  A government customer in India has formally accepted a quantum computer built by Rigetti Computing (NASDAQ:RGTI), which gives the company a commercial win at the end of a punishing year. Rigetti stock ...
-- [How Can Investors Track the Nifty 50 Through the Global X India Nifty 50 ETF (ASX:NDIA)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190e9be1424b94edfc33166c0537&url=https%3a%2f%2fkalkine.com.au%2fnews%2fmutual-funds-etfs%2fhow-can-investors-track-the-nifty-50-through-the-global-x-india-nifty-50-etf-asxndia&c=15911454559446502928&mkt=en-us)  
-  <sub>kalkine, 22h ago</sub>  
-  A: The Global X India Nifty 50 ETF provides index exposure to large Indian companies. It trades on the ASX under the code NDIA and is classed in the Equity World Other category.
-- [iShares MSCI India ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190e9be1424b94edfc33166c0537&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-msci-india-etf-us46429b5984&c=11751009680191422517&mkt=en-us)  
-  <sub>Insider, 17h ago</sub>  
-  Live iShares MSCI India ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [Invesco India Nifty Bank ETF-Growth](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190e9be1424b94edfc33166c0537&url=https%3a%2f%2feconomictimes.indiatimes.com%2finvesco-india-nifty-bank-etf%2fmffactsheet%2fschemeid-46133.cms&c=8146410701658479285&mkt=en-us)  
-  <sub>Indiatimes, 27h ago</sub>  
-  1. Current NAV: The Current Net Asset Value of the Invesco India Nifty Bank ETF as of Dec 28, 2026 is Rs 63.32 for Growth option of its Regular plan. 2. Returns: Its trailing returns over different ...
-- [India’s equity investors look beyond blue chips for 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190e9be1424b94edfc33166c0537&url=https%3a%2f%2ftradersunion.com%2fnews%2fstocks%2fshow%2f4903190-india-equity-investors-blue-chips-2027%2f&c=14580148547243554712&mkt=en-us)  
-  <sub>tradersunion, 23h ago</sub>  
-  India’s equity investors look beyond blue chips for 2027 after a turbulent 2026: drugmakers led gains, while AI hardware outpaced software exporters in India.
+- [Invesco India Nifty Bank ETF-Growth](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ffbc804ef49852de43a32fcd51&url=https%3a%2f%2feconomictimes.indiatimes.com%2finvesco-india-nifty-bank-etf%2fmffactsheet%2fschemeid-46133.cms&c=8146410701658479285&mkt=en-us)  
+  <sub>Indiatimes, 21h ago</sub>  
+  1. Current NAV: The Current Net Asset Value of the Invesco India Nifty Bank ETF as of Dec 29, 2026 is Rs 62.78 for Growth option of its Regular plan. 2. Returns: Its trailing returns over different ...
+- [Gold Price Crash in 2026: What Should Investors and Buyers Do in 2027?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ffbc804ef49852de43a32fcd51&url=https%3a%2f%2fwww.businessoutreach.in%2fgold-price-crash-2026-prediction-2027%2f&c=17793722314177003344&mkt=en-us)  
+  <sub>Business Outreach, 10h ago</sub>  
+  Gold prices fell nearly 29% in 2026. Explore the 2027 gold price outlook, investment strategies and advice for Indian buyers and jewellery retailers.
+- [International mutual funds in 2026: From AI-led rallies to investment restrictions, what lies ahead in 2027?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ffbc804ef49852de43a32fcd51&url=https%3a%2f%2fwww.moneycontrol.com%2fnews%2fbusiness%2fpersonal-finance%2finternational-mutual-funds-in-2026-from-ai-led-rallies-to-investment-restrictions-what-lies-ahead-in-2027-14114035.html&c=13431661567257415432&mkt=en-us)  
+  <sub>Moneycontrol, 18h ago</sub>  
+  Despite sharp market corrections, nine of the 13 overseas equity indices tracked have outperformed the Nifty 50 in 2026. But global investing comes with a different set of challenges in 2027.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -6823,13 +6855,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 51.18 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 52.59 (-2.7%), 50d 51.18 (+0.0%), 200d 49.22 (+4.0%); 50d above 200d
-Momentum: RSI(14) 38.6 | MACD 0.024 vs signal 0.341 (histogram -0.316)
-Returns: 1d -0.7% | 5d -2.1% | 1m -4.2% | 3m +9.6%
-52-week range: 45.42 - 54.56 (now 63.0% of the way up)
-Volatility: ATR(14) 0.50 (1.0% of price) | annualised 20d 10.0%
-Volume: 0.09x the 20-day average
+Last close 51.32 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 52.51 (-2.3%), 50d 51.25 (+0.1%), 200d 49.24 (+4.2%); 50d above 200d
+Momentum: RSI(14) 40.9 | MACD -0.046 vs signal 0.263 (histogram -0.308)
+Returns: 1d +0.4% | 5d -1.8% | 1m -3.1% | 3m +10.7%
+52-week range: 45.42 - 54.56 (now 64.6% of the way up)
+Volatility: ATR(14) 0.48 (0.9% of price) | annualised 20d 10.2%
+Volume: 0.06x the 20-day average
 ```
 
 </details>
@@ -6847,7 +6879,7 @@ Fund type: India Equity
 What it holds: P/E 22.83 | P/B 3.22 | P/S 2.69 | 3y earnings growth n/a
 Yield: n/a
 Three-year record: +2.1% a year | beta to the market 0.45
-Cost and size: expense ratio 0.61% | net assets 7.60B
+Cost and size: expense ratio 0.62% | net assets 7.60B
 What it is made of: Stocks 99.7%, Cash 0.3%
 Largest holdings: HDFC Bank Ltd 7.0%, ICICI Bank Ltd 6.3%, Reliance Industries Ltd 5.6%, Bharti Airtel Ltd 4.2%, Infosys Ltd 2.5%
 Sector mix: Financial services 31.1%, Consumer cyclical 12.2%, Industrials 9.7%, Technology 8.4%
@@ -6890,7 +6922,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 25.5% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.51 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +19.0% above the current prices
+Weighted price target: +17.9% above the current prices
 Holdings read: HDFCBANK.NS, ICICIBANK.NS, RELIANCE.NS, BHARTIARTL.NS, INFY.NS
 Recent rating changes among them: none reported
 ```
@@ -6913,8 +6945,8 @@ _Not available today._
 
 ```text
 Direction: money coming in (1 month)
-Share count change: 1 week: +2.5% (180.43M) over 7d | 1 month: +34.2% (1.92B) over 32d | 3 months: +2.5% (187.19M) over 90d
-Shares outstanding: 147.16M | fund size: 7.53B
+Share count change: 1 week: +1.3% (97.93M) over 7d | 1 month: +33.1% (1.89B) over 30d | 3 months: +2.6% (193.48M) over 90d
+Shares outstanding: 147.79M | fund size: 7.58B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -6926,20 +6958,26 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares U.S. Aerospace & Defense ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518b09b4a4465ad257a6d1e34ba27&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fita&c=6720567841939987611&mkt=en-us)  
-  <sub>Insider, 16h ago</sub>  
+- [iShares U.S. Aerospace & Defense ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669bff6d24400811abf7e4111d9d3&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fita&c=6720567841939987611&mkt=en-us)  
+  <sub>Insider, 21h ago</sub>  
   Live iShares U.S. Aerospace & Defense ETF price, chart, historical prices and fund holdings from Markets Insider.
+- [My 2027 Thematic Playbook For The Global Arms Race](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669bff6d24400811abf7e4111d9d3&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4981114-my-2027-thematic-playbook-for-the-global-arms-race&c=10653759530475349495&mkt=en-us)  
+  <sub>Seeking Alpha, 31h ago</sub>  
+  Defense contractors' procurement outlook has a $322.6 billion incremental FY2027 Pentagon request, but ETFs lack relative strength.
+- [iShares U.S. Aerospace & Defense ETF (ITA)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669bff6d24400811abf7e4111d9d3&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fITA%2fseasonality%2f&c=4927901233891336915&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  This price reflects trading activity during the overnight session on the Blue Ocean ATS, available 8 PM to 4 AM ET, Sunday through Thursday, when regular markets are closed. The above button links to ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -6949,13 +6987,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 75.21 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 73.43 (+2.4%), 50d 71.28 (+5.5%), 200d 74.79 (+0.6%); 50d below 200d
-Momentum: RSI(14) 59.6 | MACD 1.177 vs signal 0.958 (histogram 0.219)
-Returns: 1d +0.2% | 5d +1.2% | 1m +5.6% | 3m +8.9%
-52-week range: 66.17 - 84.41 (now 49.6% of the way up)
-Volatility: ATR(14) 1.33 (1.8% of price) | annualised 20d 23.1%
-Volume: 0.03x the 20-day average
+Last close 73.81 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 73.46 (+0.5%), 50d 71.38 (+3.4%), 200d 74.77 (-1.3%); 50d below 200d
+Momentum: RSI(14) 53.4 | MACD 1.036 vs signal 0.969 (histogram 0.067)
+Returns: 1d -1.4% | 5d -2.0% | 1m +2.3% | 3m +6.4%
+52-week range: 66.17 - 84.41 (now 41.9% of the way up)
+Volatility: ATR(14) 1.36 (1.8% of price) | annualised 20d 23.7%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -6972,7 +7010,7 @@ _Not available today._
 Fund type: Industrials
 What it holds: P/E 29.26 | P/B 5.85 | P/S 2.97 | 3y earnings growth n/a
 Yield: 0.3%
-Three-year record: +22.2% a year | beta to the market 0.99
+Three-year record: +21.9% a year | beta to the market 0.99
 Cost and size: expense ratio 0.37% | net assets 11.69B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: GE Aerospace 21.6%, RTX Corp 16.8%, Boeing Co 6.7%, Lockheed Martin Corp 5.3%, Northrop Grumman Corp 5.0%
@@ -7016,7 +7054,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 55.4% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.74 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +11.7% above the current prices
+Weighted price target: +13.7% above the current prices
 Holdings read: GE, RTX, BA, LMT, NOC
 Recent rating changes among them:
   - GE: 2026-10-21 UBS: main, Buy -> Buy
@@ -7044,8 +7082,8 @@ _Not available today._
 
 ```text
 Direction: money going out (1 month)
-Share count change: 1 week: -5.3% (-658.25M) over 7d | 1 month: -12.9% (-1.72B) over 32d | 3 months: +137.8% (6.75B) over 90d
-Shares outstanding: 154.89M | fund size: 11.65B
+Share count change: 1 week: -0.9% (-99.91M) over 7d | 1 month: -10.3% (-1.33B) over 30d | 3 months: +139.4% (6.70B) over 90d
+Shares outstanding: 155.90M | fund size: 11.51B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -7057,23 +7095,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares U.S. Transportation ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518b3b2b9443c8b1fd6e35e8cba3b&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-transportation-average-etf-us4642871929&c=5213877591395758126&mkt=en-us)  
-  <sub>Business Insider, 66h ago</sub>  
-  Latest quote: 72.59-8.03 (-9.96%) No data available Try again later Snapshot Updated Dec 27, 2026 11:20:01 PM ET Historical Prices No data available Try again later ...
-- [运输指数ETF-iShares收跌0.59%，成交额3017.38万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518b3b2b9443c8b1fd6e35e8cba3b&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9455275.shtml&c=702015028406179238&mkt=en-us)  
+- [iShares U.S. Transportation ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669c2b41d4ee9b8ee782d2870c10b&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fishares-transportation-average-etf-us4642871929&c=5213877591395758126&mkt=en-us)  
+  <sub>Business Insider, 18h ago</sub>  
+  Latest quote: 79.87 0.00 (0.00%) No data available Try again later Snapshot Updated Dec 30, 2026 11:38:01 PM ET Historical Prices No data available Try again later ...
+- [运输指数ETF-iShares收跌0.6%，成交额2422.38万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669c2b41d4ee9b8ee782d2870c10b&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvs0417141.shtml&c=15737422871836285877&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，运输指数ETF-iShares（IYT）收跌0.59%，报80.35美元，成交额3017.38万美元，市值19.4亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，运输指数ETF-iShares（IYT）收跌0.6%，报79.87美元，成交额2422.38万美元，市值19.29亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -7083,12 +7121,12 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 80.60 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 80.16 (+0.5%), 50d 81.30 (-0.9%), 200d 82.20 (-1.9%); 50d below 200d
-Momentum: RSI(14) 51.2 | MACD -0.385 vs signal -0.652 (histogram 0.267)
-Returns: 1d +0.3% | 5d +1.9% | 1m -2.3% | 3m +2.6%
-52-week range: 72.18 - 90.01 (now 47.2% of the way up)
-Volatility: ATR(14) 1.27 (1.6% of price) | annualised 20d 21.4%
+Last close 79.17 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 79.88 (-0.9%), 50d 81.27 (-2.6%), 200d 82.22 (-3.7%); 50d below 200d
+Momentum: RSI(14) 45.1 | MACD -0.462 vs signal -0.624 (histogram 0.161)
+Returns: 1d -0.9% | 5d -1.2% | 1m -5.3% | 3m +0.2%
+52-week range: 72.18 - 90.01 (now 39.2% of the way up)
+Volatility: ATR(14) 1.27 (1.6% of price) | annualised 20d 21.3%
 Volume: 0.02x the 20-day average
 ```
 
@@ -7106,7 +7144,7 @@ _Not available today._
 Fund type: Industrials
 What it holds: P/E 22.16 | P/B 3.99 | P/S 1.36 | 3y earnings growth n/a
 Yield: 0.9%
-Three-year record: +8.0% a year | beta to the market 1.13
+Three-year record: +8.1% a year | beta to the market 1.13
 Cost and size: expense ratio 0.37% | net assets 2.00B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: Union Pacific Corp 18.3%, Uber Technologies Inc 13.8%, CSX Corp 9.8%, United Parcel Service Inc Class B 5.1%, Delta Air Lines Inc 4.7%
@@ -7150,7 +7188,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 51.7% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.77 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +24.2% above the current prices
+Weighted price target: +26.2% above the current prices
 Holdings read: UNP, UBER, CSX, UPS, DAL
 Recent rating changes among them:
   - UNP: 2026-11-05 Baird: down, Outperform -> Neutral
@@ -7177,9 +7215,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 2.80M | fund size: 225.68M
+Direction: money coming in (1 month)
+Share count change: 1 week: -3.5% (-71.78M) over 8d | 1 month: +2.4% (46.80M) over 30d | 3 months: -10.3% (-225.90M) over 90d
+Shares outstanding: 24.89M | fund size: 1.97B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -7191,23 +7229,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [KRE Breaks Below $65.05 Support](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189070414c1bb8fa16d8c67f6e37&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f150%2fKRE_Risk_Channels_and_Responsive_Allocation_122926114401_1798605842.html&c=12484789791738621039&mkt=en-us)  
-  <sub>Stock Traders Daily, 18h ago</sub>  
-  KRE broke below long-term support at $65.05 on Dec 9; that level now acts as resistance. Bearish signals across all timeframes. Dec 29 analysis.
-- [区域银行指数ETF-SPDR KBW收跌0.49%，成交额5.58亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189070414c1bb8fa16d8c67f6e37&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqw1502405.shtml&c=8760441317574861225&mkt=en-us)  
+- [Regional Bank Stocks Are Having Their Worst Month Since the 2023 Banking Crisis](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669aac19049c791666856abb8b647&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f30%2fregional-bank-stocks-are-having-their-worst-month-since-the-2023-banking-crisis%2f&c=5029860299112774553&mkt=en-us)  
+  <sub>24/7 Wall St., 27h ago</sub>  
+  Rate worries started the slide, but a new Dallas Fed survey hints at a second threat building inside bank loan books. Big lenders and small ones are both sinking, and one cheap-looking valuation may ...
+- [区域银行指数ETF-SPDR KBW收跌1.77%，成交额9.03亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669aac19049c791666856abb8b647&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvs0409681.shtml&c=6772080702779046796&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，区域银行指数ETF-SPDR KBW（KRE）收跌0.49%，报61.18美元，成交额5.58亿美元，市值36.01亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，区域银行指数ETF-SPDR KBW（KRE）收跌1.77%，报60.1美元，成交额9.03亿美元，市值35.37亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -7217,13 +7255,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 60.76 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 62.86 (-3.3%), 50d 68.09 (-10.8%), 200d 70.67 (-14.0%); 50d below 200d
-Momentum: RSI(14) 27.4 | MACD -2.153 vs signal -2.311 (histogram 0.159)
-Returns: 1d -0.7% | 5d +0.3% | 1m -12.5% | 3m -12.5%
-52-week range: 60.24 - 77.93 (now 3.0% of the way up)
-Volatility: ATR(14) 1.07 (1.8% of price) | annualised 20d 16.3%
-Volume: 0.03x the 20-day average
+Last close 59.51 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 62.38 (-4.6%), 50d 67.85 (-12.3%), 200d 70.65 (-15.8%); 50d below 200d
+Momentum: RSI(14) 23.5 | MACD -2.214 vs signal -2.300 (histogram 0.087)
+Returns: 1d -1.0% | 5d -2.5% | 1m -13.6% | 3m -14.9%
+52-week range: 59.51 - 77.93 (now 0.0% of the way up)
+Volatility: ATR(14) 1.10 (1.8% of price) | annualised 20d 16.8%
+Volume: 0.10x the 20-day average
 ```
 
 </details>
@@ -7240,7 +7278,7 @@ _Not available today._
 Fund type: Financial
 What it holds: P/E 11.75 | P/B 1.22 | P/S 3.48 | 3y earnings growth n/a
 Yield: 2.3%
-Three-year record: +7.7% a year | beta to the market 0.90
+Three-year record: +8.1% a year | beta to the market 0.90
 Cost and size: expense ratio 0.35% | net assets 4.01B
 What it is made of: Stocks 99.8%, Cash 0.2%
 Largest holdings: Valley National Bancorp 1.2%, United Community Banks Inc 1.2%, Eastern Bankshares Inc Ordinary Shares 1.2%, Glacier Bancorp Inc 1.2%, Bank OZK 1.2%
@@ -7284,7 +7322,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 5.9% of the fund by weight  -- thin, so read this as a fact about that slice rather than the fund
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.79 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +35.2% above the current prices
+Weighted price target: +38.4% above the current prices
 Holdings read: VLY, UCB, EBC, GBCI, OZK
 Recent rating changes among them:
   - VLY: 2026-11-03 Barclays: main, Equal-Weight -> Equal-Weight
@@ -7312,8 +7350,8 @@ _Not available today._
 
 ```text
 Direction: money coming in (1 month)
-Share count change: 1 week: -0.3% (-12.98M) over 7d | 1 month: +13.9% (484.52M) over 32d | 3 months: +14.9% (513.51M) over 90d
-Shares outstanding: 65.29M | fund size: 3.97B
+Share count change: 1 week: -0.9% (-35.98M) over 7d | 1 month: +15.2% (513.92M) over 30d | 3 months: +14.2% (484.42M) over 90d
+Shares outstanding: 65.59M | fund size: 3.90B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -7325,26 +7363,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Seven Saudi Ports Told to Evacuate: The Price Effect Is in Freight, Not Barrels](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3519281ec04a0b803a81b40567172c&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fseven-saudi-ports-told-to-evacuate-the-price-effect-is-in-freight-not-barrels-2612%2f&c=8576621004335874876&mkt=en-us)  
-  <sub>ainvest, 17h ago</sub>  
-  Reuters' reporting on the December 18 wave of Houthi claims — two refineries, two power stations and the Hawiyah gas plant — concluded that no disruption to Saudi oil production or exports from those ...
-- [Nabors: Saudi Delays Are Flattering The Cash Flow Upgrade](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3519281ec04a0b803a81b40567172c&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980872-nabors-saudi-delays-are-flattering-the-cash-flow-upgrade&c=11028358003609152967&mkt=en-us)  
-  <sub>Seeking Alpha, 31h ago</sub>  
-  Nabors raises its free cash flow outlook by $80 million, partly reflecting delayed Saudi rig payments and customer invoice sales amid substantial debt.
-- [Saudi Court Suspends Order for Jazadco to Pay Saudi Industrial Development Fund](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3519281ec04a0b803a81b40567172c&url=https%3a%2f%2fwww.marketscreener.com%2fnews%2fsaudi-court-suspends-order-for-jazadco-to-pay-saudi-industrial-development-fund-ce7959d8d18af727&c=10176922630965090126&mkt=en-us)  
-  <sub>MarketScreener, 10h ago</sub>  
-  Jazadco Ordered to Pay SAR101 Million Over Loan to Al-Reef Sugar Refining MT Dec. 21 Jazan Development And Investment Company Receives Enforcement Order From Saudi Industrial Development Fund CI Nov.
+- [Saudi Arabia's foreign-investment boom is gross](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a111ce94ec6a78416705a66bb84&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fsaudi-arabias-foreign-investment-boom-is-gross-2612%2f&c=9231262432863342665&mkt=en-us)  
+  <sub>ainvest, 12h ago</sub>  
+  Saudi Arabia's 2025 FDI gross inflows rose 33.5% to SR159.1bn ($42.4bn), but outflows nearly doubled to SR77.7bn, leaving net inflows up 1.7% at SR81.4bn.
+- [The Saudi Prince Who Got Rich on Citi Is Selling Citi Stock](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a111ce94ec6a78416705a66bb84&url=https%3a%2f%2fwww.aol.com%2farticles%2fsaudi-prince-got-rich-citi-154241000.html&c=18285398733749863202&mkt=en-us)  
+  <sub>AOL, 31h ago</sub>  
+  Years ago, Prince Alwaleed's company was said to never sell its Citigroup shares. Now Kingdom Holding has quietly unloaded part of the position just as Citi wins a Saudi license, and the timing raises ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -7354,13 +7389,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 33.60 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 34.49 (-2.6%), 50d 34.79 (-3.4%), 200d 37.21 (-9.7%); 50d below 200d
-Momentum: RSI(14) 34.4 | MACD -0.461 vs signal -0.383 (histogram -0.078)
-Returns: 1d +0.4% | 5d -1.3% | 1m -5.2% | 3m -7.5%
-52-week range: 33.47 - 40.63 (now 1.8% of the way up)
-Volatility: ATR(14) 0.29 (0.9% of price) | annualised 20d 14.4%
-Volume: 0.12x the 20-day average
+Last close 33.50 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 34.37 (-2.5%), 50d 34.76 (-3.6%), 200d 37.19 (-9.9%); 50d below 200d
+Momentum: RSI(14) 33.6 | MACD -0.477 vs signal -0.405 (histogram -0.073)
+Returns: 1d +0.4% | 5d -0.9% | 1m -5.7% | 3m -7.2%
+52-week range: 33.36 - 40.63 (now 1.9% of the way up)
+Volatility: ATR(14) 0.30 (0.9% of price) | annualised 20d 14.1%
+Volume: 0.01x the 20-day average
 ```
 
 </details>
@@ -7377,8 +7412,8 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 13.75 | P/B 1.80 | P/S 2.80 | 3y earnings growth n/a
 Yield: 2.9%
-Three-year record: -4.5% a year | beta to the market 0.11
-Cost and size: expense ratio 0.75% | net assets 558.30M
+Three-year record: -4.6% a year | beta to the market 0.11
+Cost and size: expense ratio 0.74% | net assets 558.30M
 What it is made of: Stocks 99.8%, Cash 0.2%
 Largest holdings: Al Rajhi Bank 14.8%, Saudi Arabian Oil Co 13.2%, Saudi National Bank 9.0%, Saudi Arabian Mining Co 4.6%, Saudi Telecom Co 4.5%
 Sector mix: Financial services 42.9%, Energy 13.7%, Basic materials 13.5%, Communication services 7.1%
@@ -7420,8 +7455,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 46.1% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 2.13 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +19.8% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 2.34 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +19.3% above the current prices
 Holdings read: 1120.SR, 2222.SR, 1180.SR, 1211.SR, 7010.SR
 Recent rating changes among them: none reported
 ```
@@ -7444,8 +7479,8 @@ _Not available today._
 
 ```text
 Direction: money coming in (1 month)
-Share count change: 1 week: +1.1% (5.86M) over 7d | 1 month: +4.2% (22.59M) over 32d | 3 months: -3.7% (-21.61M) over 90d
-Shares outstanding: 16.64M | fund size: 559.19M
+Share count change: 1 week: +1.5% (8.20M) over 7d | 1 month: +3.9% (20.98M) over 30d | 3 months: -4.9% (-28.85M) over 90d
+Shares outstanding: 16.64M | fund size: 557.34M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -7457,26 +7492,35 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [iShares MSCI China ETF (MCHI)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190b3a48451d8cd45f353e14fe6b&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fMCHI%2fsec-filing%2f&c=14814221313659703824&mkt=en-us)  
-  <sub>Yahoo Finance, 26h ago</sub>  
-  This price reflects trading activity during the overnight session on the Blue Ocean ATS, available 8 PM to 4 AM ET, Sunday through Thursday, when regular markets are closed. The above button links to ...
-- [Asian stocks diverge amid fresh U.S.-China tech restrictions and steady U.S. futures](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190b3a48451d8cd45f353e14fe6b&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687374-asian-stocks-diverge-amid-fresh-us-china-tech-restrictions-steady-us-futures&c=3111076825831073368&mkt=en-us)  
+- [China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669fd08694c4ca1a18a6e1d0360f5&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fchina-s-nbs-manufacturing-pmi-edges-up-to-49-5-in-december-composite-hits-3-month-high%2far-AA2kEI92&c=10682955237516748709&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 17h ago</sub>  
+  China’s official NBS Manufacturing PMI ticked up to 49.5 in December from 49.4 in November, matching market expectations. While the reading marks a third straight month of contraction, it reflects the ...
+- [China's Non-Manufacturing PMI Hit 50.0. Its New-Orders Gauge Is 45.6.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669fd08694c4ca1a18a6e1d0360f5&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fchinas-non-manufacturing-pmi-hit-50-point-0-its-new-orders-gauge-is-45-point-6-2612%2f&c=15675678542688566283&mkt=en-us)  
+  <sub>ainvest, 14h ago</sub>  
+  China's December non-manufacturing PMI rose to 50.0 from 49.7, beating the 49.7 consensus, while manufacturing was 49.5 and composite 50.4.
+- [China's $1 Trillion 'Six Networks' Plan Is Not the Stimulus It Looks Like](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669fd08694c4ca1a18a6e1d0360f5&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fchinas-1-trillion-six-networks-plan-is-not-the-stimulus-it-looks-like-2612%2f&c=1788351243324377978&mkt=en-us)  
+  <sub>ainvest, 11h ago</sub>  
+  China's six-network plan, with NDRC expecting over 7T yuan ($1.05T) of 2026 related investment, is more capital reallocation than stimulus.
+- [iShares MSCI China ETF (MCHI)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669fd08694c4ca1a18a6e1d0360f5&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fMCHI%2flatest-news%2f&c=12575619679036144399&mkt=en-us)  
+  <sub>Yahoo Finance, 24h ago</sub>  
+  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
+- [Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669fd08694c4ca1a18a6e1d0360f5&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687728-asian-markets-trade-mixed-on-final-day-of-2026-as-china-pmi-stabilizes-trump-sets-15-copper-tariff&c=7171882844660033273&mkt=en-us)  
   <sub>Seeking Alpha, 17h ago</sub>  
-  Asian equity markets traded mixed on Wednesday as renewed U.S.-China trade tensions weighed on sentiment. President Donald Trump said he would allow legislation tightening restrictions on China's acce ...
-- [中国ETF-iShares MSCI收跌0.55%，成交额6218.65万美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35190b3a48451d8cd45f353e14fe6b&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqu0917156.shtml&c=4871411075002915573&mkt=en-us)  
+  Asian equity markets traded mixed on Thursday, the final trading day of 2026, with exchanges in Japan and South Korea closed for year-end holidays while investors digested fresh U.S. tariff ...
+- [中国ETF-iShares MSCI收涨0.54%，成交额1.38亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669fd08694c4ca1a18a6e1d0360f5&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhpu0533990.shtml&c=16440002011193928233&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，中国ETF-iShares MSCI（MCHI）收跌0.55%，报46.63美元，成交额6218.65万美元，市值53.25亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，中国ETF-iShares MSCI（MCHI）收涨0.54%，报46.88美元，成交额1.38亿美元，市值53.54亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -7486,13 +7530,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 47.23 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 46.87 (+0.8%), 50d 48.21 (-2.0%), 200d 53.15 (-11.1%); 50d below 200d
-Momentum: RSI(14) 49.1 | MACD -0.348 vs signal -0.521 (histogram 0.173)
-Returns: 1d +1.3% | 5d +0.7% | 1m -1.1% | 3m -9.5%
-52-week range: 45.88 - 64.26 (now 7.3% of the way up)
-Volatility: ATR(14) 0.64 (1.3% of price) | annualised 20d 16.3%
-Volume: 0.06x the 20-day average
+Last close 47.47 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 46.84 (+1.3%), 50d 48.14 (-1.4%), 200d 53.09 (-10.6%); 50d below 200d
+Momentum: RSI(14) 51.4 | MACD -0.302 vs signal -0.482 (histogram 0.180)
+Returns: 1d +1.2% | 5d +0.4% | 1m -0.5% | 3m -8.9%
+52-week range: 45.88 - 64.26 (now 8.6% of the way up)
+Volatility: ATR(14) 0.64 (1.4% of price) | annualised 20d 16.4%
+Volume: 0.11x the 20-day average
 ```
 
 </details>
@@ -7509,8 +7553,8 @@ _Not available today._
 Fund type: Greater China Region
 What it holds: P/E 11.07 | P/B 1.25 | P/S 1.25 | 3y earnings growth n/a
 Yield: 2.3%
-Three-year record: +7.3% a year | beta to the market 0.51
-Cost and size: expense ratio 0.59% | net assets 5.41B
+Three-year record: +6.9% a year | beta to the market 0.51
+Cost and size: expense ratio 0.53% | net assets 5.41B
 What it is made of: Stocks 99.6%, Cash 0.4%
 Largest holdings: Tencent Holdings Ltd 12.7%, Alibaba Group Holding Ltd Ordinary Shares 8.9%, China Construction Bank Corp Class H 4.9%, Industrial And Commercial Bank Of China Ltd Class H 2.9%, Xiaomi Corp Class B 2.6%
 Sector mix: Financial services 23.0%, Consumer cyclical 23.0%, Communication services 16.8%, Technology 10.6%
@@ -7553,7 +7597,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 32.0% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.35 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +66.3% above the current prices
+Weighted price target: +66.8% above the current prices
 Holdings read: 0700.HK, 9988.HK, 00939, 01398, 1810.HK
 Recent rating changes among them: none reported
 ```
@@ -7575,9 +7619,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: money going out (1 month)
-Share count change: 1 week: -0.9% (-48.98M) over 7d | 1 month: -2.5% (-142.64M) over 32d | 3 months: -4.0% (-225.33M) over 90d
-Shares outstanding: 115.51M | fund size: 5.46B
+Direction: money coming in (1 month)
+Share count change: 1 week: +0.4% (23.34M) over 7d | 1 month: +1.2% (65.19M) over 30d | 3 months: -4.3% (-244.79M) over 90d
+Shares outstanding: 115.98M | fund size: 5.51B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -7589,29 +7633,26 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [SMH at a Critical Juncture: This Level Must Hold to Prevent Another Leg Lower](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a56ea54af1b73741e8c383884e&url=https%3a%2f%2fwww.barrons.com%2finvestor-circle%2fcommunity%2fsmh-at-a-critical-juncture-this-level-must-hold-to-prevent-another-leg-lower-191&c=7109172901583139876&mkt=en-us)  
-  <sub>Barron's, 30h ago</sub>  
-  The semiconductors continue to trend lower, with the VanEck Semiconductor ETF 33% below its 52 week high showing weakness across the sector. One ...
-- [VanEck Semiconductor ETF (SMH)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a56ea54af1b73741e8c383884e&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fSMH%2fpress-releases%2f&c=7086357262105356235&mkt=en-us)  
-  <sub>Yahoo Finance, 26h ago</sub>  
-  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
-- [The 5 Best Semiconductor ETFs for 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a56ea54af1b73741e8c383884e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-5-best-semiconductor-etfs-for-2027%2far-AA2kyNYr&c=2307852963029287616&mkt=en-us)  
-  <sub>The Motley Fool on MSN, 27h ago</sub>  
-  The next phase of the AI revolution could create a new set of semiconductor winners in 2027.
-- [Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a56ea54af1b73741e8c383884e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fprediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-p-500%2far-AA2kAasi&c=5312820840178899272&mkt=en-us)  
-  <sub>The Motley Fool on MSN, 19h ago</sub>  
-  Another year of impressive earnings growth for chipmakers could translate to a surprisingly modest gain for the fund.
+- [Should you invest in the Invesco PHLX Semiconductor ETF (SOXQ)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b850ee4dc293f9cef36158a0d1&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fshould-you-invest-in-the-invesco-phlx-semiconductor-etf-soxq%2far-AA2kFTl5&c=17119464658882193000&mkt=en-us)  
+  <sub>Zacks Investment Research on MSN, 12h ago</sub>  
+  If you're interested in broad exposure to the Technology - Semiconductors segment of the equity market, look no further than the Invesco PHLX Semiconductor ETF (SOXQ), a passively managed exchange ...
+- [From AI darling to ETF liability? Nvidia’s 2027 outlook raises a red flag](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b850ee4dc293f9cef36158a0d1&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2ffrom-ai-darling-to-etf-liability-nvidia-s-2027-outlook-raises-a-red-flag%2far-AA2kDJb6&c=13045814161312305609&mkt=en-us)  
+  <sub>Benzinga on MSN, 28h ago</sub>  
+  Nvidia Corp. (NASDAQ:NVDA) shares fell over 2% Wednesday. The chipmaker was the undisputed darling of Wall Street’s artificial intelligence (AI) trade, but after a bruising correction in late 2026, ...
+- [SOXL Turns a 1.9% Chip Slide Into a Much Bigger Loss - Here’s the Hidden Cost of 3x Leverage](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b850ee4dc293f9cef36158a0d1&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fsoxl-turns-a-19-chip-slide-into-a-much-bigger-loss-here-s-the-hidden-cost-of-3x-leverage%2far-AA2kGaEr&c=6587171231006834938&mkt=en-us)  
+  <sub>FinanceBuzz Money on MSN, 12h ago</sub>  
+  Chip stocks fell 1.9% on Tuesday, and one popular fund lost about three times as much. Here's what a 3x fund's daily reset can do to your money over time.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -7621,13 +7662,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 442.75 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 441.61 (+0.3%), 50d 470.83 (-6.0%), 200d 530.17 (-16.5%); 50d below 200d
-Momentum: RSI(14) 47.1 | MACD -5.158 vs signal -8.611 (histogram 3.453)
-Returns: 1d -0.3% | 5d -0.2% | 1m -1.4% | 3m -27.3%
-52-week range: 360.13 - 668.91 (now 26.8% of the way up)
-Volatility: ATR(14) 19.57 (4.4% of price) | annualised 20d 58.0%
-Volume: 0.05x the 20-day average
+Last close 434.02 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 440.26 (-1.4%), 50d 468.47 (-7.4%), 200d 530.33 (-18.2%); 50d below 200d
+Momentum: RSI(14) 44.8 | MACD -6.093 vs signal -8.179 (histogram 2.086)
+Returns: 1d -0.7% | 5d -3.9% | 1m -7.1% | 3m -29.7%
+52-week range: 360.13 - 668.91 (now 23.9% of the way up)
+Volatility: ATR(14) 19.00 (4.4% of price) | annualised 20d 57.6%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -7644,7 +7685,7 @@ _Not available today._
 Fund type: Technology
 What it holds: P/E 28.61 | P/B 9.58 | P/S 10.90 | 3y earnings growth n/a
 Yield: 0.2%
-Three-year record: +37.4% a year | beta to the market 2.32
+Three-year record: +36.9% a year | beta to the market 2.32
 Cost and size: expense ratio 0.35% | net assets 60.13B
 What it is made of: Stocks 100.0%, Cash 0.0%
 Largest holdings: NVIDIA Corp 17.7%, Taiwan Semiconductor Manufacturing Co Ltd ADR 9.9%, Broadcom Inc 6.4%, Texas Instruments Inc 6.4%, Advanced Micro Devices Inc 5.3%
@@ -7688,7 +7729,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 45.7% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.59 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +52.0% above the current prices
+Weighted price target: +54.5% above the current prices
 Holdings read: NVDA, TSM, AVGO, TXN, AMD
 Recent rating changes among them:
   - NVDA: 2026-11-12 Melius Research: down, Buy -> Hold
@@ -7715,9 +7756,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 11.67M | fund size: 5.17B
+Direction: money going out (1 month)
+Share count change: 1 week: +5.4% (2.99B) over 8d | 1 month: -10.5% (-6.91B) over 30d | 3 months: +21.2% (10.29B) over 90d
+Shares outstanding: 135.35M | fund size: 58.75B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -7736,11 +7777,11 @@ _No news found for this one today._
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -7750,13 +7791,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 28.70 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 28.38 (+1.1%), 50d 29.86 (-3.9%), 200d 36.82 (-22.1%); 50d below 200d
-Momentum: RSI(14) 48.4 | MACD -0.586 vs signal -0.771 (histogram 0.185)
-Returns: 1d -0.1% | 5d +4.2% | 1m -2.1% | 3m -15.1%
-52-week range: 27.06 - 43.74 (now 9.8% of the way up)
-Volatility: ATR(14) 0.49 (1.7% of price) | annualised 20d 28.3%
-Volume: 0.01x the 20-day average
+Last close 29.43 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 28.36 (+3.8%), 50d 29.80 (-1.2%), 200d 36.77 (-20.0%); 50d below 200d
+Momentum: RSI(14) 55.0 | MACD -0.448 vs signal -0.706 (histogram 0.259)
+Returns: 1d +2.7% | 5d +6.7% | 1m -1.9% | 3m -14.4%
+52-week range: 27.06 - 43.74 (now 14.2% of the way up)
+Volatility: ATR(14) 0.52 (1.8% of price) | annualised 20d 30.0%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -7773,7 +7814,7 @@ _Not available today._
 Fund type: Focused Region
 What it holds: P/E 9.50 | P/B 0.90 | P/S 0.47 | 3y earnings growth n/a
 Yield: 2.8%
-Three-year record: -1.1% a year | beta to the market 0.59
+Three-year record: -0.2% a year | beta to the market 0.59
 Cost and size: expense ratio 0.59% | net assets 158.80M
 What it is made of: Stocks 100.3%, Cash -0.3%
 Largest holdings: Aselsan Elektronik Sanayi Ve Ticaret AS 13.5%, Tupras-Turkiye Petrol Rafineleri AS 11.5%, Bim Birlesik Magazalar AS 10.4%, Koc Holding AS 4.9%, Turk Hava Yollari AO 4.6%
@@ -7816,8 +7857,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 44.8% of the fund by weight
-Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.80 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +29.1% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.77 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +26.2% above the current prices
 Holdings read: ASELS.IS, TUPRS.IS, BIMAS.IS, KCHOL.IS, THYAO.IS
 Recent rating changes among them: none reported
 ```
@@ -7840,15 +7881,15 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 15.65M | fund size: 449.16M
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 15.65M | fund size: 460.66M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
 
 **Data that was missing** (counted as 0.00, never guessed):
-- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 5 headline(s), none naming TUR)
+- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 8 headline(s), none naming TUR)
 
 ### US real estate (VNQ) · Sector or country — no answer, no confidence given
 
@@ -7856,29 +7897,29 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Vanguard Real Estate ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c84f7d45b6ba79dc979b29efba&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fvanguard-real-estate-index-fund-etf-shares-us9229085538&c=9598478002496943441&mkt=en-us)  
-  <sub>Business Insider, 11h ago</sub>  
-  Latest quote: 97.78 +0.34 (+0.35%) No data available Try again later Snapshot Updated Dec 30, 2026 07:02:01 AM ET Historical Prices No data available Try again later ...
-- [Five REIT ETFs worth tracking: yields, returns, and costs compared](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c84f7d45b6ba79dc979b29efba&url=https%3a%2f%2ffinance.yahoo.com%2freal-estate%2farticles%2ffive-reit-etfs-worth-tracking-230905873.html&c=13290635085965120528&mkt=en-us)  
-  <sub>Yahoo Finance, 24h ago</sub>  
-  A screen of REIT and real estate ETFs returned a clear pattern. Four of the five picks below are US-focused, and one adds global reach. Prices and returns are index snapshots and may lag live quotes.
-- [CSRE: An Actively Managed REIT Refuge From The AI Trend](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c84f7d45b6ba79dc979b29efba&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980940-csre-an-actively-managed-reit-refuge-from-the-ai-trend&c=16610661828526894468&mkt=en-us)  
-  <sub>Seeking Alpha, 26h ago</sub>  
-  The bull case for CSRE: it beat active and passive REIT ETF peers, and its recent negative correlation with AI stocks may hedge concentration.
-- [不动产信托指数ETF-Vanguard收跌0.65%，成交额2.31亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c84f7d45b6ba79dc979b29efba&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqq9429978.shtml&c=5797067170835905019&mkt=en-us)  
+- [Vanguard Real Estate ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d07de3427b947b5f0eacde5d20&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fvanguard-real-estate-index-fund-etf-shares-us9229085538&c=9598478002496943441&mkt=en-us)  
+  <sub>Business Insider, 29h ago</sub>  
+  Latest quote: 96.51-0.94 (-0.96%) No data available Try again later Snapshot Updated Dec 30, 2026 12:20:37 PM ET Historical Prices No data available Try again later ...
+- [VNQ - Vanguard Real Estate ETF Risk](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d07de3427b947b5f0eacde5d20&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fVNQ%2frisk&c=13470615976257862720&mkt=en-us)  
+  <sub>Seeking Alpha, 31h ago</sub>  
+  **NM signifies a non meaningful value. A dash signifies the data is not available.
+- [Vanguard Real Estate Index Fund ETF Shares](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d07de3427b947b5f0eacde5d20&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fetfs%2ftearsheet%2fsummary%3fs%3dVNQ%3aPCQ%3aUSD&c=7190859202643527403&mkt=en-us)  
+  <sub>Financial Times, 26h ago</sub>  
+  The investment seeks to provide a high level of income and moderate long-term capital appreciation by tracking the performance of the MSCI U.S. Investable Market Real Estate 25/50 Index that measures ...
+- [不动产信托指数ETF-Vanguard收跌1.38%，成交额3.02亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d07de3427b947b5f0eacde5d20&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhps4896755.shtml&c=9401522419278748228&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，不动产信托指数ETF-Vanguard（VNQ）收跌0.65%，报97.44美元，成交额2.31亿美元，市值394.67亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，不动产信托指数ETF-Vanguard（VNQ）收跌1.38%，报96.1美元，成交额3.02亿美元，市值389.24亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -7888,13 +7929,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 97.36 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 96.05 (+1.4%), 50d 95.25 (+2.2%), 200d 95.21 (+2.3%); 50d above 200d
-Momentum: RSI(14) 59.2 | MACD 0.667 vs signal 0.469 (histogram 0.198)
-Returns: 1d -0.1% | 5d +1.3% | 1m +2.3% | 3m +8.6%
-52-week range: 87.00 - 100.95 (now 74.2% of the way up)
-Volatility: ATR(14) 1.11 (1.1% of price) | annualised 20d 11.4%
-Volume: 0.05x the 20-day average
+Last close 95.44 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 95.99 (-0.6%), 50d 95.29 (+0.2%), 200d 95.21 (+0.2%); 50d above 200d
+Momentum: RSI(14) 47.7 | MACD 0.442 vs signal 0.447 (histogram -0.005)
+Returns: 1d -0.7% | 5d -1.5% | 1m +0.5% | 3m +7.0%
+52-week range: 87.00 - 100.95 (now 60.5% of the way up)
+Volatility: ATR(14) 1.16 (1.2% of price) | annualised 20d 12.8%
+Volume: 0.06x the 20-day average
 ```
 
 </details>
@@ -7911,7 +7952,7 @@ _Not available today._
 Fund type: Real Estate
 What it holds: P/E 28.99 | P/B 2.42 | P/S 4.89 | 3y earnings growth n/a
 Yield: 3.6%
-Three-year record: +7.1% a year | beta to the market 0.78
+Three-year record: +7.3% a year | beta to the market 0.78
 Cost and size: expense ratio 0.13% | net assets 70.35B
 What it is made of: Stocks 99.2%, Cash 0.5%, Other 0.3%
 Largest holdings: Vanguard Real Estate II Index 14.6%, Welltower Inc 9.3%, Prologis Inc 6.4%, Equinix Inc 5.2%, American Tower Corp 4.6%
@@ -7955,7 +7996,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 40.0% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.61 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +9.0% above the current prices
+Weighted price target: +11.0% above the current prices
 Holdings read: VRTPX, WELL, PLD, EQIX, AMT
 Recent rating changes among them:
   - WELL: 2026-11-11 UBS: main, Buy -> Buy
@@ -7982,8 +8023,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 370.18M | fund size: 36.04B
+Share count change: 1 week: -1.6% (-1.10B) over 8d | 1 month: +0.0% (14.32M) over 30d | 3 months: -7.7% (-5.72B) over 90d
+Shares outstanding: 722.25M | fund size: 68.93B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -7995,26 +8036,29 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [State Street SPDR S&P Biotech ETF (XBI)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189938d24d36b23225efe8589f68&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXBI%2fseasonality%2f&c=13154069266911196819&mkt=en-us)  
+- [The U.S.-China Biotech Race: 3 Weiss ‘Buy’-Rated Plays to Watch in 2027](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b0486e4fdb8d0aa89bed6db99b&url=https%3a%2f%2fweissratings.com%2fen%2fweiss-ratings-daily%2fthe-u-s-china-biotech-race-3-weiss-buy-rated-plays-to-watch-in-2027&c=8958387783071067606&mkt=en-us)  
+  <sub>weissratings, 19h ago</sub>  
+  Big Pharma is racing to buy the next wave of blockbuster drugs as Washington moves to give U.S. biotech an edge.
+- [State Street SPDR S&P Biotech ETF (XBI)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b0486e4fdb8d0aa89bed6db99b&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXBI%2fseasonality%2f&c=13154069266911196819&mkt=en-us)  
   <sub>Yahoo Finance, 26h ago</sub>  
   This price reflects trading activity during the overnight session on the Blue Ocean ATS, available 8 PM to 4 AM ET, Sunday through Thursday, when regular markets are closed. The above button links to ...
-- [State Street SPDR S&P Biotech ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189938d24d36b23225efe8589f68&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fspdr-sp-biotech-etf-us78464a8707&c=11712111735741111465&mkt=en-us)  
-  <sub>Insider, 15h ago</sub>  
-  Live State Street SPDR S&P Biotech ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [XBI Rejected at $163.36 Resistance, $151.34 Support Next](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189938d24d36b23225efe8589f68&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f78%2fTechnical_Reactions_to_XBI_Trends_in_Macro_Strategies_122926014401_1798569842.html&c=10184052977651133829&mkt=en-us)  
-  <sub>Stock Traders Daily, 28h ago</sub>  
-  XBI was rejected at long-term resistance of $163.36 on Dec 3 and is moving toward support at $151.34. Neutral signals across all timeframes. Dec 29 analysis.
+- [State Street SPDR S&P Biotech ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b0486e4fdb8d0aa89bed6db99b&url=https%3a%2f%2fmarkets.financialcontent.com%2fstreetinsider%2fquote%2fny%3axbi&c=5707444235101202715&mkt=en-us)  
+  <sub>markets.financialcontent, 26h ago</sub>  
+  Yes. State Street SPDR S&P Biotech ETF is publicly traded on the New York Stock Exchange. What exchange does State Street SPDR S&P Biotech ETF trade on? State Street SPDR S&P Biotech ETF trades on the ...
+- [Biotech-Aktien 2026: Moderna-Rally und Sektor-Comeback](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b0486e4fdb8d0aa89bed6db99b&url=https%3a%2f%2fwww.investor-verlag.de%2faktien-und-aktienhandel%2fusa%2fmoderna-aktie%2fbiotech-aktien-2026-moderna-rally-und-sektor-comeback%2f&c=13499676945563707147&mkt=en-us)  
+  <sub>Investor-Verlag, 11h ago</sub>  
+  Biotech-Aktien 2026 feiern ein starkes Comeback. Alle Zahlen zu Deals, Gewinnern, Verlierern und dem Ausblick.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -8024,13 +8068,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 154.95 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 158.26 (-2.1%), 50d 154.92 (+0.0%), 200d 147.66 (+4.9%); 50d above 200d
-Momentum: RSI(14) 47.1 | MACD 0.087 vs signal 0.672 (histogram -0.585)
-Returns: 1d +0.1% | 5d -0.4% | 1m -3.3% | 3m -1.7%
-52-week range: 118.78 - 169.55 (now 71.2% of the way up)
-Volatility: ATR(14) 3.44 (2.2% of price) | annualised 20d 23.0%
-Volume: 0.06x the 20-day average
+Last close 151.81 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 157.52 (-3.6%), 50d 154.84 (-2.0%), 200d 147.78 (+2.7%); 50d above 200d
+Momentum: RSI(14) 41.7 | MACD -0.433 vs signal 0.422 (histogram -0.854)
+Returns: 1d -0.5% | 5d -3.4% | 1m -5.3% | 3m -1.7%
+52-week range: 118.78 - 169.55 (now 65.1% of the way up)
+Volatility: ATR(14) 3.51 (2.3% of price) | annualised 20d 21.0%
+Volume: 0.08x the 20-day average
 ```
 
 </details>
@@ -8047,7 +8091,7 @@ _Not available today._
 Fund type: Health
 What it holds: P/E n/a | P/B 0.21 | P/S 0.13 | 3y earnings growth n/a
 Yield: 0.3%
-Three-year record: +19.8% a year | beta to the market 0.87
+Three-year record: +20.4% a year | beta to the market 0.87
 Cost and size: expense ratio 0.35% | net assets 10.86B
 What it is made of: Stocks 100.0%, Cash 0.0%
 Largest holdings: Moderna Inc 2.5%, Insmed Inc 1.9%, TG Therapeutics Inc 1.8%, Kymera Therapeutics Inc Ordinary Shares 1.8%, Biogen Inc 1.7%
@@ -8091,7 +8135,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 9.7% of the fund by weight  -- thin, so read this as a fact about that slice rather than the fund
 Ratings by weight: buy 58.1% | hold 41.9% | sell 0.0% (mean 2.20 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: -3.3% above the current prices
+Weighted price target: -2.8% above the current prices
 Holdings read: MRNA, INSM, TGTX, KYMR, BIIB
 Recent rating changes among them:
   - MRNA: 2026-11-09 Goldman Sachs: main, Neutral -> Neutral
@@ -8118,9 +8162,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +3.3% (345.95M) over 7d | 1 month: +0.3% (29.37M) over 32d | 3 months: -4.0% (-449.86M) over 90d
-Shares outstanding: 69.93M | fund size: 10.84B
+Direction: money coming in (1 month)
+Share count change: 1 week: +0.6% (61.26M) over 7d | 1 month: +1.8% (191.15M) over 30d | 3 months: -3.5% (-381.43M) over 90d
+Shares outstanding: 70.22M | fund size: 10.66B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -8132,26 +8176,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [FHFA House Price Index Retreats From Record High In October](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518cdb9b64bb2a84ed7c285f66ede&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980920-fhfa-house-price-index-retreats-from-record-high-october&c=1452193636961761013&mkt=en-us)  
-  <sub>Seeking Alpha, 28h ago</sub>  
-  The Federal Housing Finance Agency House Price Index unexpectedly fell in October. The index was down 0.6% to 441.9, missing the forecast of 0.1% monthly growth.
-- [S&P Cotality Case-Shiller Index: Price Growth Losing Momentum](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518cdb9b64bb2a84ed7c285f66ede&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980923-sp-cotality-case-shiller-index-price-growth-losing-momentum&c=2766274697990967262&mkt=en-us)  
-  <sub>Seeking Alpha, 28h ago</sub>  
-  Home prices rose for the 6th month, according to the S&P Cotality Case-Shiller index, but inflation continued to impact real housing returns. Seasonally adjusted, the index was up 0.1% MoM.
-- [房屋建筑商指数ETF-SPDR收跌0.54%，成交额1.18亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518cdb9b64bb2a84ed7c285f66ede&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqu0931614.shtml&c=4838210134989434267&mkt=en-us)  
+- [Is Another Slide in US Home Sales Coming in 2027 as Loan Rates Hover Near 7%? Implications for Builders (NYSEARCA:XHB)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d360104acea45feff34a1eca5a&url=https%3a%2f%2fkalkine.com.au%2fnews%2freal-estate%2fis-another-slide-in-us-home-sales-coming-in-2027-as-loan-rates-hover-near-7-implications-for-builders-nysearcaxhb&c=16211314777233295514&mkt=en-us)  
+  <sub>kalkine, 19h ago</sub>  
+  Is Another Slide in US Home Sales Coming in 2027 as Loan Rates Hover Near 7%? Implications for Builders (NYSEARCA:XHB) ...
+- [房屋建筑商指数ETF-SPDR收跌1.77%，成交额1.28亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669d360104acea45feff34a1eca5a&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfynvn8946847.shtml&c=18186404323539775942&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，房屋建筑商指数ETF-SPDR（XHB）收跌0.54%，报95.21美元，成交额1.18亿美元，市值15.61亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，房屋建筑商指数ETF-SPDR（XHB）收跌1.77%，报93.52美元，成交额1.28亿美元，市值15.34亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -8161,13 +8202,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 94.74 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 98.19 (-3.5%), 50d 99.92 (-5.2%), 200d 102.59 (-7.6%); 50d below 200d
-Momentum: RSI(14) 38.2 | MACD -1.601 vs signal -1.316 (histogram -0.285)
-Returns: 1d -0.5% | 5d -0.1% | 1m -7.8% | 3m -1.3%
-52-week range: 92.84 - 121.36 (now 6.7% of the way up)
-Volatility: ATR(14) 1.89 (2.0% of price) | annualised 20d 22.0%
-Volume: 0.02x the 20-day average
+Last close 91.93 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 97.61 (-5.8%), 50d 99.81 (-7.9%), 200d 102.53 (-10.3%); 50d below 200d
+Momentum: RSI(14) 31.8 | MACD -1.903 vs signal -1.449 (histogram -0.455)
+Returns: 1d -1.7% | 5d -3.7% | 1m -9.9% | 3m -5.0%
+52-week range: 91.93 - 121.36 (now 0.0% of the way up)
+Volatility: ATR(14) 1.96 (2.1% of price) | annualised 20d 22.8%
+Volume: 0.09x the 20-day average
 ```
 
 </details>
@@ -8228,7 +8269,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 20.0% of the fund by weight  -- thin, so read this as a fact about that slice rather than the fund
 Ratings by weight: buy 67.7% | hold 32.3% | sell 0.0% (mean 1.90 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +7.8% above the current prices
+Weighted price target: +10.8% above the current prices
 Holdings read: SN, CVCO, ALLE, MAS, CSL
 Recent rating changes among them:
   - SN: 2026-11-09 Guggenheim: main, Buy -> Buy
@@ -8256,8 +8297,8 @@ _Not available today._
 
 ```text
 Direction: money coming in (1 month)
-Share count change: 1 week: +0.3% (3.93M) over 7d | 1 month: +2.6% (38.93M) over 32d | 3 months: +17.9% (232.48M) over 90d
-Shares outstanding: 16.15M | fund size: 1.53B
+Share count change: 1 week: -0.5% (-6.89M) over 7d | 1 month: +4.0% (57.66M) over 30d | 3 months: +18.2% (229.98M) over 90d
+Shares outstanding: 16.24M | fund size: 1.49B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -8269,26 +8310,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Should you invest in the State Street Materials Select Sector SPDR ETF (XLB)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c4bcc14cb5971cdb9f98a7fb9b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fshould-you-invest-in-the-state-street-materials-select-sector-spdr-etf-xlb%2far-AA2kClce&c=17951608768815406439&mkt=en-us)  
-  <sub>Zacks Investment Research on MSN, 12h ago</sub>  
-  Designed to provide broad exposure to the Materials - Broad segment of the equity market, the State Street Materials Select Sector SPDR ETF (XLB) is a passively managed exchange traded fund launched ...
-- [XLB - State Street Materials Select Sector SPDR ETF Dividend Growth History](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c4bcc14cb5971cdb9f98a7fb9b&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fXLB%2fdividends%2fdividend-growth&c=2386194145729632190&mkt=en-us)  
-  <sub>Seeking Alpha, 31h ago</sub>  
-  Scan the QR code to download the mobile app.
-- [(XLB) Pivots Trading Plans and Risk Controls](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c4bcc14cb5971cdb9f98a7fb9b&url=https%3a%2f%2fnews.stocktradersdaily.com%2fcanada%2fxlb-pivots-trading-plans-and-risk-controls_20261229_e11dd8&c=3684861294628770155&mkt=en-us)  
-  <sub>Stock Traders Daily, 20h ago</sub>  
-  Pivot Points for iShares Core Canadian Long Term Bond Index ETF XLB that help investors see where to buy and sell XLB_ ...
+- [December's best-performing materials stocks show mixed full-year returns](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669ce0c1746c5bac47ce78606e259&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687815-decembers-best-performing-materials-stocks-show-mixed-full-year-returns&c=6681457800656700147&mkt=en-us)  
+  <sub>Seeking Alpha, 9h ago</sub>  
+  Cleveland-Cliffs and MP Materials led December materials stocks, up 13.83% and 13.22%; Nucor gained 70.53% in 2026, while MP Materials fell 16.77%.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -8298,13 +8333,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 49.82 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 49.98 (-0.3%), 50d 51.01 (-2.3%), 200d 51.02 (-2.3%); 50d below 200d
-Momentum: RSI(14) 48.0 | MACD -0.408 vs signal -0.524 (histogram 0.116)
-Returns: 1d -0.3% | 5d +1.9% | 1m -3.9% | 3m +2.3%
-52-week range: 45.35 - 53.90 (now 52.3% of the way up)
-Volatility: ATR(14) 0.76 (1.5% of price) | annualised 20d 21.2%
-Volume: 0.08x the 20-day average
+Last close 49.24 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 49.83 (-1.2%), 50d 50.96 (-3.4%), 200d 51.02 (-3.5%); 50d below 200d
+Momentum: RSI(14) 44.3 | MACD -0.450 vs signal -0.518 (histogram 0.068)
+Returns: 1d +0.2% | 5d -0.1% | 1m -4.8% | 3m +1.4%
+52-week range: 45.35 - 53.90 (now 45.5% of the way up)
+Volatility: ATR(14) 0.78 (1.6% of price) | annualised 20d 22.0%
+Volume: 0.07x the 20-day average
 ```
 
 </details>
@@ -8321,7 +8356,7 @@ _Not available today._
 Fund type: Natural Resources
 What it holds: P/E 23.49 | P/B 2.81 | P/S 1.81 | 3y earnings growth n/a
 Yield: 1.7%
-Three-year record: +7.2% a year | beta to the market 0.72
+Three-year record: +7.4% a year | beta to the market 0.72
 Cost and size: expense ratio 0.08% | net assets 8.00B
 What it is made of: Stocks 99.8%, Cash 0.2%
 Largest holdings: Linde PLC 13.5%, Newmont Corp 6.1%, Vulcan Materials Co 5.4%, Ecolab Inc 5.3%, Sherwin-Williams Co 5.2%
@@ -8365,7 +8400,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 35.6% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.68 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +12.8% above the current prices
+Weighted price target: +14.7% above the current prices
 Holdings read: LIN, NEM, VMC, ECL, SHW
 Recent rating changes among them:
   - LIN: 2026-10-31 UBS: main, Buy -> Buy
@@ -8393,8 +8428,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 71.92M | fund size: 3.58B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 71.92M | fund size: 3.54B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -8404,35 +8439,29 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [State Street Communication Services Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a14c0f447dacb3a9cb6e4aa4bd&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-communication-services-select-sector-spdr-etf-us81369y8527&c=14034705741925362224&mkt=en-us)  
-  <sub>Business Insider, 12h ago</sub>  
-  State Street Communication Services Select Sector SPDR ETF price chart Latest quote: 116.02 0.00 (0.00%) No data available Try again later Snapshot Updated Dec 30, 2026 08:34:47 AM ET Historical ...
-- [Disney-Heavy ETFs to Watch Amid Q1 Earnings & CEO Change](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a14c0f447dacb3a9cb6e4aa4bd&url=https%3a%2f%2fwww.theglobeandmail.com%2finvesting%2fmarkets%2fstocks%2fIXP-A%2fpressreleases%2f23662%2fdisney-heavy-etfs-to-watch-amid-q1-earnings-ceo-change%2f&c=7675741868858368740&mkt=en-us)  
-  <sub>The Globe and Mail, 19h ago</sub>  
-  Detailed price information for Global Telecom Ishares ETF (IXP-A) from The Globe and Mail including charting and trades.
-- [Alphabet slips on Gemini hack, cyber stocks rally: Stock market today](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a14c0f447dacb3a9cb6e4aa4bd&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2falphabet-slips-on-gemini-hack-cyber-stocks-rally-stock-market-today%2far-AA2kyIIo&c=6451574548417572508&mkt=en-us)  
-  <sub>Benzinga on MSN, 29h ago</sub>  
-  Wall Street edged lower Tuesday after Alphabet Inc. (NASDAQ:GOOGL) disclosed that a hacker copied code from two of its Gemini artificial intelligence models over Christmas — a breach that pushed ...
-- [State Street Communication Services Select Sector SPDR ETF (XLC)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a14c0f447dacb3a9cb6e4aa4bd&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXLC%2flatest-news%2f&c=11878545278332018129&mkt=en-us)  
+- [State Street Communication Services Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b59bcb466a9b980dccc2c6b778&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-communication-services-select-sector-spdr-etf-us81369y8527&c=14034705741925362224&mkt=en-us)  
+  <sub>Business Insider, 13h ago</sub>  
+  State Street Communication Services Select Sector SPDR ETF price chart Latest quote: 114.50 0.00 (0.00%) No data available Try again later Snapshot Updated Dec 31, 2026 04:15:10 AM ET Historical ...
+- [State Street Communication Services Select Sector SPDR ETF (XLC)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b59bcb466a9b980dccc2c6b778&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXLC%2flatest-news%2f&c=11878545278332018129&mkt=en-us)  
   <sub>Yahoo Finance, 26h ago</sub>  
   This price reflects trading activity during the overnight session on the Blue Ocean ATS, available 8 PM to 4 AM ET, Sunday through Thursday, when regular markets are closed. The above button links to ...
-- [Roblox, Liftoff Mobile lead 10 communication services stocks with highest RSI readings](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a14c0f447dacb3a9cb6e4aa4bd&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687449-roblox-liftoff-mobile-lead-10-communication-services-stocks-with-highest-rsi-readings&c=15176939025292008376&mkt=en-us)  
-  <sub>Seeking Alpha, 10h ago</sub>  
-  Roblox and Liftoff Mobile lead communication services stock RSI rankings at 75, ahead of Verizon at 74; readings above 70 are generally overbought.
-- [SPDR通信服务ETF收跌0.84%，成交额5.57亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518a14c0f447dacb3a9cb6e4aa4bd&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-30%2fdoc-inkfwcqw1486671.shtml&c=13621343283209916064&mkt=en-us)  
+- [Skydance retreats 7% as major indices and media peers trade lower](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b59bcb466a9b980dccc2c6b778&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687695-skydance-retreats-7-percent-as-major-indices-and-media-peers-trade-lower&c=7787487770665254589&mkt=en-us)  
+  <sub>Seeking Alpha, 28h ago</sub>  
+  Skydance shares fell 7% as the S&P 500 ETF lost almost 1% and the communication services ETF fell more than 1%, with media peers lower.
+- [SPDR通信服务ETF收跌1.31%，成交额7.3亿美元](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b59bcb466a9b980dccc2c6b778&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fusstock%2fnotice%2f2026-12-31%2fdoc-inkfyhps4898399.shtml&c=16719595329454764757&mkt=en-us)  
   <sub>新浪财经, 23h ago</sub>  
-  12月30日，SPDR通信服务ETF（XLC）收跌0.84%，报116.02美元，成交额5.57亿美元，市值240.28亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
+  12月31日，SPDR通信服务ETF（XLC）收跌1.31%，报114.5美元，成交额7.3亿美元，市值237.36亿美元。 声明：市场有风险，投资需谨慎。本文基于第三方数据库发布，不代表新浪财经观点，任何在本文出现的信息均只作为参考，不构成个人投资建议。如有出入请以实际公告为准。如有疑问，请联系biz@staff.sina.com.cn。
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -8442,13 +8471,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 115.71 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 112.32 (+3.0%), 50d 108.15 (+7.0%), 200d 111.32 (+3.9%); 50d below 200d
-Momentum: RSI(14) 61.4 | MACD 2.428 vs signal 2.007 (histogram 0.422)
-Returns: 1d -0.3% | 5d -0.4% | 1m +5.9% | 3m +4.3%
-52-week range: 99.90 - 120.08 (now 78.3% of the way up)
-Volatility: ATR(14) 1.97 (1.7% of price) | annualised 20d 21.2%
-Volume: 0.05x the 20-day average
+Last close 113.81 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 112.42 (+1.2%), 50d 108.20 (+5.2%), 200d 111.30 (+2.3%); 50d below 200d
+Momentum: RSI(14) 55.4 | MACD 2.124 vs signal 2.015 (histogram 0.110)
+Returns: 1d -0.6% | 5d -2.4% | 1m +2.6% | 3m +3.5%
+52-week range: 99.90 - 120.08 (now 68.9% of the way up)
+Volatility: ATR(14) 1.97 (1.7% of price) | annualised 20d 22.0%
+Volume: 0.07x the 20-day average
 ```
 
 </details>
@@ -8465,7 +8494,7 @@ _Not available today._
 Fund type: Communications
 What it holds: P/E 15.80 | P/B 3.22 | P/S 2.20 | 3y earnings growth n/a
 Yield: 1.3%
-Three-year record: +18.4% a year | beta to the market 0.80
+Three-year record: +18.3% a year | beta to the market 0.80
 Cost and size: expense ratio 0.08% | net assets 22.51B
 What it is made of: Stocks 99.8%, Cash 0.2%
 Largest holdings: Meta Platforms Inc Class A 20.5%, Alphabet Inc Class A 10.6%, Alphabet Inc Class C 8.5%, AppLovin Corp Ordinary Shares - Class A 6.3%, The Walt Disney Co 5.8%
@@ -8509,7 +8538,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 51.7% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.44 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +21.3% above the current prices
+Weighted price target: +23.6% above the current prices
 Holdings read: META, GOOGL, GOOG, APP, DIS
 Recent rating changes among them:
   - META: 2026-10-22 UBS: main, Buy -> Buy
@@ -8537,8 +8566,8 @@ _Not available today._
 
 ```text
 Direction: money going out (1 month)
-Share count change: 1 week: -5.0% (-1.17B) over 7d | 1 month: -5.5% (-1.29B) over 32d | 3 months: -4.6% (-1.08B) over 90d
-Shares outstanding: 192.41M | fund size: 22.26B
+Share count change: 1 week: +0.2% (49.11M) over 7d | 1 month: -2.8% (-637.52M) over 30d | 3 months: -3.6% (-824.64M) over 90d
+Shares outstanding: 194.05M | fund size: 22.08B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -8550,20 +8579,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Should you invest in the State Street Energy Select Sector SPDR ETF (XLE)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35185b78904ef8b4bb834f277f5cb4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fshould-you-invest-in-the-state-street-energy-select-sector-spdr-etf-xle%2far-AA2kBK1A&c=160918140988291408&mkt=en-us)  
-  <sub>Zacks Investment Research on MSN, 12h ago</sub>  
-  The State Street Energy Select Sector SPDR ETF (XLE) was launched on December 16, 1998, and is a passively managed exchange traded fund designed to offer broad exposure to the Energy - Broad segment ...
+- [Crude inventory rises by 5M barrels for the week ended December 25 – EIA](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669a2a0f04973885c6dd5ad949e7d&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687588-crude-inventory-rises-by-5m-barrels-for-the-week-ended-december-25-eia&c=16798217713017967081&mkt=en-us)  
+  <sub>Seeking Alpha, 31h ago</sub>  
+  Commercial crude stocks (excluding those in the Strategic Petroleum Reserve) for the week ended December 25: 428.3M barrels. Crude inventory change: +5M barrels vs. +0.8M barrels for the week ended ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -8573,13 +8602,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 62.77 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 61.15 (+2.7%), 50d 63.13 (-0.6%), 200d 60.47 (+3.8%); 50d above 200d
-Momentum: RSI(14) 56.1 | MACD -0.091 vs signal -0.593 (histogram 0.501)
-Returns: 1d -0.5% | 5d +2.1% | 1m +0.9% | 3m +2.1%
-52-week range: 44.71 - 70.02 (now 71.4% of the way up)
-Volatility: ATR(14) 1.12 (1.8% of price) | annualised 20d 26.5%
-Volume: 0.12x the 20-day average
+Last close 62.89 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 61.10 (+2.9%), 50d 63.03 (-0.2%), 200d 60.49 (+4.0%); 50d above 200d
+Momentum: RSI(14) 56.5 | MACD 0.020 vs signal -0.471 (histogram 0.491)
+Returns: 1d +0.4% | 5d +2.2% | 1m -0.3% | 3m +0.3%
+52-week range: 44.71 - 70.02 (now 71.8% of the way up)
+Volatility: ATR(14) 1.11 (1.8% of price) | annualised 20d 26.4%
+Volume: 0.10x the 20-day average
 ```
 
 </details>
@@ -8596,7 +8625,7 @@ _Not available today._
 Fund type: Equity Energy
 What it holds: P/E 13.71 | P/B 2.40 | P/S 1.58 | 3y earnings growth n/a
 Yield: 2.5%
-Three-year record: +17.6% a year | beta to the market -0.04
+Three-year record: +18.2% a year | beta to the market -0.04
 Cost and size: expense ratio 0.08% | net assets 39.19B
 What it is made of: Stocks 99.8%, Cash 0.2%
 Largest holdings: ExxonMobil Holdings Corp 23.6%, Chevron Corp 18.5%, ConocoPhillips 7.4%, Phillips 66 4.4%, Marathon Petroleum Corp 4.4%
@@ -8620,10 +8649,10 @@ _Not available today._
 <details><summary><b>How much oil and gas is in storage</b> — score n/a</summary>
 
 ```text
-US inventories, week ending 2026-12-18 (published the following Wednesday)
-  Crude oil: 423.3 million barrels, +0.8 on the week (a build), 44% percentile over 52 weeks
-  Petrol: 227.2 million barrels, +0.9 on the week (a build), 67% percentile over 52 weeks
-  Diesel: 115.0 million barrels, +1.7 on the week (a build), 73% percentile over 52 weeks
+US inventories, week ending 2026-12-25 (published the following Wednesday)
+  Crude oil: 428.3 million barrels, +5.0 on the week (a build), 65% percentile over 52 weeks
+  Petrol: 226.8 million barrels, -0.5 on the week (a draw), 67% percentile over 52 weeks
+  Diesel: 119.4 million barrels, +4.4 on the week (a build), 79% percentile over 52 weeks
   Natural gas: 3,655.0 billion cubic feet, -101.0 on the week (a draw), 85% percentile over 52 weeks
 A build is more supply than demand and a draw is the reverse, so a build reads bearish and a draw bullish -- as a rule of thumb, not a law. Weigh the change and how unusual the level is above the level itself, and remember the market has already seen this number.
 ```
@@ -8647,7 +8676,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 58.3% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 2.06 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +12.5% above the current prices
+Weighted price target: +12.2% above the current prices
 Holdings read: XOM, CVX, COP, PSX, MPC
 Recent rating changes among them:
   - XOM: 2026-11-12 Bernstein: main, Outperform -> Outperform
@@ -8675,8 +8704,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 186.42M | fund size: 11.70B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 186.42M | fund size: 11.72B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -8688,23 +8717,18 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Weekly ETFs: Eight of 11 sectors record inflows; financial sector leads outflows](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35188c2e98486498e901f8745afc09&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fweekly-etfs-eight-of-11-sectors-record-inflows-financial-sector-leads-outflows%2far-AA2kxTkI&c=8770144472967536979&mkt=en-us)  
-  <sub>Seeking Alpha on MSN, 30h ago</sub>  
-  The world's largest exchange-traded fund, SPDR S&P 500 ETF Trust (SPY), saw inflows of $21.37B for the week ended December 25, while its price performance increased by 1.20% during the period. SPDR ...
-- [Navigating the Prospects for Bank ETFs as Q2 Earnings Season Kicks Off](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35188c2e98486498e901f8745afc09&url=https%3a%2f%2fwww.theglobeandmail.com%2finvesting%2fmarkets%2fstocks%2fIYF-A%2fpressreleases%2f3148278%2fnavigating-the-prospects-for-bank-etfs-as-q2-earnings-season-kicks-off%2f&c=5619489224579013523&mkt=en-us)  
-  <sub>The Globe and Mail, 13h ago</sub>  
-  Detailed price information for US Financials Ishares ETF (IYF-A) from The Globe and Mail including charting and trades.
+_No news found for this one today._
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -8714,13 +8738,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 55.96 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 55.33 (+1.1%), 50d 56.27 (-0.6%), 200d 54.56 (+2.6%); 50d above 200d
-Momentum: RSI(14) 53.1 | MACD -0.127 vs signal -0.344 (histogram 0.217)
-Returns: 1d -0.0% | 5d +1.3% | 1m -1.6% | 3m +4.8%
-52-week range: 47.81 - 59.20 (now 71.5% of the way up)
-Volatility: ATR(14) 0.69 (1.2% of price) | annualised 20d 16.8%
-Volume: 0.03x the 20-day average
+Last close 55.15 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 55.20 (-0.1%), 50d 56.25 (-2.0%), 200d 54.58 (+1.0%); 50d above 200d
+Momentum: RSI(14) 46.6 | MACD -0.176 vs signal -0.317 (histogram 0.141)
+Returns: 1d -0.5% | 5d -0.7% | 1m -3.0% | 3m +3.2%
+52-week range: 47.81 - 59.20 (now 64.4% of the way up)
+Volatility: ATR(14) 0.70 (1.3% of price) | annualised 20d 16.9%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -8737,7 +8761,7 @@ _Not available today._
 Fund type: Financial
 What it holds: P/E 16.15 | P/B 2.41 | P/S 3.40 | 3y earnings growth n/a
 Yield: 1.5%
-Three-year record: +15.8% a year | beta to the market 0.57
+Three-year record: +15.9% a year | beta to the market 0.57
 Cost and size: expense ratio 0.08% | net assets 53.62B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: Berkshire Hathaway Inc Class B 13.3%, JPMorgan Chase & Co 10.7%, Visa Inc Class A 9.1%, Mastercard Inc Class A 6.7%, Bank of America Corp 3.9%
@@ -8781,7 +8805,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 43.8% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.67 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +7.8% above the current prices
+Weighted price target: +9.2% above the current prices
 Holdings read: BRK-B, JPM, V, MA, BAC
 Recent rating changes among them:
   - BRK-B: 2026-10-22 UBS: main, Buy -> Buy
@@ -8809,12 +8833,15 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 883.44M | fund size: 49.44B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 883.44M | fund size: 48.72B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
+
+**Data that was missing** (counted as 0.00, never guessed):
+- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 7 headline(s), none naming XLF)
 
 ### US industry (XLI) · Sector or country — no answer, no confidence given
 
@@ -8822,10 +8849,13 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [State Street Industrial Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518ac9ddc4fb0afebfdac782ca9f6&url=https%3a%2f%2fwww.wsj.com%2fmarket-data%2fquotes%2fetf%2fMX%2fXMEX%2fXLI&c=2285515538034916727&mkt=en-us)  
-  <sub>Wall Street Journal, 23h ago</sub>  
-  No news for XLI in the past two years. Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed ...
-- [State Street Industrial Select Sector SPDR ETF (XLI)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518ac9ddc4fb0afebfdac782ca9f6&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXLI%2fseasonality%2f&c=12205450349785082477&mkt=en-us)  
+- [Should you invest in the State Street Industrial Select Sector SPDR ETF (XLI)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669bd9f734000b8953141a3e8e594&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fshould-you-invest-in-the-state-street-industrial-select-sector-spdr-etf-xli%2far-AA2kG8wD&c=3570761597686798551&mkt=en-us)  
+  <sub>Zacks Investment Research on MSN, 12h ago</sub>  
+  Looking for broad exposure to the Industrials - Broad segment of the equity market? You should consider the State Street Industrial Select Sector SPDR ETF (XLI), a passively managed exchange traded ...
+- [Should you invest in the iShares US Industrials ETF (IYJ)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669bd9f734000b8953141a3e8e594&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fshould-you-invest-in-the-ishares-us-industrials-etf-iyj%2far-AA2kG3AV&c=9813827694794943479&mkt=en-us)  
+  <sub>Zacks Investment Research on MSN, 12h ago</sub>  
+  Designed to provide broad exposure to the Industrials - Broad segment of the equity market, the iShares U.S. Industrials ETF (IYJ) is a passively managed exchange traded fund launched on June 12, 2000 ...
+- [State Street Industrial Select Sector SPDR ETF (XLI)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669bd9f734000b8953141a3e8e594&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXLI%2fseasonality%2f&c=12205450349785082477&mkt=en-us)  
   <sub>Yahoo Finance, 26h ago</sub>  
   The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
 
@@ -8834,11 +8864,11 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -8848,12 +8878,12 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 169.27 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 166.63 (+1.6%), 50d 166.50 (+1.7%), 200d 172.40 (-1.8%); 50d below 200d
-Momentum: RSI(14) 56.3 | MACD 0.712 vs signal 0.046 (histogram 0.666)
-Returns: 1d +0.1% | 5d +1.7% | 1m +1.4% | 3m +1.4%
-52-week range: 155.12 - 186.51 (now 45.1% of the way up)
-Volatility: ATR(14) 2.46 (1.5% of price) | annualised 20d 21.6%
+Last close 166.17 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 166.33 (-0.1%), 50d 166.46 (-0.2%), 200d 172.39 (-3.6%); 50d below 200d
+Momentum: RSI(14) 49.2 | MACD 0.478 vs signal 0.114 (histogram 0.363)
+Returns: 1d -1.0% | 5d -1.4% | 1m -2.3% | 3m -1.5%
+52-week range: 155.12 - 186.51 (now 35.2% of the way up)
+Volatility: ATR(14) 2.52 (1.5% of price) | annualised 20d 21.9%
 Volume: 0.05x the 20-day average
 ```
 
@@ -8915,7 +8945,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 23.8% of the fund by weight  -- thin, so read this as a fact about that slice rather than the fund
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.75 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +18.2% above the current prices
+Weighted price target: +20.8% above the current prices
 Holdings read: GE, RTX, CAT, GEV, UNP
 Recent rating changes among them:
   - GE: 2026-10-21 UBS: main, Buy -> Buy
@@ -8943,8 +8973,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 136.63M | fund size: 23.13B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 136.63M | fund size: 22.70B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -8956,29 +8986,20 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [The Year-End 'Overbought Tech' List Is Really a Networking and Security Trade](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189d3a2545869594e40335df3d70&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fthe-year-end-overbought-tech-list-is-really-a-networking-and-security-trade-2612%2f&c=4693835652058822034&mkt=en-us)  
-  <sub>ainvest, 10h ago</sub>  
-  Ten technology stocks closed Tuesday with 14-day RSI above 70, all in cybersecurity, networking, or content delivery, not mega-cap tech.
-- [State Street Technology Select Sector SPDR ETF (XLK)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189d3a2545869594e40335df3d70&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXLK%2fseasonality%2f&c=7245594228584087693&mkt=en-us)  
+- [State Street Technology Select Sector SPDR ETF (XLK)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669b267b744ea912f361d204dff62&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXLK%2fseasonality%2f&c=7245594228584087693&mkt=en-us)  
   <sub>Yahoo Finance, 26h ago</sub>  
   The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
-- [XLK Holds $164.52 Support, Eyes $186.40 Resistance](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189d3a2545869594e40335df3d70&url=https%3a%2f%2fnews.stocktradersdaily.com%2fnews_release%2f98%2fBehavioral_Patterns_of_XLK_and_Institutional_Flows_123026090601_1798639562.html&c=15098525299288215854&mkt=en-us)  
-  <sub>Stock Traders Daily, 9h ago</sub>  
-  XLK held long-term support at $164.52 on Dec 18 and is moving toward resistance at $186.40. Mixed signals across timeframes. Dec 29 analysis.
-- [These 10 technology stocks are trading in overbought territory at year-end](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35189d3a2545869594e40335df3d70&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687433-these-10-technology-stocks-are-trading-in-overbought-territory-at-year-end&c=4156762747449556799&mkt=en-us)  
-  <sub>Seeking Alpha, 11h ago</sub>  
-  Technology stocks show year-end overbought momentum, led by A10 Networks at RSI 79 and SentinelOne at 78; all 10 exceed the 70 threshold.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -8988,13 +9009,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 166.87 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 162.18 (+2.9%), 50d 167.90 (-0.6%), 200d 174.13 (-4.2%); 50d below 200d
-Momentum: RSI(14) 53.0 | MACD 0.248 vs signal -1.148 (histogram 1.397)
-Returns: 1d +0.3% | 5d +1.3% | 1m +3.1% | 3m -14.8%
-52-week range: 127.50 - 202.00 (now 52.8% of the way up)
-Volatility: ATR(14) 4.40 (2.6% of price) | annualised 20d 36.5%
-Volume: 0.04x the 20-day average
+Last close 164.22 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 162.11 (+1.3%), 50d 167.44 (-1.9%), 200d 174.25 (-5.8%); 50d below 200d
+Momentum: RSI(14) 49.6 | MACD 0.083 vs signal -0.923 (histogram 1.006)
+Returns: 1d -0.6% | 5d -1.6% | 1m -0.8% | 3m -17.0%
+52-week range: 127.50 - 202.00 (now 49.3% of the way up)
+Volatility: ATR(14) 4.34 (2.6% of price) | annualised 20d 36.5%
+Volume: 0.03x the 20-day average
 ```
 
 </details>
@@ -9011,7 +9032,7 @@ _Not available today._
 Fund type: Technology
 What it holds: P/E 24.93 | P/B 9.29 | P/S 7.19 | 3y earnings growth n/a
 Yield: 0.5%
-Three-year record: +20.9% a year | beta to the market 1.64
+Three-year record: +20.7% a year | beta to the market 1.64
 Cost and size: expense ratio 0.08% | net assets 110.05B
 What it is made of: Stocks 100.0%, Cash 0.0%
 Largest holdings: Apple Inc 17.4%, NVIDIA Corp 12.4%, Microsoft Corp 12.2%, Broadcom Inc 5.2%, Advanced Micro Devices Inc 4.3%
@@ -9055,7 +9076,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 51.4% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.69 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +31.7% above the current prices
+Weighted price target: +33.5% above the current prices
 Holdings read: AAPL, NVDA, MSFT, AVGO, AMD
 Recent rating changes among them:
   - AAPL: 2026-11-11 China Renaissance: up, Hold -> Buy
@@ -9082,9 +9103,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 272.06M | fund size: 45.40B
+Direction: money going out (1 month)
+Share count change: 1 week: -0.5% (-582.93M) over 8d | 1 month: -10.8% (-13.11B) over 30d | 3 months: +6.0% (6.11B) over 90d
+Shares outstanding: 661.75M | fund size: 108.67B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -9096,8 +9117,8 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [State Street Consumer Staples Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518bb5aef47b99cd9b239bd3e168c&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-consumer-staples-select-sector-spdr-etf-us81369y3080&c=16616874451488262208&mkt=en-us)  
-  <sub>Insider, 31h ago</sub>  
+- [State Street Consumer Staples Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669c7270b49c59950b955ce208b87&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-consumer-staples-select-sector-spdr-etf-us81369y3080&c=16616874451488262208&mkt=en-us)  
+  <sub>Insider, 14h ago</sub>  
   Live State Street Consumer Staples Select Sector SPDR ETF price, chart, historical prices and fund holdings from Markets Insider.
 
 </details>
@@ -9105,11 +9126,11 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -9119,12 +9140,12 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 89.05 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 89.65 (-0.7%), 50d 90.00 (-1.1%), 200d 85.37 (+4.3%); 50d above 200d
-Momentum: RSI(14) 47.8 | MACD -0.395 vs signal -0.363 (histogram -0.032)
-Returns: 1d -0.2% | 5d +1.2% | 1m -2.4% | 3m +10.5%
-52-week range: 76.62 - 92.68 (now 77.4% of the way up)
-Volatility: ATR(14) 1.18 (1.3% of price) | annualised 20d 14.5%
+Last close 87.83 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 89.41 (-1.8%), 50d 89.98 (-2.4%), 200d 85.38 (+2.9%); 50d above 200d
+Momentum: RSI(14) 42.0 | MACD -0.520 vs signal -0.406 (histogram -0.114)
+Returns: 1d -0.3% | 5d -0.6% | 1m -3.0% | 3m +9.3%
+52-week range: 76.62 - 92.68 (now 69.8% of the way up)
+Volatility: ATR(14) 1.18 (1.3% of price) | annualised 20d 14.2%
 Volume: 0.03x the 20-day average
 ```
 
@@ -9142,7 +9163,7 @@ _Not available today._
 Fund type: Consumer Defensive
 What it holds: P/E 26.18 | P/B 4.97 | P/S 1.45 | 3y earnings growth n/a
 Yield: 2.4%
-Three-year record: +10.5% a year | beta to the market 0.35
+Three-year record: +10.4% a year | beta to the market 0.35
 Cost and size: expense ratio 0.08% | net assets 16.07B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: Walmart Inc 11.5%, Costco Wholesale Corp 9.5%, Procter & Gamble Co 8.0%, Coca-Cola Co 7.4%, Philip Morris International Inc 5.7%
@@ -9186,7 +9207,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 42.2% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.82 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +7.9% above the current prices
+Weighted price target: +8.9% above the current prices
 Holdings read: WMT, COST, PG, KO, PM
 Recent rating changes among them:
   - WMT: 2026-11-12 BTIG: reit, Buy -> Buy
@@ -9214,8 +9235,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 210.17M | fund size: 18.72B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 210.17M | fund size: 18.46B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -9227,14 +9248,14 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [State Street Utilities Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c0ae2c470bb2eae4e26d12e477&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-utilities-select-sector-spdr-etf-us81369y8865&c=2952486274783004614&mkt=en-us)  
-  <sub>Insider, 14h ago</sub>  
+- [Is Invesco S&P 500 Equal Weight Utilities ETF (RSPU) a strong ETF right now?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669cb13e74a309f440898dcf58b4b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fis-invesco-s-p-500-equal-weight-utilities-etf-rspu-a-strong-etf-right-now%2far-AA2kGizo&c=10161630793515490241&mkt=en-us)  
+  <sub>Zacks Investment Research on MSN, 12h ago</sub>  
+  The Invesco S&P 500 Equal Weight Utilities ETF (RSPU) made its debut on 11/01/2006, and is a smart beta exchange traded fund that provides broad exposure to the Utilities/Infrastructure ETFs category ...
+- [State Street Utilities Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669cb13e74a309f440898dcf58b4b&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-utilities-select-sector-spdr-etf-us81369y8865&c=2952486274783004614&mkt=en-us)  
+  <sub>Insider, 13h ago</sub>  
   Live State Street Utilities Select Sector SPDR ETF price, chart, historical prices and fund holdings from Markets Insider.
-- [Talen Energy leads utilities stocks with the highest RSI readings](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c0ae2c470bb2eae4e26d12e477&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2ftalen-energy-leads-utilities-stocks-with-the-highest-rsi-readings%2far-AA2kCyrP&c=7453711231754130739&mkt=en-us)  
-  <sub>Seeking Alpha on MSN, 9h ago</sub>  
-  As 2026 draws to a close, Talen Energy Corporation (TLN) leads the utilities sector in relative strength, with an RSI reading of 72, placing it in overbought territory. Fervo Energy Company (FRVO) ...
-- [State Street Utilities Select Sector SPDR Premium Income ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518c0ae2c470bb2eae4e26d12e477&url=https%3a%2f%2fwww.barrons.com%2fmarket-data%2ffunds%2fxlui&c=16712594523643417219&mkt=en-us)  
-  <sub>Barron's, 22h ago</sub>  
+- [State Street Utilities Select Sector SPDR Premium Income ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669cb13e74a309f440898dcf58b4b&url=https%3a%2f%2fwww.barrons.com%2fmarket-data%2ffunds%2fxlui&c=16712594523643417219&mkt=en-us)  
+  <sub>Barron's, 24h ago</sub>  
   Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed at least 15 minutes. International stock ...
 
 </details>
@@ -9242,11 +9263,11 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -9256,13 +9277,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 43.56 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 43.26 (+0.7%), 50d 43.27 (+0.7%), 200d 43.95 (-0.9%); 50d below 200d
-Momentum: RSI(14) 54.7 | MACD 0.057 vs signal -0.029 (histogram 0.086)
-Returns: 1d -0.1% | 5d +1.1% | 1m -0.0% | 3m +10.4%
-52-week range: 39.25 - 47.73 (now 50.8% of the way up)
-Volatility: ATR(14) 0.52 (1.2% of price) | annualised 20d 16.2%
-Volume: 0.04x the 20-day average
+Last close 42.91 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 43.16 (-0.6%), 50d 43.28 (-0.9%), 200d 43.93 (-2.3%); 50d below 200d
+Momentum: RSI(14) 46.8 | MACD -0.011 vs signal -0.032 (histogram 0.021)
+Returns: 1d -0.2% | 5d -1.0% | 1m -2.2% | 3m +8.1%
+52-week range: 39.25 - 47.73 (now 43.2% of the way up)
+Volatility: ATR(14) 0.53 (1.2% of price) | annualised 20d 15.9%
+Volume: 0.05x the 20-day average
 ```
 
 </details>
@@ -9322,8 +9343,8 @@ _Not available today._
 
 ```text
 Rolled up from the 5 largest holdings, 39.3% of the fund by weight
-Ratings by weight: buy 79.7% | hold 20.3% | sell 0.0% (mean 2.07 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +11.0% above the current prices
+Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.95 on a 1=strong buy to 5=strong sell scale)
+Weighted price target: +12.6% above the current prices
 Holdings read: NEE, SO, DUK, CEG, AEP
 Recent rating changes among them:
   - NEE: 2026-10-23 Barclays: main, Equal-Weight -> Equal-Weight
@@ -9351,8 +9372,8 @@ _Not available today._
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 163.27M | fund size: 7.11B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 163.27M | fund size: 7.01B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -9364,26 +9385,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Should You Invest in the State Street Health Care Select Sector SPDR ETF ETF (XLV)?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351895d4ad43b3a11679ec11900610&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2finvest-state-street-health-care-102002369.html&c=12568910824161813854&mkt=en-us)  
-  <sub>Yahoo Finance, 12h ago</sub>  
-  Launched on December 16, 1998, the State Street Health Care Select Sector SPDR ETF ETF (XLV) is a passively managed exchange traded fund designed to provide a broad exposure to the Healthcare - Broad ...
-- [State Street Health Care Select Sector SPDR ETF (XLV)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351895d4ad43b3a11679ec11900610&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXLV%2fseasonality%2f&c=913410627063503730&mkt=en-us)  
+- [State Street Health Care Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669adef7848398a35b5ae0c465ef4&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-health-care-select-sector-spdr-etf-us81369y2090&c=932635043513092811&mkt=en-us)  
+  <sub>Insider, 18h ago</sub>  
+  Live State Street Health Care Select Sector SPDR ETF price, chart, historical prices and fund holdings from Markets Insider.
+- [State Street Health Care Select Sector SPDR ETF (XLV)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3669adef7848398a35b5ae0c465ef4&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fXLV%2fseasonality%2f&c=913410627063503730&mkt=en-us)  
   <sub>Yahoo Finance, 26h ago</sub>  
   The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
-- [State Street Health Care Select Sector SPDR ETF](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351895d4ad43b3a11679ec11900610&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fstate-street-health-care-select-sector-spdr-etf-us81369y2090&c=932635043513092811&mkt=en-us)  
-  <sub>Insider, 17h ago</sub>  
-  Live State Street Health Care Select Sector SPDR ETF price, chart, historical prices and fund holdings from Markets Insider.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -9393,13 +9411,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 182.70 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 180.76 (+1.1%), 50d 182.35 (+0.2%), 200d 164.18 (+11.3%); 50d above 200d
-Momentum: RSI(14) 56.0 | MACD -0.214 vs signal -0.597 (histogram 0.383)
-Returns: 1d +0.5% | 5d +2.3% | 1m -0.3% | 3m +8.5%
-52-week range: 142.84 - 189.66 (now 85.1% of the way up)
-Volatility: ATR(14) 2.53 (1.4% of price) | annualised 20d 14.7%
-Volume: 0.06x the 20-day average
+Last close 180.30 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 180.48 (-0.1%), 50d 182.32 (-1.1%), 200d 164.32 (+9.7%); 50d above 200d
+Momentum: RSI(14) 48.9 | MACD -0.344 vs signal -0.572 (histogram 0.228)
+Returns: 1d -0.2% | 5d +0.3% | 1m -0.3% | 3m +8.5%
+52-week range: 142.84 - 189.66 (now 80.0% of the way up)
+Volatility: ATR(14) 2.48 (1.4% of price) | annualised 20d 13.3%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -9416,7 +9434,7 @@ _Not available today._
 Fund type: Health
 What it holds: P/E 31.36 | P/B 5.05 | P/S 1.77 | 3y earnings growth n/a
 Yield: 1.4%
-Three-year record: +11.8% a year | beta to the market 0.39
+Three-year record: +11.9% a year | beta to the market 0.39
 Cost and size: expense ratio 0.08% | net assets 47.36B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: Eli Lilly and Co 16.8%, Johnson & Johnson 9.8%, AbbVie Inc 7.7%, Merck & Co Inc 5.3%, UnitedHealth Group Inc 4.8%
@@ -9460,7 +9478,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 44.4% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.72 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +13.6% above the current prices
+Weighted price target: +15.0% above the current prices
 Holdings read: LLY, JNJ, ABBV, MRK, UNH
 Recent rating changes among them:
   - LLY: 2026-11-09 Jefferies: main, Buy -> Buy
@@ -9487,9 +9505,9 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 197.42M | fund size: 36.07B
+Direction: money going out (1 month)
+Share count change: 1 week: -2.2% (-1.04B) over 8d | 1 month: -2.3% (-1.12B) over 30d | 3 months: +1.3% (605.31M) over 90d
+Shares outstanding: 260.65M | fund size: 46.99B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -9501,20 +9519,18 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [$1 Million In Consumer Fund XLY Fell To $410,000 By 2009. It Healed Before The S&P 500](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518b7eabb4758b8f314ccc669f1e6&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2f1-million-consumer-fund-xly-120512066.html&c=10728115798244981761&mkt=en-us)  
-  <sub>Yahoo Finance, 11h ago</sub>  
-  Say you had $1 million in XLY in June 2007. It holds companies that sell what people choose to buy. Its latest list, updated December 29, has Amazon, Tesla, Home Depot and McDonald's.
+_No news found for this one today._
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -9524,13 +9540,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 118.59 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 117.35 (+1.1%), 50d 117.52 (+0.9%), 200d 115.61 (+2.6%); 50d above 200d
-Momentum: RSI(14) 54.7 | MACD 0.287 vs signal 0.025 (histogram 0.262)
-Returns: 1d +0.1% | 5d +0.4% | 1m -1.4% | 3m +9.0%
-52-week range: 105.66 - 124.52 (now 68.6% of the way up)
-Volatility: ATR(14) 1.75 (1.5% of price) | annualised 20d 16.5%
-Volume: 0.06x the 20-day average
+Last close 116.43 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 117.05 (-0.5%), 50d 117.52 (-0.9%), 200d 115.62 (+0.7%); 50d above 200d
+Momentum: RSI(14) 46.5 | MACD 0.103 vs signal 0.029 (histogram 0.074)
+Returns: 1d -1.1% | 5d -1.7% | 1m -4.1% | 3m +7.0%
+52-week range: 105.66 - 124.52 (now 57.1% of the way up)
+Volatility: ATR(14) 1.79 (1.5% of price) | annualised 20d 16.9%
+Volume: 0.05x the 20-day average
 ```
 
 </details>
@@ -9547,7 +9563,7 @@ _Not available today._
 Fund type: Consumer Cyclical
 What it holds: P/E 25.16 | P/B 5.69 | P/S 2.53 | 3y earnings growth n/a
 Yield: 0.8%
-Three-year record: +10.5% a year | beta to the market 0.97
+Three-year record: +10.7% a year | beta to the market 0.97
 Cost and size: expense ratio 0.08% | net assets 23.08B
 What it is made of: Stocks 99.9%, Cash 0.1%
 Largest holdings: Amazon.com Inc 22.0%, Tesla Inc 18.7%, The Home Depot Inc 5.7%, McDonald's Corp 4.6%, TJX Companies Inc 3.9%
@@ -9591,7 +9607,7 @@ _Not available today._
 ```text
 Rolled up from the 5 largest holdings, 54.8% of the fund by weight
 Ratings by weight: buy 100.0% | hold 0.0% | sell 0.0% (mean 1.83 on a 1=strong buy to 5=strong sell scale)
-Weighted price target: +12.4% above the current prices
+Weighted price target: +14.2% above the current prices
 Holdings read: AMZN, TSLA, HD, MCD, TJX
 Recent rating changes among them:
   - AMZN: 2026-11-03 Freedom Broker: main, Buy -> Buy
@@ -9618,13 +9634,16 @@ _Not available today._
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 120.25M | fund size: 14.26B
+Direction: money coming in (1 month)
+Share count change: 1 week: -2.6% (-612.42M) over 8d | 1 month: +4.3% (932.79M) over 30d | 3 months: -6.6% (-1.59B) over 90d
+Shares outstanding: 194.81M | fund size: 22.68B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
+
+**Data that was missing** (counted as 0.00, never guessed):
+- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 3 headline(s), none naming XLY)
 
 ## Commodities
 
@@ -9641,11 +9660,11 @@ _No news found for this one today._
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -9655,13 +9674,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 10.50 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 10.69 (-1.8%), 50d 11.02 (-4.7%), 200d 10.52 (-0.2%); 50d above 200d
-Momentum: RSI(14) 41.1 | MACD -0.120 vs signal -0.120 (histogram -0.000)
-Returns: 1d -0.0% | 5d -1.3% | 1m -7.0% | 3m -6.8%
-52-week range: 9.02 - 12.47 (now 42.8% of the way up)
-Volatility: ATR(14) 0.17 (1.6% of price) | annualised 20d 18.2%
-Volume: 0.01x the 20-day average
+Last close 10.49 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 10.66 (-1.6%), 50d 10.98 (-4.5%), 200d 10.52 (-0.3%); 50d above 200d
+Momentum: RSI(14) 42.1 | MACD -0.129 vs signal -0.123 (histogram -0.006)
+Returns: 1d +0.9% | 5d -2.9% | 1m -4.9% | 3m -8.5%
+52-week range: 9.02 - 12.47 (now 42.6% of the way up)
+Volatility: ATR(14) 0.17 (1.6% of price) | annualised 20d 18.7%
+Volume: 0.09x the 20-day average
 ```
 
 </details>
@@ -9687,8 +9706,8 @@ _Not available today._
 <details><summary><b>What holding this fund costs you</b> — score n/a</summary>
 
 ```text
-Cost of holding this fund instead of sugar itself: -6.4% a year -- heavy: rolling contracts costs this fund real money
-Measured: 3 months: fund -6.8%, commodity -2.6%, gap -4.2% | 6 months: fund +6.6%, commodity +14.5%, gap -8.0% | 12 months: fund +6.1%, commodity +12.5%, gap -6.4%
+Cost of holding this fund instead of sugar itself: -7.2% a year -- heavy: rolling contracts costs this fund real money
+Measured: 3 months: fund -8.5%, commodity -9.8%, gap +1.3% | 6 months: fund +7.4%, commodity +15.1%, gap -7.7% | 12 months: fund +7.9%, commodity +15.2%, gap -7.2%
 A commodity fund holds futures, not sugar, and must sell each expiring contract to buy the next one. Where the next month costs more, that roll loses money every month. This gap is what the structure has actually cost, fees included -- it is history rather than a forecast, and it is not a direction: heavy carry is a reason to want a larger move to justify a long, and a tailwind for a short.
 ```
 
@@ -9727,10 +9746,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: SUGAR NO. 11 - ICE FUTURES U.S. (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 11.6% of open interest (1,109,433 contracts)
-Change on the week: +0.2% of open interest
-Crowding: 72% percentile over 52 weeks -- within its normal range
+Contract: SUGAR NO. 11 - ICE FUTURES U.S. (positions as of 2026-12-28, published the following Friday)
+Large speculators: net long 10.6% of open interest (1,101,819 contracts)
+Change on the week: -1.0% of open interest
+Crowding: 67% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -9740,15 +9759,15 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: money going out (1 month)
-Share count change: 1 week: +2.6% (996.39K) over 7d | 1 month: -29.8% (-16.70M) over 32d | 3 months: -27.8% (-15.08M) over 90d
-Shares outstanding: 3.74M | fund size: 39.26M
+Share count change: 1 week: +1.3% (511.04K) over 7d | 1 month: -28.3% (-15.42M) over 30d | 3 months: -27.0% (-14.48M) over 90d
+Shares outstanding: 3.73M | fund size: 39.14M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
 
 **Data that was missing** (counted as 0.00, never guessed):
-- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 0 headline(s), none naming CANE)
+- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 2 headline(s), none naming CANE)
 
 ### Corn (CORN) · Commodity — no answer, no confidence given
 
@@ -9763,11 +9782,11 @@ _No news found for this one today._
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -9777,13 +9796,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 16.99 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 17.03 (-0.2%), 50d 17.20 (-1.2%), 200d 18.07 (-6.0%); 50d below 200d
-Momentum: RSI(14) 47.7 | MACD -0.111 vs signal -0.138 (histogram 0.027)
-Returns: 1d +0.2% | 5d +0.2% | 1m -1.6% | 3m -10.8%
-52-week range: 16.47 - 20.29 (now 13.6% of the way up)
-Volatility: ATR(14) 0.22 (1.3% of price) | annualised 20d 15.3%
-Volume: 0.05x the 20-day average
+Last close 16.89 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 16.99 (-0.6%), 50d 17.18 (-1.7%), 200d 18.06 (-6.5%); 50d below 200d
+Momentum: RSI(14) 45.2 | MACD -0.113 vs signal -0.134 (histogram 0.021)
+Returns: 1d -0.1% | 5d -1.1% | 1m -3.0% | 3m -11.0%
+52-week range: 16.47 - 20.29 (now 11.0% of the way up)
+Volatility: ATR(14) 0.22 (1.3% of price) | annualised 20d 14.5%
+Volume: 0.04x the 20-day average
 ```
 
 </details>
@@ -9810,7 +9829,7 @@ _Not available today._
 
 ```text
 Cost of holding this fund instead of corn itself: -5.2% a year -- heavy: rolling contracts costs this fund real money
-Measured: 3 months: fund -10.8%, commodity -11.2%, gap +0.4% | 6 months: fund +0.2%, commodity +5.6%, gap -5.4% | 12 months: fund -4.7%, commodity +0.6%, gap -5.2%
+Measured: 3 months: fund -11.0%, commodity -11.8%, gap +0.8% | 6 months: fund +0.2%, commodity +4.2%, gap -4.0% | 12 months: fund -4.7%, commodity +0.5%, gap -5.2%
 A commodity fund holds futures, not corn, and must sell each expiring contract to buy the next one. Where the next month costs more, that roll loses money every month. This gap is what the structure has actually cost, fees included -- it is history rather than a forecast, and it is not a direction: heavy carry is a reason to want a larger move to justify a long, and a tailwind for a short.
 ```
 
@@ -9849,9 +9868,9 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: CORN - CHICAGO BOARD OF TRADE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 11.0% of open interest (1,866,259 contracts)
-Change on the week: -1.0% of open interest
+Contract: CORN - CHICAGO BOARD OF TRADE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 13.4% of open interest (1,856,045 contracts)
+Change on the week: -2.4% of open interest
 Crowding: 2% percentile over 52 weeks -- a crowded short by the standards of the past year
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
@@ -9862,15 +9881,15 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: money coming in (1 month)
-Share count change: 1 week: +0.1% (117.66K) over 7d | 1 month: +29.6% (31.21M) over 32d | 3 months: -4.4% (-6.35M) over 90d
-Shares outstanding: 8.05M | fund size: 136.82M
+Share count change: 1 week: -0.3% (-452.06K) over 7d | 1 month: +29.2% (30.25M) over 30d | 3 months: -6.2% (-8.90M) over 90d
+Shares outstanding: 7.92M | fund size: 133.76M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
 
 **Data that was missing** (counted as 0.00, never guessed):
-- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 4 headline(s), none naming CORN)
+- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 3 headline(s), none naming CORN)
 
 ### Copper (CPER) · Commodity — no answer, no confidence given
 
@@ -9878,20 +9897,32 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Trump's Shield of the Americas Can't Fix Copper's Real Shortage](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3519484739449c9693214b627340a8&url=https%3a%2f%2fwww.ainvest.com%2fnews%2ftrumps-shield-of-the-americas-can-not-fix-coppers-real-shortage-2612%2f&c=5208454228256150028&mkt=en-us)  
-  <sub>ainvest, 19h ago</sub>  
-  Trump's Shield of the Americas cannot fix copper's real shortage, which is in concentrate, not refined metal, the article argues.
+- [US 10-year yield rises above 5.15% on new copper import tariff](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2646f746a8b9f12a37ebacb933&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fus-10-year-yield-rises-above-515-on-new-copper-import-tariff%2far-AA2kGDmN&c=757511669512503181&mkt=en-us)  
+  <sub>Seeking Alpha on MSN, 8h ago</sub>  
+  The U.S. 10-year Treasury yield (US10Y) climbed seven basis points to 5.15% Thursday morning after Washington announced a 15% tariff on refined copper imports that takes effect tomorrow. Moreover, the ...
+- [Trump's Tariffs Reshape Copper Trade: ETFs in Focus](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2646f746a8b9f12a37ebacb933&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fcommodities%2farticles%2ftrumps-tariffs-reshape-copper-trade-125100249.html&c=5805301930796636921&mkt=en-us)  
+  <sub>Yahoo Finance, 10h ago</sub>  
+  Trump's copper tariffs could tighten global supplies, hike prices and create opportunities for copper mining and commodity ETFs.
+- [Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2646f746a8b9f12a37ebacb933&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687805-three-copper-stocks-earn-bullish-quant-ratings-as-metal-futures-surge-on-tariff-outlook&c=9669821648817679617&mkt=en-us)  
+  <sub>Seeking Alpha, 10h ago</sub>  
+  Copper stocks gain as futures rise nearly 10% to $6.02 a pound; Seeking Alpha's Quant Ratings give Freeport-McMoRan a 3.67 Buy rating.
+- [Copper futures jump nearly 10% as miners rally on tariff outlook](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2646f746a8b9f12a37ebacb933&url=https%3a%2f%2fseekingalpha.com%2fnews%2f4687800-copper-jumps-nearly-10-as-miners-rally-on-tariff-outlookcopper-futures&c=1453379971026990518&mkt=en-us)  
+  <sub>Seeking Alpha, 12h ago</sub>  
+  Copper futures surge nearly 10% to $6.02 a pound after Trump sets 15% tariffs on refined copper imports for 2027, rising to 30% in 2028.
+- [United States Copper Index Fund, LP (CPER)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2646f746a8b9f12a37ebacb933&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fCPER%2fnews%2f&c=9153044867511611605&mkt=en-us)  
+  <sub>Yahoo Finance, 26h ago</sub>  
+  The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -9901,13 +9932,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 32.83 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 32.70 (+0.4%), 50d 35.19 (-6.7%), 200d 37.52 (-12.5%); 50d below 200d
-Momentum: RSI(14) 45.1 | MACD -0.657 vs signal -0.881 (histogram 0.224)
-Returns: 1d +1.6% | 5d +0.9% | 1m -0.5% | 3m -17.5%
-52-week range: 31.47 - 41.43 (now 13.7% of the way up)
-Volatility: ATR(14) 0.60 (1.8% of price) | annualised 20d 24.0%
-Volume: 0.28x the 20-day average
+Last close 35.85 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 32.80 (+9.3%), 50d 35.11 (+2.1%), 200d 37.52 (-4.4%); 50d below 200d
+Momentum: RSI(14) 65.7 | MACD -0.368 vs signal -0.782 (histogram 0.415)
+Returns: 1d +10.1% | 5d +9.9% | 1m +8.1% | 3m -9.3%
+52-week range: 31.47 - 41.43 (now 44.0% of the way up)
+Volatility: ATR(14) 0.80 (2.2% of price) | annualised 20d 43.0%
+Volume: 1.20x the 20-day average
 ```
 
 </details>
@@ -9933,8 +9964,8 @@ _Not available today._
 <details><summary><b>What holding this fund costs you</b> — score n/a</summary>
 
 ```text
-Cost of holding this fund instead of copper itself: -4.5% a year -- a steady drag
-Measured: 3 months: fund -17.5%, commodity -15.8%, gap -1.6% | 6 months: fund -11.8%, commodity -9.8%, gap -1.9% | 12 months: fund -3.9%, commodity +0.6%, gap -4.5%
+Cost of holding this fund instead of copper itself: -3.1% a year -- a steady drag
+Measured: 3 months: fund -9.3%, commodity -7.4%, gap -1.9% | 6 months: fund -3.9%, commodity -1.8%, gap -2.1% | 12 months: fund +1.7%, commodity +4.8%, gap -3.1%
 A commodity fund holds futures, not copper, and must sell each expiring contract to buy the next one. Where the next month costs more, that roll loses money every month. This gap is what the structure has actually cost, fees included -- it is history rather than a forecast, and it is not a direction: heavy carry is a reason to want a larger move to justify a long, and a tailwind for a short.
 ```
 
@@ -9973,10 +10004,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: COPPER- #1 - COMMODITY EXCHANGE INC. (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 8.1% of open interest (296,535 contracts)
-Change on the week: +0.8% of open interest
-Crowding: 10% percentile over 52 weeks -- a crowded short by the standards of the past year
+Contract: COPPER- #1 - COMMODITY EXCHANGE INC. (positions as of 2026-12-28, published the following Friday)
+Large speculators: net long 9.8% of open interest (301,636 contracts)
+Change on the week: +1.7% of open interest
+Crowding: 13% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -9986,8 +10017,8 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: money going out (1 month)
-Share count change: 1 week: +0.4% (2.07M) over 7d | 1 month: -27.5% (-186.09M) over 32d | 3 months: -20.6% (-127.24M) over 90d
-Shares outstanding: 14.97M | fund size: 491.55M
+Share count change: 1 week: +0.9% (4.69M) over 7d | 1 month: -24.7% (-176.85M) over 30d | 3 months: -20.6% (-140.09M) over 90d
+Shares outstanding: 15.03M | fund size: 538.68M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -9999,38 +10030,26 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194260e64b90856ad2dd11087578&url=https%3a%2f%2ffinance.yahoo.com%2fpersonal-finance%2finvesting%2farticle%2fgold-price-today-wednesday-december-30-2026-gold-prices-dip-below-3600-on-strong-dollar-fed-expectations-144026133.html&c=16644241207415159562&mkt=en-us)  
-  <sub>Yahoo Finance, 8h ago</sub>  
-  Gold (GC=F) February futures opened at $3,558.70 per troy ounce on Wednesday, December 30, 2026, down 1.4% from the previous day for the second day in a row. Gold prices are edging even lower this ...
-- [5 Reasons to Buy Gold, Silver and Copper in 2027, Plus 6 Top Metal Funds](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194260e64b90856ad2dd11087578&url=https%3a%2f%2fweissratings.com%2fen%2fweiss-ratings-daily%2f5-reasons-to-buy-gold-silver-and-copper-in-2027-plus-6-top-metal-funds&c=12006016592171091622&mkt=en-us)  
-  <sub>weissratings, 19h ago</sub>  
-  If economic growth cools in 2027 or inflation eases enough for the Fed to pivot, even a modest dip in 10-year Treasury yields could quickly light a fire under gold and silver. Ballooning sovereign ...
-- [Gold faces worst year since 2013 — Mohamed El-Erian calls it 'attractive' as history hints at a 2027 comeback](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194260e64b90856ad2dd11087578&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fgold-faces-worst-year-since-2013-mohamed-el-erian-calls-it-attractive-as-history-hints-at-a-2027-comeback%2far-AA2kA7o7&c=10543487242606661667&mkt=en-us)  
-  <sub>Stocktwits on MSN, 21h ago</sub>  
-  Geopolitical pressures, Fed rate hikes, a stronger dollar and soaring Treasury yields have weighed on the yellow metal. ・However, Allianz Chief Economic Adviser Mohamed El-Erian sees longer-term ...
-- [Wall Street's Gold Comeback Bet Hinges on One Big Risk](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194260e64b90856ad2dd11087578&url=https%3a%2f%2fuk.finance.yahoo.com%2fnews%2fwall-streets-gold-comeback-bet-214251430.html&c=18028600600510870474&mkt=en-us)  
-  <sub>Yahoo Finance UK, 30h ago</sub>  
-  Essentially, the very technology trade that has dominated Wall Street in recent years could become an unexpected tailwind for bullion if it starts unraveling. However, the Federal Reserve remains a ...
-- [Gold Fell a Third From Its Record While Central Banks Kept Buying](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194260e64b90856ad2dd11087578&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fgold-fell-a-third-from-its-record-while-central-banks-kept-buying-2612%2f&c=1617598220829730937&mkt=en-us)  
-  <sub>ainvest, 16h ago</sub>  
-  Spot gold fell about 17% in 2026 to near $3,590/oz, 36% below January's record $5,594.82, its worst year since 2013.
-- [Gold Faces $5 Billion Rebalancing Wave in January as Rate Risks Loom](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194260e64b90856ad2dd11087578&url=https%3a%2f%2ffinance.biggo.com%2fnews%2fea8bea18-fbb1-4c84-b769-d52133f50c8e&c=470126388826728996&mkt=en-us)  
-  <sub>finance.biggo, 21h ago</sub>  
-  Gold could attract up to $5 billion in buying during the January 8-14 index rebalancing window as commodity funds restore allocations, according ...
-- [What 675 Tonnes of Central-Bank Buying Couldn't Do for Gold](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194260e64b90856ad2dd11087578&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fwhat-675-tonnes-of-central-bank-buying-could-not-do-for-gold-2612%2f&c=6653030759207056191&mkt=en-us)  
-  <sub>ainvest, 29h ago</sub>  
-  Gold's 2026 "deficit" was a 17.7% price decline, not a metal shortage or Cuba-strike effect, despite 675 tonnes of central-bank buying in nine months.
+- [Wall Street expects gold, silver to recover after crashing to multi-year lows — why Fed rate hike breather could be the key](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a22169742cf8d8307b7a16ee208&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fwall-street-expects-gold-silver-to-recover-after-crashing-to-multi-year-lows-why-fed-rate-hike-breather-could-be-the-key%2far-AA2kDmms&c=6142942456107353547&mkt=en-us)  
+  <sub>Stocktwits on MSN, 27h ago</sub>  
+  Silver faced additional pressure from weakening industrial demand, with the Silver Institute expecting industrial demand for the metal to fall 3% in 2026. ・Economist Robin Brooks sees limited upside ...
+- [Gold in 15 Minutes Is a Coin Flip. The 2-Cent Fee Is the House Edge.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a22169742cf8d8307b7a16ee208&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fgold-in-15-minutes-is-a-coin-flip-the-2-cent-fee-is-the-house-edge-2612%2f&c=661914735236039061&mkt=en-us)  
+  <sub>ainvest, 11h ago</sub>  
+  Public.com's gold 15-minute event contracts are effectively a coin flip, with a 2-cent per-contract fee as the house edge.
+- [Gold closed 2026 a third below its highest close since 2000. One ounce now buys 86 ounces of silver, versus 62 a year ago](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a22169742cf8d8307b7a16ee208&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fgold-closed-2026-a-third-below-its-highest-close-since-2000-one-ounce-now-buys-86-ounces-of-silver-versus-62-a-year-ago-2612%2f&c=12064766228090627783&mkt=en-us)  
+  <sub>ainvest, 18h ago</sub>  
+  Gold fell 18.6% in 2026 and ended 33.6% below its highest close since 2000, while the gold–silver ratio rose 38% to 85.6 from 61.9.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -10040,13 +10059,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 324.78 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 336.66 (-3.5%), 50d 348.34 (-6.8%), 200d 388.53 (-16.4%); 50d below 200d
-Momentum: RSI(14) 37.5 | MACD -5.893 vs signal -5.506 (histogram -0.387)
-Returns: 1d +0.2% | 5d -1.5% | 1m -2.2% | 3m -14.7%
-52-week range: 322.87 - 495.90 (now 1.1% of the way up)
-Volatility: ATR(14) 5.86 (1.8% of price) | annualised 20d 24.5%
-Volume: 0.10x the 20-day average
+Last close 328.28 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 336.18 (-2.4%), 50d 347.30 (-5.5%), 200d 387.86 (-15.4%); 50d below 200d
+Momentum: RSI(14) 42.1 | MACD -5.869 vs signal -5.611 (histogram -0.258)
+Returns: 1d +1.9% | 5d -0.9% | 1m -0.7% | 3m -14.2%
+52-week range: 322.23 - 495.90 (now 3.5% of the way up)
+Volatility: ATR(14) 6.10 (1.9% of price) | annualised 20d 25.0%
+Volume: 0.14x the 20-day average
 ```
 
 </details>
@@ -10072,8 +10091,8 @@ _Not available today._
 <details><summary><b>What holding this fund costs you</b> — score n/a</summary>
 
 ```text
-Cost of holding this fund instead of gold itself: -0.4% a year -- close to nothing, as a physically backed fund should be
-Measured: 3 months: fund -14.7%, commodity -15.1%, gap +0.4% | 6 months: fund -12.4%, commodity -12.9%, gap +0.6% | 12 months: fund -18.5%, commodity -18.2%, gap -0.4%
+Cost of holding this fund instead of gold itself: 0.6% a year -- close to nothing, as a physically backed fund should be
+Measured: 3 months: fund -14.2%, commodity -14.7%, gap +0.5% | 6 months: fund -13.2%, commodity -13.1%, gap -0.0% | 12 months: fund -17.7%, commodity -18.3%, gap +0.6%
 A commodity fund holds futures, not gold, and must sell each expiring contract to buy the next one. Where the next month costs more, that roll loses money every month. This gap is what the structure has actually cost, fees included -- it is history rather than a forecast, and it is not a direction: heavy carry is a reason to want a larger move to justify a long, and a tailwind for a short.
 ```
 
@@ -10112,10 +10131,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: GOLD - COMMODITY EXCHANGE INC. (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 28.5% of open interest (370,718 contracts)
-Change on the week: -0.8% of open interest
-Crowding: 63% percentile over 52 weeks -- within its normal range
+Contract: GOLD - COMMODITY EXCHANGE INC. (positions as of 2026-12-28, published the following Friday)
+Large speculators: net long 28.2% of open interest (370,175 contracts)
+Change on the week: -0.3% of open interest
+Crowding: 62% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -10125,8 +10144,8 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 90d
-Shares outstanding: 260.30M | fund size: 84.54B
+Share count change: 1 week: +0.0% (0.00) over 7d | 1 month: +0.0% (0.00) over 30d | 3 months: +0.0% (0.00) over 90d
+Shares outstanding: 260.30M | fund size: 85.45B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -10138,26 +10157,32 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [5 Reasons to Buy Gold, Silver and Copper in 2027, Plus 6 Top Metal Funds](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194535f3438fb0408e4e8271dea4&url=https%3a%2f%2fweissratings.com%2fen%2fweiss-ratings-daily%2f5-reasons-to-buy-gold-silver-and-copper-in-2027-plus-6-top-metal-funds&c=12006016592171091622&mkt=en-us)  
-  <sub>weissratings, 19h ago</sub>  
-  If economic growth cools in 2027 or inflation eases enough for the Fed to pivot, even a modest dip in 10-year Treasury yields could quickly light a fire under gold and silver. Ballooning sovereign ...
-- [Why Is iShares Silver Trust (NYSEARCA:SLV) Tied to the Price of Silver?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194535f3438fb0408e4e8271dea4&url=https%3a%2f%2fkalkine.com.au%2fnews%2fmutual-funds-etfs%2fwhy-is-ishares-silver-trust-nysearcaslv-tied-to-the-price-of-silver&c=1707330700232444241&mkt=en-us)  
-  <sub>kalkine, 15h ago</sub>  
+- [2 Silver ETFs to Watch for Outsized Volume in Trading](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2376dc4c83ad9f54434ce7fa4b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2f2-silver-etfs-to-watch-for-outsized-volume-in-trading%2far-AA2kGN1V&c=16403660418256603405&mkt=en-us)  
+  <sub>Zacks.com on MSN, 11h ago</sub>  
+  Wall Street ended Dec. 30, 2026, on a dismal note, weighed down by a pullback in high-valuation tech megacaps and semiconductor stocks after the Federal Reserve’s meeting minutes reinforced ...
+- [Why Is iShares Silver Trust (NYSEARCA:SLV) Tied to the Price of Silver?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2376dc4c83ad9f54434ce7fa4b&url=https%3a%2f%2fkalkine.com.au%2fnews%2fmutual-funds-etfs%2fwhy-is-ishares-silver-trust-nysearcaslv-tied-to-the-price-of-silver&c=1707330700232444241&mkt=en-us)  
+  <sub>kalkine, 25h ago</sub>  
   iShares Silver Trust (NYSEARCA:SLV) seeks to track the price of silver bullion, allowing Market Participants to gain exposure without buying bars or coins. On 29 December 2026 its NAV was US$38.22, ...
-- [Silver’s Historic Unwind May Be Far From Over](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35194535f3438fb0408e4e8271dea4&url=https%3a%2f%2fseekingalpha.com%2finstablog%2f26750043-mott-capital-management%2f6377047-silver-s-historic-unwind-may-be-far-from-over&c=8860658788442731482&mkt=en-us)  
-  <sub>Seeking Alpha, 26h ago</sub>  
-  Remember, silver’s rally was supposedly signaling the end of fiat currencies. So much for that. This report contains independent commentary to be used for informational and educational purposes only.
+- [Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2376dc4c83ad9f54434ce7fa4b&url=https%3a%2f%2fstocktwits.com%2fnews-articles%2fmarkets%2fequity%2fwall-street-expects-gold-silver-to-recover-after-crashing-to-multi-year-lows-why-fed-rate-hike-breather-could-be-the-key%2fcNdzBfmRaQC&c=6276636313303336796&mkt=en-us)  
+  <sub>Stocktwits, 27h ago</sub>  
+  JPMorgan expects gold to climb to $4,500 per ounce by Q4 2027, driven by lower crude prices and an eventual Fed pause.
+- [Gold closed 2026 a third below its highest close since 2000. One ounce now buys 86 ounces of silver, versus 62 a year ago](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2376dc4c83ad9f54434ce7fa4b&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fgold-closed-2026-a-third-below-its-highest-close-since-2000-one-ounce-now-buys-86-ounces-of-silver-versus-62-a-year-ago-2612%2f&c=12064766228090627783&mkt=en-us)  
+  <sub>ainvest, 18h ago</sub>  
+  Gold fell 18.6% in 2026 and ended 33.6% below its highest close since 2000, while the gold–silver ratio rose 38% to 85.6 from 61.9.
+- [Strong USD pushes silver below 10,000 yuan; year-end social inventory builds, spot supply and demand weak.](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2376dc4c83ad9f54434ce7fa4b&url=https%3a%2f%2fnews.metal.com%2fnewscontent%2fEZ6SAGFKKIS2F7COFKU7X5CI6YKWBTIUXGWBJWI-strong-usd-pushes-silver-below-10000-yuan-year-end-social-inventory-builds-spot-supply-and-demand-weak&c=14658946474558214781&mkt=en-us)  
+  <sub>Shanghai Metals Market, 12h ago</sub>  
+  The SMM silver weekly review shows that silver prices fell unilaterally under pressure from a stronger US dollar and hawkish meeting minutes; year-end social inventory shifted from destocking ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -10167,13 +10192,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 37.16 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 39.10 (-5.0%), 50d 42.35 (-12.3%), 200d 56.32 (-34.0%); 50d below 200d
-Momentum: RSI(14) 38.4 | MACD -1.418 vs signal -1.526 (histogram 0.108)
-Returns: 1d +0.2% | 5d -0.7% | 1m -4.2% | 3m -31.8%
-52-week range: 36.84 - 105.60 (now 0.5% of the way up)
-Volatility: ATR(14) 1.29 (3.5% of price) | annualised 20d 44.0%
-Volume: 0.20x the 20-day average
+Last close 38.86 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 39.00 (-0.3%), 50d 42.07 (-7.6%), 200d 56.15 (-30.8%); 50d below 200d
+Momentum: RSI(14) 47.3 | MACD -1.299 vs signal -1.490 (histogram 0.191)
+Returns: 1d +6.7% | 5d +2.6% | 1m -0.4% | 3m -29.4%
+52-week range: 36.42 - 105.60 (now 3.5% of the way up)
+Volatility: ATR(14) 1.43 (3.7% of price) | annualised 20d 49.5%
+Volume: 0.48x the 20-day average
 ```
 
 </details>
@@ -10199,8 +10224,8 @@ _Not available today._
 <details><summary><b>What holding this fund costs you</b> — score n/a</summary>
 
 ```text
-Cost of holding this fund instead of silver itself: -2.9% a year -- a steady drag
-Measured: 3 months: fund -31.8%, commodity -31.2%, gap -0.6% | 6 months: fund -30.6%, commodity -31.2%, gap +0.5% | 12 months: fund -43.7%, commodity -40.8%, gap -2.9%
+Cost of holding this fund instead of silver itself: 1.0% a year -- the roll has been paying this fund
+Measured: 3 months: fund -29.4%, commodity -29.5%, gap +0.1% | 6 months: fund -29.4%, commodity -29.4%, gap +0.0% | 12 months: fund -43.7%, commodity -44.7%, gap +1.0%
 A commodity fund holds futures, not silver, and must sell each expiring contract to buy the next one. Where the next month costs more, that roll loses money every month. This gap is what the structure has actually cost, fees included -- it is history rather than a forecast, and it is not a direction: heavy carry is a reason to want a larger move to justify a long, and a tailwind for a short.
 ```
 
@@ -10239,10 +10264,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: SILVER - COMMODITY EXCHANGE INC. (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 2.7% of open interest (113,162 contracts)
-Change on the week: +0.2% of open interest
-Crowding: 7% percentile over 52 weeks -- a crowded short by the standards of the past year
+Contract: SILVER - COMMODITY EXCHANGE INC. (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 3.3% of open interest (115,999 contracts)
+Change on the week: -0.6% of open interest
+Crowding: 3% percentile over 52 weeks -- a crowded short by the standards of the past year
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -10251,9 +10276,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 341.45M | fund size: 12.69B
+Direction: money going out (1 month)
+Share count change: 1 week: +1.8% (400.07M) over 8d | 1 month: -9.3% (-2.28B) over 30d | 3 months: -8.8% (-2.17B) over 90d
+Shares outstanding: 575.21M | fund size: 22.35B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -10265,20 +10290,18 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [Soybeans Rise on the Last of China's 25-Million-Tonne Quota](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b351997b0c34aa79d2dc99837d0dbae&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fsoybeans-rise-on-the-last-of-chinas-25-million-tonne-quota-2612%2f&c=2647719298328186392&mkt=en-us)  
-  <sub>ainvest, 16h ago</sub>  
-  January 2027 soybean futures rose 9 cents to $12.65¾ a bushel after Reuters reported China bought over 700,000 tonnes of U.S.
+_No news found for this one today._
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -10288,13 +10311,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 26.43 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 26.45 (-0.1%), 50d 26.17 (+1.0%), 200d 25.70 (+2.8%); 50d above 200d
-Momentum: RSI(14) 50.5 | MACD 0.105 vs signal 0.106 (histogram -0.001)
-Returns: 1d -0.1% | 5d -0.5% | 1m +0.3% | 3m -3.9%
-52-week range: 21.71 - 28.14 (now 73.4% of the way up)
-Volatility: ATR(14) 0.30 (1.1% of price) | annualised 20d 17.1%
-Volume: 0.03x the 20-day average
+Last close 26.66 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 26.45 (+0.8%), 50d 26.17 (+1.9%), 200d 25.71 (+3.7%); 50d above 200d
+Momentum: RSI(14) 54.0 | MACD 0.109 vs signal 0.106 (histogram 0.002)
+Returns: 1d +0.9% | 5d -1.1% | 1m +0.2% | 3m -2.0%
+52-week range: 21.71 - 28.14 (now 77.0% of the way up)
+Volatility: ATR(14) 0.30 (1.1% of price) | annualised 20d 17.4%
+Volume: 0.05x the 20-day average
 ```
 
 </details>
@@ -10321,7 +10344,7 @@ _Not available today._
 
 ```text
 Cost of holding this fund instead of soybeans itself: -1.0% a year -- close to nothing, as a physically backed fund should be
-Measured: 3 months: fund -3.9%, commodity -2.5%, gap -1.5% | 6 months: fund +7.8%, commodity +12.0%, gap -4.2% | 12 months: fund +19.2%, commodity +20.2%, gap -1.0%
+Measured: 3 months: fund -2.0%, commodity -0.9%, gap -1.1% | 6 months: fund +9.1%, commodity +12.4%, gap -3.3% | 12 months: fund +20.6%, commodity +21.6%, gap -1.0%
 A commodity fund holds futures, not soybeans, and must sell each expiring contract to buy the next one. Where the next month costs more, that roll loses money every month. This gap is what the structure has actually cost, fees included -- it is history rather than a forecast, and it is not a direction: heavy carry is a reason to want a larger move to justify a long, and a tailwind for a short.
 ```
 
@@ -10360,10 +10383,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: SOYBEANS - CHICAGO BOARD OF TRADE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 14.1% of open interest (976,610 contracts)
-Change on the week: +1.7% of open interest
-Crowding: 40% percentile over 52 weeks -- within its normal range
+Contract: SOYBEANS - CHICAGO BOARD OF TRADE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net long 11.9% of open interest (907,287 contracts)
+Change on the week: -2.2% of open interest
+Crowding: 25% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -10373,12 +10396,15 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: money going out (1 month)
-Share count change: 1 week: +0.2% (60.10K) over 7d | 1 month: -5.2% (-2.07M) over 32d | 3 months: -15.6% (-6.99M) over 90d
-Shares outstanding: 1.43M | fund size: 37.75M
+Share count change: 1 week: +0.4% (165.72K) over 7d | 1 month: -4.0% (-1.57M) over 30d | 3 months: -15.5% (-6.94M) over 90d
+Shares outstanding: 1.42M | fund size: 37.89M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
+
+**Data that was missing** (counted as 0.00, never guessed):
+- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 1 headline(s), none naming SOYB)
 
 ### Natural gas (UNG) · Commodity — no answer, no confidence given
 
@@ -10386,29 +10412,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-- [UNG Plunged 12% in One Day - Here’s the Hidden Danger in Leveraged Natural Gas ETFs Like BOIL](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35198b4995446c9a5a58a07e8a9357&url=https%3a%2f%2ffinancebuzz.com%2fnews%2fung-boil-natural-gas-etfs&c=8029334332849278598&mkt=en-us)  
-  <sub>FinanceBuzz, 12h ago</sub>  
-  Natural gas prices fell sharply on a warm forecast. Here's how UNG and the leveraged BOIL fund work, and why their losses can grow faster than you might expect.
-- [Natural Gas Up or Down in 15 Minutes? The Tape Says Coin Flip](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35198b4995446c9a5a58a07e8a9357&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fnatural-gas-up-or-down-in-15-minutes-the-tape-says-coin-flip-2612%2f&c=577764873026524750&mkt=en-us)  
-  <sub>ainvest, 9h ago</sub>  
-  The article argues 15-minute natural gas moves are a coin flip, with 124 up and 116 down across 248 bars. It says the Dec.
-- [United States Natural Gas Fund, LP (UNG)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35198b4995446c9a5a58a07e8a9357&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fUNG%2fseasonality%2f&c=14656683815309697402&mkt=en-us)  
+- [United States Natural Gas Fund, LP (UNG)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2bc6aa4b0c955fed0a3eddb96e&url=https%3a%2f%2ffinance.yahoo.com%2fquote%2fUNG%2fseasonality%2f&c=14656683815309697402&mkt=en-us)  
   <sub>Yahoo Finance, 26h ago</sub>  
   This price reflects trading activity during the overnight session on the Blue Ocean ATS, available 8 PM to 4 AM ET, Sunday through Thursday, when regular markets are closed. The above button links to ...
-- [Natural Gas in 15 Minutes Is a Coin Flip. The Storage Surplus Is Where the Information Is](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35198b4995446c9a5a58a07e8a9357&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fnatural-gas-in-15-minutes-is-a-coin-flip-the-storage-surplus-is-where-the-information-is-2612%2f&c=16779215813509234044&mkt=en-us)  
-  <sub>ainvest, 12h ago</sub>  
-  Kalshi's 15-minute natural gas contracts settled "up" in 49% of the last 96 windows, reflecting a near coin-flip market.
+- [Natural Gas's 'Ample' Storage Is Two Weeks Deep](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a2bc6aa4b0c955fed0a3eddb96e&url=https%3a%2f%2fwww.ainvest.com%2fnews%2fnatural-gass-ample-storage-is-two-weeks-deep-2612%2f&c=17697667097045630343&mkt=en-us)  
+  <sub>ainvest, 19h ago</sub>  
+  Natural gas futures fell 13.3% on Dec. 28, with January Nymex at $2.987/MMBtu after a weather model cut nearly 100 heating degree days.
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -10418,13 +10438,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 8.95 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 10.21 (-12.3%), 50d 9.99 (-10.4%), 200d 10.67 (-16.0%); 50d below 200d
-Momentum: RSI(14) 35.1 | MACD -0.217 vs signal -0.019 (histogram -0.198)
-Returns: 1d -1.2% | 5d -13.1% | 1m -5.9% | 3m -13.6%
-52-week range: 8.95 - 16.90 (now 0.0% of the way up)
-Volatility: ATR(14) 0.43 (4.8% of price) | annualised 20d 64.6%
-Volume: 0.16x the 20-day average
+Last close 8.66 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 10.15 (-14.7%), 50d 9.95 (-13.0%), 200d 10.65 (-18.7%); 50d below 200d
+Momentum: RSI(14) 32.4 | MACD -0.292 vs signal -0.073 (histogram -0.219)
+Returns: 1d -3.7% | 5d -16.3% | 1m -12.2% | 3m -14.8%
+52-week range: 8.66 - 16.90 (now 0.0% of the way up)
+Volatility: ATR(14) 0.43 (5.0% of price) | annualised 20d 65.5%
+Volume: 0.19x the 20-day average
 ```
 
 </details>
@@ -10450,8 +10470,8 @@ _Not available today._
 <details><summary><b>What holding this fund costs you</b> — score n/a</summary>
 
 ```text
-Cost of holding this fund instead of natural gas itself: 9.6% a year -- the roll has been paying this fund
-Measured: 3 months: fund -13.6%, commodity -8.6%, gap -5.1% | 6 months: fund -22.3%, commodity -14.1%, gap -8.2% | 12 months: fund -31.4%, commodity -41.0%, gap +9.6%
+Cost of holding this fund instead of natural gas itself: -0.1% a year -- close to nothing, as a physically backed fund should be
+Measured: 3 months: fund -14.8%, commodity -11.5%, gap -3.2% | 6 months: fund -25.2%, commodity -17.9%, gap -7.4% | 12 months: fund -34.0%, commodity -33.9%, gap -0.1%
 A commodity fund holds futures, not natural gas, and must sell each expiring contract to buy the next one. Where the next month costs more, that roll loses money every month. This gap is what the structure has actually cost, fees included -- it is history rather than a forecast, and it is not a direction: heavy carry is a reason to want a larger move to justify a long, and a tailwind for a short.
 ```
 
@@ -10494,9 +10514,9 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 14.2% of open interest (1,493,902 contracts)
-Change on the week: +1.6% of open interest
+Contract: NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 15.2% of open interest (1,489,588 contracts)
+Change on the week: -1.1% of open interest
 Crowding: 10% percentile over 52 weeks -- a crowded short by the standards of the past year
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
@@ -10506,9 +10526,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 12.08M | fund size: 108.22M
+Direction: money going out (1 month)
+Share count change: 1 week: +13.6% (52.62M) over 8d | 1 month: -1.3% (-5.96M) over 30d | 3 months: -9.3% (-45.22M) over 90d
+Shares outstanding: 50.73M | fund size: 439.28M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -10527,11 +10547,11 @@ _No news found for this one today._
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -10541,13 +10561,13 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 129.86 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 135.69 (-4.3%), 50d 143.92 (-9.8%), 200d 135.25 (-4.0%); 50d above 200d
-Momentum: RSI(14) 39.6 | MACD -2.152 vs signal -2.304 (histogram 0.152)
-Returns: 1d -2.5% | 5d -8.9% | 1m -5.5% | 3m -10.8%
-52-week range: 67.79 - 169.53 (now 61.0% of the way up)
-Volatility: ATR(14) 3.92 (3.0% of price) | annualised 20d 38.3%
-Volume: 0.31x the 20-day average
+Last close 136.51 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 135.26 (+0.9%), 50d 143.44 (-4.8%), 200d 135.34 (+0.9%); 50d above 200d
+Momentum: RSI(14) 49.1 | MACD -1.841 vs signal -2.206 (histogram 0.365)
+Returns: 1d +4.8% | 5d -0.7% | 1m -4.9% | 3m -9.0%
+52-week range: 67.79 - 169.53 (now 67.5% of the way up)
+Volatility: ATR(14) 4.14 (3.0% of price) | annualised 20d 41.9%
+Volume: 0.47x the 20-day average
 ```
 
 </details>
@@ -10579,10 +10599,10 @@ _Not available today._
 <details><summary><b>How much oil and gas is in storage</b> — score n/a</summary>
 
 ```text
-US inventories, week ending 2026-12-18 (published the following Wednesday)
-  Crude oil: 423.3 million barrels, +0.8 on the week (a build), 44% percentile over 52 weeks
-  Petrol: 227.2 million barrels, +0.9 on the week (a build), 67% percentile over 52 weeks
-  Diesel: 115.0 million barrels, +1.7 on the week (a build), 73% percentile over 52 weeks
+US inventories, week ending 2026-12-25 (published the following Wednesday)
+  Crude oil: 428.3 million barrels, +5.0 on the week (a build), 65% percentile over 52 weeks
+  Petrol: 226.8 million barrels, -0.5 on the week (a draw), 67% percentile over 52 weeks
+  Diesel: 119.4 million barrels, +4.4 on the week (a build), 79% percentile over 52 weeks
 A build is more supply than demand and a draw is the reverse, so a build reads bearish and a draw bullish -- as a rule of thumb, not a law. Weigh the change and how unusual the level is above the level itself, and remember the market has already seen this number.
 ```
 
@@ -10615,10 +10635,10 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net long 0.5% of open interest (1,826,935 contracts)
-Change on the week: +0.6% of open interest
-Crowding: 17% percentile over 52 weeks -- within its normal range
+Contract: WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 0.0% of open interest (1,840,127 contracts)
+Change on the week: -0.6% of open interest
+Crowding: 10% percentile over 52 weeks -- a crowded short by the standards of the past year
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
 
@@ -10627,9 +10647,9 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 <details><summary><b>Money going into and out of this fund</b> — score n/a</summary>
 
 ```text
-Direction: flat (1 month)
-Share count change: 1 week: +0.0% (0.00) over 11d | 1 month: +0.0% (0.00) over 32d | 3 months: +0.0% (0.00) over 91d
-Shares outstanding: 119.10M | fund size: 15.47B
+Direction: money coming in (1 month)
+Share count change: 1 week: +2.4% (46.21M) over 8d | 1 month: +2.4% (45.41M) over 30d | 3 months: +9.2% (166.55M) over 90d
+Shares outstanding: 14.42M | fund size: 1.97B
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
@@ -10644,18 +10664,23 @@ Creations and redemptions are settled money, not an opinion -- but they follow d
 
 <details><summary><b>News</b> — score n/a</summary>
 
-_No news found for this one today._
+- [Wheat near multi-month lows despite lingering supply risks](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a338db647c0aef3d829a98ec51c&url=https%3a%2f%2fwww.xtb.com%2fint%2fmarket-analysis%2fnews-and-research%2fwheat-near-multi-month-lows-despite-lingering-supply-risks&c=2612966423325686331&mkt=en-us)  
+  <sub>XTB, 30h ago</sub>  
+  Chicago wheat futures (WHEAT) are attempting to gradually recover after falling approximately 30% from their three-year highs reached in late August 2026. Bumper harvests in other ...
+- [War, extreme weather position crops for biggest gains since 2021](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b366a338db647c0aef3d829a98ec51c&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fwar-extreme-weather-position-crops-for-biggest-gains-since-2021%2far-AA2kEnSz&c=1075052991408569753&mkt=en-us)  
+  <sub>The Economic Times on MSN, 18h ago</sub>  
+  Crop prices are set to post a rally as conflict and weather disrupted supplies worldwide. The Bloomberg index of ten crops is up about nine per cent after market shifts. Wheat, rice, soybeans, cotton ...
 
 </details>
 
 <details><summary><b>Interest rates, the dollar and market nerves</b> — score n/a</summary>
 
 ```text
-US Treasury yields: 3-month 4.32% (-0.01 on the week) | 5-year 4.90% (+0.05 on the week) | 10-year 5.08% (+0.07 on the week) | 30-year 5.48% (+0.07 on the week)
-Yield curve, 10-year minus 3-month: +0.76 points -- upward sloping (normal)
-US dollar index: 106.86 (+0.75 on the week)
-Volatility (VIX): 15.63 (-1.7 on the week) -- elevated
-Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 181k (2026-12-19)
+US Treasury yields: 3-month 4.30% (-0.04 on the week) | 5-year 4.99% (+0.12 on the week) | 10-year 5.17% (+0.14 on the week) | 30-year 5.56% (+0.13 on the week)
+Yield curve, 10-year minus 3-month: +0.87 points -- upward sloping (normal)
+US dollar index: 107.21 (+0.83 on the week)
+Volatility (VIX): 17.62 (+1.9 on the week) -- elevated
+Latest US data: inflation 3.7% (2026-11-01) | unemployment 4.0% (2026-11-01) | jobless claims 188k (2026-12-26)
 Policy and expectations: Fed target 4.25% | market expects 2.2% inflation over 10 years
 Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market prices about 3 quarter-point hikes over the next two years (a rough read: the 2-year also carries a term premium)
 ```
@@ -10665,11 +10690,11 @@ Rate path: 2-year Treasury 4.85% vs Fed target 4.00-4.25% -- the bond market pri
 <details><summary><b>Price and chart</b> — score n/a</summary>
 
 ```text
-Last close 20.11 (bar of 2026-12-30), from 502 daily bars
-Trend: vs 20d SMA 20.48 (-1.8%), 50d 21.37 (-5.9%), 200d 23.46 (-14.3%); 50d below 200d
-Momentum: RSI(14) 39.0 | MACD -0.446 vs signal -0.485 (histogram 0.039)
-Returns: 1d +0.2% | 5d -0.0% | 1m -6.0% | 3m -18.2%
-52-week range: 19.74 - 28.00 (now 4.5% of the way up)
+Last close 19.95 (bar of 2026-12-31), from 502 daily bars
+Trend: vs 20d SMA 20.40 (-2.2%), 50d 21.30 (-6.3%), 200d 23.45 (-14.9%); 50d below 200d
+Momentum: RSI(14) 37.3 | MACD -0.431 vs signal -0.474 (histogram 0.042)
+Returns: 1d -1.1% | 5d -1.7% | 1m -7.3% | 3m -19.3%
+52-week range: 19.74 - 28.00 (now 2.5% of the way up)
 Volatility: ATR(14) 0.34 (1.7% of price) | annualised 20d 18.4%
 Volume: 0.06x the 20-day average
 ```
@@ -10697,8 +10722,8 @@ _Not available today._
 <details><summary><b>What holding this fund costs you</b> — score n/a</summary>
 
 ```text
-Cost of holding this fund instead of wheat itself: -7.7% a year -- heavy: rolling contracts costs this fund real money
-Measured: 3 months: fund -18.2%, commodity -18.6%, gap +0.5% | 6 months: fund -10.2%, commodity -7.1%, gap -3.1% | 12 months: fund -0.4%, commodity +7.2%, gap -7.7%
+Cost of holding this fund instead of wheat itself: -8.0% a year -- heavy: rolling contracts costs this fund real money
+Measured: 3 months: fund -19.3%, commodity -19.7%, gap +0.4% | 6 months: fund -11.0%, commodity -7.2%, gap -3.8% | 12 months: fund -0.6%, commodity +7.3%, gap -8.0%
 A commodity fund holds futures, not wheat, and must sell each expiring contract to buy the next one. Where the next month costs more, that roll loses money every month. This gap is what the structure has actually cost, fees included -- it is history rather than a forecast, and it is not a direction: heavy carry is a reason to want a larger move to justify a long, and a tailwind for a short.
 ```
 
@@ -10737,9 +10762,9 @@ _Not available today._
 <details><summary><b>Who is positioned how</b> — score n/a</summary>
 
 ```text
-Contract: WHEAT-SRW - CHICAGO BOARD OF TRADE (positions as of 2026-12-21, published the following Friday)
-Large speculators: net short 14.2% of open interest (553,986 contracts)
-Change on the week: +0.6% of open interest
+Contract: WHEAT-SRW - CHICAGO BOARD OF TRADE (positions as of 2026-12-28, published the following Friday)
+Large speculators: net short 14.2% of open interest (555,824 contracts)
+Change on the week: -0.0% of open interest
 Crowding: 38% percentile over 52 weeks -- within its normal range
 Read this as crowding, not as a forecast: an extreme is as often the end of a move as the middle of one.
 ```
@@ -10750,15 +10775,12 @@ Read this as crowding, not as a forecast: an extreme is as often the end of a mo
 
 ```text
 Direction: money going out (1 month)
-Share count change: 1 week: +1.5% (3.15M) over 7d | 1 month: -2.9% (-6.34M) over 32d | 3 months: -26.4% (-77.10M) over 90d
-Shares outstanding: 10.67M | fund size: 214.54M
+Share count change: 1 week: -0.2% (-357.17K) over 7d | 1 month: -3.9% (-8.46M) over 30d | 3 months: -27.5% (-79.48M) over 90d
+Shares outstanding: 10.49M | fund size: 209.37M
 Creations and redemptions are settled money, not an opinion -- but they follow demand for the exposure, so read them as conviction rather than as a forecast of price.
 ```
 
 </details>
-
-**Data that was missing** (counted as 0.00, never guessed):
-- news unavailable: Bright Data HTTP 401: Invalid credentials (Bing's feed, direct: 5 headline(s), none naming WEAT)
 
 ## Word list
 
